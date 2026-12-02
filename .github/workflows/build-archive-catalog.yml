@@ -1,0 +1,49 @@
+name: Build editorial archive catalog
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 's/**/*.html'
+      - 'scripts/build_archive.py'
+      - '.github/workflows/build-archive-catalog.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: editorial-archive-catalog-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source pages
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Build catalog
+        run: python scripts/build_archive.py --root . --output data/archive.json --strict
+
+      - name: Validate catalog
+        run: python -m unittest discover -s tests -v
+
+      - name: Commit generated catalog when changed
+        run: |
+          if git diff --quiet -- data/archive.json; then
+            echo 'Catalog is already up to date.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/archive.json
+          git commit -m 'chore(archive): refresh published article catalog'
+          git push

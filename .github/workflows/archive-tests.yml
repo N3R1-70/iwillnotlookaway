@@ -1,0 +1,27 @@
+name: Editorial archive tests
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'scripts/**'
+      - 'tests/**'
+      - '.github/workflows/archive-tests.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out pull request
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Compile Python sources
+        run: python -m py_compile scripts/build_archive.py tests/test_build_archive.py
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v

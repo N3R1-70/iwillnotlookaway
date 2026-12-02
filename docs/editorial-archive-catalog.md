@@ -10,6 +10,7 @@ Generate a read-only JSON catalog of articles already published on the I Will No
 - A page is eligible only when its JSON-LD declares an `Article` or `NewsArticle` type.
 - Translation groups are anchored to the Italian canonical URL advertised by `hreflang="it"` (or the page canonical for an Italian page).
 - Each translated variant is included only when the Italian page advertises that exact canonical URL for its language.
+- A translated page must explicitly advertise the Italian URL through `hreflang="it"`; `x-default` is never treated as proof of Italian identity. The Italian anchor must be an HTTPS URL on `iwillnotlookaway.org` under `/s/it/`.
 - Slugs and feed ordering are never used as translation identifiers.
 - Pages without an Italian identity anchor are omitted rather than guessed.
 

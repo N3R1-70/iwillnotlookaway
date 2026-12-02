@@ -22,7 +22,7 @@ ARTICLE_TYPES = {"Article", "NewsArticle", "ReportageNewsArticle", "AnalysisNews
 def clean(value: str | None) -> str | None:
     if value is None:
         return None
-    value = re.sub(r"\\s+", " ", value).strip()
+    value = re.sub(r"\s+", " ", value).strip()
     return value or None
 
 class ArticleHTMLParser(HTMLParser):
@@ -107,7 +107,7 @@ def find_article(value: Any) -> dict[str, Any] | None:
 
 def parse_page(path: Path, root: Path) -> dict[str, Any] | None:
     relative = path.relative_to(root).as_posix()
-    match = re.match(r"^s/([a-z]{2})/[^/]+\\.html$", relative)
+    match = re.match(r"^s/([a-z]{2})/[^/]+\.html$", relative)
     if not match or match.group(1) not in LANGUAGES:
         return None
     lang = match.group(1)
@@ -223,7 +223,7 @@ def main() -> int:
     if args.strict and not catalog["article_count"]:
         raise SystemExit("No published NewsArticle pages found; archive was not written.")
     output.parent.mkdir(parents=True, exist_ok=True)
-    output.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    output.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Wrote {catalog['article_count']} articles and {catalog['variant_count']} language variants to {output}")
     return 0
 

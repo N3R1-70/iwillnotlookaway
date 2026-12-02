@@ -136,8 +136,18 @@ def parse_page(path: Path, root: Path) -> dict[str, Any] | None:
         for key, value in parser.links.items()
         if key in LANGUAGES or key == "x-default"
     }
-    italian_url = alternates.get("it") or (canonical if lang == "it" else alternates.get("x-default"))
+    # The Italian page is the only authoritative group anchor. A translated
+    # page must explicitly advertise hreflang="it"; x-default is not a
+    # reliable substitute because it may point to a language-neutral page.
+    italian_url = canonical if lang == "it" else alternates.get("it")
     if not italian_url:
+        return None
+    italian_parsed = urlparse(italian_url)
+    if (
+        italian_parsed.scheme != "https"
+        or italian_parsed.netloc != "iwillnotlookaway.org"
+        or not re.match(r"^/s/it/[^/]+\.html$", italian_parsed.path)
+    ):
         return None
     title = clean(str(article.get("headline", ""))) or clean(parser.meta.get("og:title")) or parser.h1
     if not title:

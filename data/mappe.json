@@ -8,7 +8,7 @@
  },
  "copertura": {
   "commit": "v233",
-  "data": "2026-11-29",
+  "data": "2026-12-02",
   "base": "pagine tag IT, unione dei tag del teatro, Opinioni incluse",
   "quota_israele_palestina": {
    "oggi": {
@@ -947,7 +947,7 @@
     "he": "/s/he/tag/nigeria.html",
     "ru": "/s/ru/tag/nigeria.html"
    },
-   "copertura": 2,
+   "copertura": 3,
    "nomi": {
     "it": "Nigeria",
     "en": "Nigeria",

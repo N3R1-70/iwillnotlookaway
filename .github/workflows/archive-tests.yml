@@ -7,6 +7,7 @@ on:
       - 'scripts/**'
       - 'tests/**'
       - '.github/workflows/archive-tests.yml'
+      - '.github/workflows/build-archive-catalog.yml'
 
 permissions:
   contents: read

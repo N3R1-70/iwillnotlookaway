@@ -3,11 +3,10 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
-<script>(function(){var d=document.documentElement,l='it';try{var q=new URLSearchParams(location.search).get('lang');if(q==='it'||q==='en'){l=q}else{var s=localStorage.getItem('iwnla_feed_lang');if(s==='it'||s==='en'){l=s}else if(!/^it\b/i.test(navigator.language||'it')){l='en'}}}catch(x){}d.lang=l;d.setAttribute('data-lang',l);try{if(sessionStorage.getItem('iwnla_feed_bar')==='0')d.className+=' nobar'}catch(x){}})();</script>
+<script>(function(){var L=["it", "en", "fr", "de", "es", "pt", "tr", "ru", "zh", "ar", "he"],N=["ru", "zh"],d=document.documentElement,l='it';function ok(x){return L.indexOf(x)>-1}try{var q=new URLSearchParams(location.search).get('lang');if(ok(q)){l=q}else{var s=localStorage.getItem('iwnla_feed_lang');if(ok(s)){l=s}else{var n=navigator.languages||[navigator.language||'it'];for(var i=0;i<n.length;i++){var c=String(n[i]).slice(0,2).toLowerCase();if(c==='iw')c='he';if(ok(c)){l=c;break}}}}}catch(x){}d.lang=l;d.setAttribute('data-lang',l);try{if(sessionStorage.getItem('iwnla_feed_bar')==='0')d.className+=' nobar'}catch(x){}window.iwnlaFeedConsent=function(x){if(N.indexOf(x)>-1||window.iwnlaFeedConsentOn)return;window.iwnlaFeedConsentOn=1;var c=document.createElement('script');c.src='/js/consent.js';c.defer=true;document.head.appendChild(c)};window.iwnlaFeedConsent(l)})();</script>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="b2509e95-d74b-4969-993d-0af16b77907d" data-domains="iwillnotlookaway.org"></script>
-<script defer src="/js/consent.js"></script>
 <title>I Will Not Look Away — Le ultime pubblicazioni</title>
-<meta name="description" content="Le ultime analisi e notizie di I Will Not Look Away su diritto internazionale e geopolitica, dalla più recente. In italiano e in inglese."/>
+<meta name="description" content="Le ultime analisi e notizie di I Will Not Look Away su diritto internazionale e geopolitica, dalla più recente. In 11 lingue."/>
 <link rel="canonical" href="https://iwillnotlookaway.org/feed/"/>
 <meta name="robots" content="index,follow,max-image-preview:large"/>
 <meta name="theme-color" content="#080808"/>
@@ -15,7 +14,7 @@
 <meta property="og:site_name" content="I Will Not Look Away"/>
 <meta property="og:url" content="https://iwillnotlookaway.org/feed/"/>
 <meta property="og:title" content="I Will Not Look Away — Le ultime pubblicazioni"/>
-<meta property="og:description" content="Le ultime analisi e notizie di I Will Not Look Away su diritto internazionale e geopolitica, dalla più recente. In italiano e in inglese."/>
+<meta property="og:description" content="Le ultime analisi e notizie di I Will Not Look Away su diritto internazionale e geopolitica, dalla più recente. In 11 lingue."/>
 <meta property="og:image" content="https://iwillnotlookaway.org/feed/og-feed.jpg"/>
 <meta property="og:image:secure_url" content="https://iwillnotlookaway.org/feed/og-feed.jpg"/>
 <meta property="og:image:type" content="image/jpeg"/>
@@ -24,38 +23,57 @@
 <meta property="og:image:alt" content="I Will Not Look Away — le ultime pubblicazioni / latest publications"/>
 <meta property="og:locale" content="it_IT"/>
 <meta property="og:locale:alternate" content="en_GB"/>
+<meta property="og:locale:alternate" content="fr_FR"/>
+<meta property="og:locale:alternate" content="de_DE"/>
+<meta property="og:locale:alternate" content="es_ES"/>
+<meta property="og:locale:alternate" content="pt_PT"/>
+<meta property="og:locale:alternate" content="tr_TR"/>
+<meta property="og:locale:alternate" content="ru_RU"/>
+<meta property="og:locale:alternate" content="zh_CN"/>
+<meta property="og:locale:alternate" content="ar_AR"/>
+<meta property="og:locale:alternate" content="he_IL"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="I Will Not Look Away — Le ultime pubblicazioni"/>
-<meta name="twitter:description" content="Le ultime analisi e notizie di I Will Not Look Away su diritto internazionale e geopolitica, dalla più recente. In italiano e in inglese."/>
+<meta name="twitter:description" content="Le ultime analisi e notizie di I Will Not Look Away su diritto internazionale e geopolitica, dalla più recente. In 11 lingue."/>
 <meta name="twitter:image" content="https://iwillnotlookaway.org/feed/og-feed.jpg"/>
 <link rel="icon" href="/favicon.ico" sizes="any"/>
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"/>
 <link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
 <link rel="alternate" type="application/rss+xml" title="I Will Not Look Away — IT" href="https://iwillnotlookaway.org/s/it/feed.xml"/>
 <link rel="alternate" type="application/rss+xml" title="I Will Not Look Away — EN" href="https://iwillnotlookaway.org/s/en/feed.xml"/>
+<link rel="alternate" type="application/rss+xml" title="I Will Not Look Away — FR" href="https://iwillnotlookaway.org/s/fr/feed.xml"/>
+<link rel="alternate" type="application/rss+xml" title="I Will Not Look Away — DE" href="https://iwillnotlookaway.org/s/de/feed.xml"/>
+<link rel="alternate" type="application/rss+xml" title="I Will Not Look Away — ES" href="https://iwillnotlookaway.org/s/es/feed.xml"/>
+<link rel="alternate" type="application/rss+xml" title="I Will Not Look Away — PT" href="https://iwillnotlookaway.org/s/pt/feed.xml"/>
+<link rel="alternate" type="application/rss+xml" title="I Will Not Look Away — TR" href="https://iwillnotlookaway.org/s/tr/feed.xml"/>
+<link rel="alternate" type="application/rss+xml" title="I Will Not Look Away — RU" href="https://iwillnotlookaway.org/s/ru/feed.xml"/>
+<link rel="alternate" type="application/rss+xml" title="I Will Not Look Away — ZH" href="https://iwillnotlookaway.org/s/zh/feed.xml"/>
+<link rel="alternate" type="application/rss+xml" title="I Will Not Look Away — AR" href="https://iwillnotlookaway.org/s/ar/feed.xml"/>
+<link rel="alternate" type="application/rss+xml" title="I Will Not Look Away — HE" href="https://iwillnotlookaway.org/s/he/feed.xml"/>
 <link rel="stylesheet" href="/assets/fonts/fonts.css"/>
 <style>:root{--void:#080808;--deep:#0e0e0e;--surface:#141414;--line:#2a2a2a;--ash:#5a5a5a;--dust:#8a8a8a;--pale:#b8b4ac;--ghost:#d8d4cc;--bone:#ece8e0;--blood:#6b1414;--ember:#8b2020;--glow:#a83030}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--void);color:var(--ghost);font-family:'Source Serif 4',Georgia,serif;font-size:17px;line-height:1.5;padding-bottom:84px}
+[lang=ar]{font-family:'Amiri','Source Serif 4',serif}[lang=he]{font-family:'Frank Ruhl Libre','Source Serif 4',serif}
 a{color:inherit}.wrap{max-width:560px;margin:0 auto;padding:0 18px}
-header{padding:16px 0 14px;border-bottom:1px solid var(--line);text-align:center}
+header{padding:16px 0 14px;text-align:center}
 .logo{display:block;margin:0 auto;width:240px;max-width:72%;height:auto}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-h1{font-family:'EB Garamond',serif;font-weight:600;font-size:1.05rem;letter-spacing:.18em;text-transform:uppercase;color:var(--bone);margin:10px 0 4px}
 .sub{margin:8px 0 0;color:var(--dust);font-size:.9rem}
-.sw{display:inline-flex;margin:12px 0 0;border:1px solid var(--line);border-radius:2px}
-.sw a{padding:8px 18px;font-size:.78rem;font-weight:600;letter-spacing:.14em;text-decoration:none;color:var(--dust);min-width:56px}
-html[data-lang=it] .sw a[data-l=it],html[data-lang=en] .sw a[data-l=en]{background:var(--blood);color:var(--bone)}
-html[data-lang=it] .v-en,html[data-lang=en] .v-it{display:none}
-.k{margin:18px 0 10px;color:var(--glow);font-size:.72rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase}
-.top{border:1px solid var(--line);border-top:2px solid var(--ember);background:var(--surface);padding:16px 16px 18px}
+.sw{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:12px 0 0}
+.sw a{min-width:44px;padding:7px 8px;border:1px solid var(--line);border-radius:2px;font-size:.74rem;font-weight:600;letter-spacing:.1em;text-decoration:none;color:var(--dust);text-align:center}
+.k{margin:0 0 10px;color:var(--glow);font-size:.72rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase}
+[lang=ar] .k,[lang=he] .k,[lang=zh] .k,[lang=ar] .c,[lang=he] .c,[lang=zh] .c,[lang=ar] .lh,[lang=he] .lh,[lang=zh] .lh{letter-spacing:0}
+.top{margin-top:16px;border:1px solid var(--line);border-top:2px solid var(--ember);background:var(--surface);padding:16px 16px 18px}
 .meta{margin:0;color:var(--dust);font-size:.78rem;letter-spacing:.06em}
 .c{font-weight:600;letter-spacing:.14em;text-transform:uppercase}
 .c-an{color:#7a8b96}.c-ca{color:#a8823c}.c-op{color:#8b7a96}.c-ma{color:#a83030}.c-glo,.c-doc{color:var(--pale)}.c-serie{color:var(--glow)}
 .ser,.s{color:var(--pale);font-style:italic;font-size:.85rem}.ser{margin:4px 0 0}.s{display:block;margin-top:2px}
 .top h2{font-family:'EB Garamond',serif;font-weight:600;font-size:1.65rem;line-height:1.15;color:var(--bone);margin:8px 0 8px}
+[lang=ar] h2,[lang=ar] .t,[lang=he] h2,[lang=he] .t,[lang=zh] h2,[lang=zh] .t{font-family:inherit}
 .top h2 a{text-decoration:none}
 .sum{margin:0 0 16px;color:var(--pale);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.cta{display:block;text-align:center;background:var(--blood);border:1px solid var(--ember);color:var(--bone);text-decoration:none;font-weight:600;font-size:.9rem;letter-spacing:.08em;padding:15px 16px;border-radius:2px}
+.cta{display:block;text-align:center;background:var(--blood);border:1px solid var(--ember);color:var(--bone);text-decoration:none;font-weight:600;font-size:.9rem;letter-spacing:.06em;padding:15px 16px;border-radius:2px}
+.cta::after{content:" →"}[dir=rtl] .cta::after{content:" ←"}
 .cta:active,.cta:hover{background:var(--ember)}
 .lh{margin:26px 0 4px;color:var(--dust);font-size:.72rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase}
 .list{list-style:none;margin:0;padding:0}
@@ -64,33 +82,31 @@ html[data-lang=it] .v-en,html[data-lang=en] .v-it{display:none}
 .list .meta{margin:0 0 3px;font-size:.72rem}
 .t{display:block;color:var(--bone);font-family:'EB Garamond',serif;font-size:1.16rem;line-height:1.25}
 .all{margin:18px 0 0;text-align:center}.all a{color:var(--glow);font-size:.9rem}
-.follow{margin:28px 0 0;padding:18px;background:var(--surface);border:1px solid var(--line);border-left:2px solid var(--ember)}
+.follow{margin:28px 0 0;padding:18px;background:var(--surface);border:1px solid var(--line);border-inline-start:2px solid var(--ember)}
 .follow h3{margin:0 0 6px;font-family:'EB Garamond',serif;font-size:1.25rem;color:var(--bone);font-weight:600}
+[lang=ar] .follow h3,[lang=he] .follow h3,[lang=zh] .follow h3{font-family:inherit}
 .follow p{margin:0 0 14px;color:var(--pale);font-size:.92rem}
 .fb{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 .b{display:block;text-align:center;text-decoration:none;border:1px solid var(--line);color:var(--ghost);padding:12px 6px;font-size:.84rem;font-weight:600;border-radius:2px}
 .b.tg{grid-column:1/-1;background:var(--blood);border-color:var(--ember);color:var(--bone)}
-.langs{margin:26px 0 0;text-align:center;font-size:.85rem;color:var(--dust)}
-.langs p{margin:0 0 6px;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase}
-.langs a{display:inline-block;margin:3px 6px;color:var(--pale)}
 footer{margin:24px 0 0;padding:16px 0;border-top:1px solid var(--line);text-align:center;font-size:.8rem;color:var(--ash)}
 footer a{color:var(--dust)}.ck{background:none;border:0;padding:0;color:var(--dust);font:inherit;text-decoration:underline;cursor:pointer}
 #bar{position:fixed;left:0;right:0;bottom:0;z-index:200;background:rgba(8,8,8,.97);border-top:1px solid var(--blood);padding:10px 14px calc(10px + env(safe-area-inset-bottom))}
 #bar .in{max-width:560px;margin:0 auto;display:flex;align-items:center;gap:10px}
 #bar p{flex:1;margin:0;font-size:.86rem;color:var(--ghost)}
-#bar .go{background:var(--blood);border:1px solid var(--ember);color:var(--bone);text-decoration:none;font-weight:600;font-size:.82rem;padding:9px 16px;border-radius:2px}
+#bar .go{background:var(--blood);border:1px solid var(--ember);color:var(--bone);text-decoration:none;font-weight:600;font-size:.82rem;padding:9px 16px;border-radius:2px;white-space:nowrap}
 #bar .x{background:none;border:0;color:var(--dust);font-size:1.3rem;line-height:1;padding:6px;cursor:pointer}
 html.nobar #bar{display:none}html.nobar body{padding-bottom:0}
-html[data-lang=it] #bar .en,html[data-lang=en] #bar .it{display:none}</style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "@id": "https://iwillnotlookaway.org/feed/", "url": "https://iwillnotlookaway.org/feed/", "name": "I Will Not Look Away — Le ultime pubblicazioni", "description": "Le ultime analisi e notizie di I Will Not Look Away su diritto internazionale e geopolitica, dalla più recente. In italiano e in inglese.", "inLanguage": ["it", "en"], "isPartOf": {"@type": "WebSite", "name": "I Will Not Look Away", "url": "https://iwillnotlookaway.org/"}, "publisher": {"@type": "Organization", "name": "I Will Not Look Away", "url": "https://iwillnotlookaway.org/", "logo": {"@type": "ImageObject", "url": "https://iwillnotlookaway.org/logo.png"}}, "mainEntity": {"@type": "ItemList", "itemListOrder": "https://schema.org/ItemListOrderDescending", "numberOfItems": 16, "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://iwillnotlookaway.org/s/it/nd-nigeria-al-voto.html", "name": "La Nigeria al voto: cento milioni di elettori, meno occhi europei"}, {"@type": "ListItem", "position": 2, "url": "https://iwillnotlookaway.org/s/it/glo-nigeria.html", "name": "Nigeria: i popoli, la storia, chi combatte e perché"}, {"@type": "ListItem", "position": 3, "url": "https://iwillnotlookaway.org/s/it/serie-una-terra-parte-1.html", "name": "Una terra e i suoi popoli — Parte I: dall'antichità al 1949"}, {"@type": "ListItem", "position": 4, "url": "https://iwillnotlookaway.org/s/it/glo-genocidio.html", "name": "Genocidio: la definizione più stretta del diritto internazionale, e perché è quasi impossibile da provare"}, {"@type": "ListItem", "position": 5, "url": "https://iwillnotlookaway.org/s/it/glo-cig.html", "name": "La Corte Internazionale di Giustizia: cos’è, come funziona, e perché non è la CPI"}, {"@type": "ListItem", "position": 6, "url": "https://iwillnotlookaway.org/s/it/nd-awa-arariboia.html", "name": "Gli Awá di Arariboia e il dovere di proteggere chi non vuole essere trovato"}, {"@type": "ListItem", "position": 7, "url": "https://iwillnotlookaway.org/s/it/nd-nove-arsenali.html", "name": "Nove arsenali, un trattato e un silenzio: la Corea del Nord dopo Shenzhen"}, {"@type": "ListItem", "position": 8, "url": "https://iwillnotlookaway.org/s/it/glo-corea-del-nord.html", "name": "Corea del Nord: il popolo, la storia, il regime e la bomba"}, {"@type": "ListItem", "position": 9, "url": "https://iwillnotlookaway.org/s/it/nd-cpi-shenzhen.html", "name": "Tre firme contro la Corte: a Shenzhen Washington, Mosca e Pechino chiedono l'immunità per chi governa"}, {"@type": "ListItem", "position": 10, "url": "https://iwillnotlookaway.org/s/it/op-due-pesi.html", "name": "Due pesi, due misure, una legge"}, {"@type": "ListItem", "position": 11, "url": "https://iwillnotlookaway.org/s/it/nd-legge-antisemitismo.html", "name": "La legge che definisce l'antisemitismo: che cosa dice, che cosa non dice"}, {"@type": "ListItem", "position": 12, "url": "https://iwillnotlookaway.org/s/it/doc-legge-antisemitismo.html", "name": "Legge sull'antisemitismo 2026: testo consolidato con le norme richiamate"}, {"@type": "ListItem", "position": 13, "url": "https://iwillnotlookaway.org/s/it/serie-chi-possiede-le-macchine.html", "name": "Chi possiede le macchine"}, {"@type": "ListItem", "position": 14, "url": "https://iwillnotlookaway.org/s/it/nd-armi-autonome-ginevra.html", "name": "Armi autonome, la settimana di Ginevra: gli Stati decidono se le macchine che scelgono chi colpire avranno regole"}, {"@type": "ListItem", "position": 15, "url": "https://iwillnotlookaway.org/s/it/nd-elezioni-israele-2026.html", "name": "Israele dopo il voto: la maggioranza che non sa governare, il voto arabo sotto accusa, le elezioni palestinesi rinviate"}, {"@type": "ListItem", "position": 16, "url": "https://iwillnotlookaway.org/s/it/nd-regole-che-hanno-scritto.html", "name": "Le regole che hanno scritto: come gli Stati Uniti costruirono l'ordine del 1945, e le prime eccezioni"}]}}</script>
+.v{display:none}html[data-lang=it] .v-it,html[data-lang=en] .v-en,html[data-lang=fr] .v-fr,html[data-lang=de] .v-de,html[data-lang=es] .v-es,html[data-lang=pt] .v-pt,html[data-lang=tr] .v-tr,html[data-lang=ru] .v-ru,html[data-lang=zh] .v-zh,html[data-lang=ar] .v-ar,html[data-lang=he] .v-he{display:revert}html[data-lang=it] .sw a[data-l=it],html[data-lang=en] .sw a[data-l=en],html[data-lang=fr] .sw a[data-l=fr],html[data-lang=de] .sw a[data-l=de],html[data-lang=es] .sw a[data-l=es],html[data-lang=pt] .sw a[data-l=pt],html[data-lang=tr] .sw a[data-l=tr],html[data-lang=ru] .sw a[data-l=ru],html[data-lang=zh] .sw a[data-l=zh],html[data-lang=ar] .sw a[data-l=ar],html[data-lang=he] .sw a[data-l=he]{background:var(--blood);color:var(--bone);border-color:var(--ember)}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "@id": "https://iwillnotlookaway.org/feed/", "url": "https://iwillnotlookaway.org/feed/", "name": "I Will Not Look Away — Le ultime pubblicazioni", "description": "Le ultime analisi e notizie di I Will Not Look Away su diritto internazionale e geopolitica, dalla più recente. In 11 lingue.", "inLanguage": ["it", "en", "fr", "de", "es", "pt", "tr", "ru", "zh", "ar", "he"], "isPartOf": {"@type": "WebSite", "name": "I Will Not Look Away", "url": "https://iwillnotlookaway.org/"}, "publisher": {"@type": "Organization", "name": "I Will Not Look Away", "url": "https://iwillnotlookaway.org/", "logo": {"@type": "ImageObject", "url": "https://iwillnotlookaway.org/logo.png"}}, "mainEntity": {"@type": "ItemList", "itemListOrder": "https://schema.org/ItemListOrderDescending", "numberOfItems": 16, "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://iwillnotlookaway.org/s/it/nd-nigeria-al-voto.html", "name": "La Nigeria al voto: cento milioni di elettori, meno occhi europei"}, {"@type": "ListItem", "position": 2, "url": "https://iwillnotlookaway.org/s/it/glo-nigeria.html", "name": "Nigeria: i popoli, la storia, chi combatte e perché"}, {"@type": "ListItem", "position": 3, "url": "https://iwillnotlookaway.org/s/it/serie-una-terra-parte-1.html", "name": "Una terra e i suoi popoli — Parte I: dall'antichità al 1949"}, {"@type": "ListItem", "position": 4, "url": "https://iwillnotlookaway.org/s/it/glo-genocidio.html", "name": "Genocidio: la definizione più stretta del diritto internazionale, e perché è quasi impossibile da provare"}, {"@type": "ListItem", "position": 5, "url": "https://iwillnotlookaway.org/s/it/glo-cig.html", "name": "La Corte Internazionale di Giustizia: cos’è, come funziona, e perché non è la CPI"}, {"@type": "ListItem", "position": 6, "url": "https://iwillnotlookaway.org/s/it/nd-awa-arariboia.html", "name": "Gli Awá di Arariboia e il dovere di proteggere chi non vuole essere trovato"}, {"@type": "ListItem", "position": 7, "url": "https://iwillnotlookaway.org/s/it/nd-nove-arsenali.html", "name": "Nove arsenali, un trattato e un silenzio: la Corea del Nord dopo Shenzhen"}, {"@type": "ListItem", "position": 8, "url": "https://iwillnotlookaway.org/s/it/glo-corea-del-nord.html", "name": "Corea del Nord: il popolo, la storia, il regime e la bomba"}, {"@type": "ListItem", "position": 9, "url": "https://iwillnotlookaway.org/s/it/nd-cpi-shenzhen.html", "name": "Tre firme contro la Corte: a Shenzhen Washington, Mosca e Pechino chiedono l'immunità per chi governa"}, {"@type": "ListItem", "position": 10, "url": "https://iwillnotlookaway.org/s/it/op-due-pesi.html", "name": "Due pesi, due misure, una legge"}, {"@type": "ListItem", "position": 11, "url": "https://iwillnotlookaway.org/s/it/nd-legge-antisemitismo.html", "name": "La legge che definisce l'antisemitismo: che cosa dice, che cosa non dice"}, {"@type": "ListItem", "position": 12, "url": "https://iwillnotlookaway.org/s/it/doc-legge-antisemitismo.html", "name": "Legge sull'antisemitismo 2026: testo consolidato con le norme richiamate"}, {"@type": "ListItem", "position": 13, "url": "https://iwillnotlookaway.org/s/it/serie-chi-possiede-le-macchine.html", "name": "Chi possiede le macchine"}, {"@type": "ListItem", "position": 14, "url": "https://iwillnotlookaway.org/s/it/nd-armi-autonome-ginevra.html", "name": "Armi autonome, la settimana di Ginevra: gli Stati decidono se le macchine che scelgono chi colpire avranno regole"}, {"@type": "ListItem", "position": 15, "url": "https://iwillnotlookaway.org/s/it/nd-elezioni-israele-2026.html", "name": "Israele dopo il voto: la maggioranza che non sa governare, il voto arabo sotto accusa, le elezioni palestinesi rinviate"}, {"@type": "ListItem", "position": 16, "url": "https://iwillnotlookaway.org/s/it/nd-regole-che-hanno-scritto.html", "name": "Le regole che hanno scritto: come gli Stati Uniti costruirono l'ordine del 1945, e le prime eccezioni"}]}}</script>
 </head>
 <body>
 <div class="wrap">
 <header>
 <a href="/" aria-label="I Will Not Look Away"><img class="logo" src="/logo.png" width="1603" height="539" alt="I Will Not Look Away"/></a>
 <h1 class="vh">I Will Not Look Away — Le ultime pubblicazioni / Latest publications</h1>
-<p class="sub"><span class="v v-it">Diritto internazionale e geopolitica: fatti, sentenze, fonti primarie.</span><span class="v v-en" lang="en">International law and geopolitics: facts, rulings, primary sources.</span></p>
-<nav class="sw" aria-label="Lingua / Language"><a href="?lang=it" data-l="it" hreflang="it">IT</a><a href="?lang=en" data-l="en" hreflang="en">EN</a></nav>
+<p class="sub"><span class="v v-it" lang="it">Diritto internazionale e geopolitica: fatti, sentenze, fonti primarie.</span><span class="v v-en" lang="en">International law and geopolitics: facts, rulings, primary sources.</span><span class="v v-fr" lang="fr">Droit international et géopolitique : faits, décisions, sources primaires.</span><span class="v v-de" lang="de">Völkerrecht und Geopolitik: Fakten, Urteile, Primärquellen.</span><span class="v v-es" lang="es">Derecho internacional y geopolítica: hechos, sentencias, fuentes primarias.</span><span class="v v-pt" lang="pt">Direito internacional e geopolítica: factos, decisões, fontes primárias.</span><span class="v v-tr" lang="tr">Uluslararası hukuk ve jeopolitik: olgular, kararlar, birincil kaynaklar.</span><span class="v v-ru" lang="ru">Международное право и геополитика: факты, решения, первоисточники.</span><span class="v v-zh" lang="zh">国际法与地缘政治：事实、裁决、原始资料。</span><span class="v v-ar" lang="ar">القانون الدولي والجغرافيا السياسية: وقائع وأحكام ومصادر أولية.</span><span class="v v-he" lang="he">משפט בינלאומי וגיאופוליטיקה: עובדות, פסיקות, מקורות ראשוניים.</span></p>
+<nav class="sw" aria-label="Lingua / Language"><a href="?lang=it" data-l="it" hreflang="it" lang="it" title="Italiano">IT</a><a href="?lang=en" data-l="en" hreflang="en" lang="en" title="English">EN</a><a href="?lang=fr" data-l="fr" hreflang="fr" lang="fr" title="Français">FR</a><a href="?lang=de" data-l="de" hreflang="de" lang="de" title="Deutsch">DE</a><a href="?lang=es" data-l="es" hreflang="es" lang="es" title="Español">ES</a><a href="?lang=pt" data-l="pt" hreflang="pt" lang="pt" title="Português">PT</a><a href="?lang=tr" data-l="tr" hreflang="tr" lang="tr" title="Türkçe">TR</a><a href="?lang=ru" data-l="ru" hreflang="ru" lang="ru" title="Русский">RU</a><a href="?lang=zh" data-l="zh" hreflang="zh" lang="zh" title="中文">中文</a><a href="?lang=ar" data-l="ar" hreflang="ar" lang="ar" title="العربية">AR</a><a href="?lang=he" data-l="he" hreflang="he" lang="he" title="עברית">HE</a></nav>
 </header>
 <main>
 <section class="v v-it" lang="it">
@@ -99,7 +115,7 @@ html[data-lang=it] #bar .en,html[data-lang=en] #bar .it{display:none}</style>
 <p class="meta"><span class="c c-an">Analisi</span> · <time datetime="2026-12-02">2 dicembre 2026</time></p>
 <h2><a href="https://iwillnotlookaway.org/s/it/nd-nigeria-al-voto.html">La Nigeria al voto: cento milioni di elettori, meno occhi europei</a></h2>
 <p class="sum">Il 16 gennaio vota il più grande elettorato d&#x27;Africa. L&#x27;opposizione si è assottigliata, la candidatura del principale sfidante è appesa a un appello, la legge elettorale ha lasciato un&#x27;eccezione proprio dove il voto del 2023 si era incrinato, e gli osservatori europei saranno al massimo quattro.</p>
-<a class="cta" href="https://iwillnotlookaway.org/s/it/nd-nigeria-al-voto.html" data-umami-event="feed-cta-it">Leggi l&#x27;analisi completa →</a>
+<a class="cta" href="https://iwillnotlookaway.org/s/it/nd-nigeria-al-voto.html" data-umami-event="feed-cta-it">Leggi l&#x27;analisi completa</a>
 </article>
 <h3 class="lh">Le uscite precedenti</h3>
 <ol class="list">
@@ -119,7 +135,7 @@ html[data-lang=it] #bar .en,html[data-lang=en] #bar .it{display:none}</style>
 <li><a href="https://iwillnotlookaway.org/s/it/nd-elezioni-israele-2026.html"><span class="meta"><span class="c c-an">Analisi</span> · <time datetime="2026-11-10">10 novembre 2026</time></span><span class="t">Israele dopo il voto: la maggioranza che non sa governare, il voto arabo sotto accusa, le elezioni palestinesi rinviate</span></a></li>
 <li><a href="https://iwillnotlookaway.org/s/it/nd-regole-che-hanno-scritto.html"><span class="meta"><span class="c c-an">Analisi</span> · <time datetime="2026-11-10">10 novembre 2026</time></span><span class="t">Le regole che hanno scritto: come gli Stati Uniti costruirono l&#x27;ordine del 1945, e le prime eccezioni</span></a></li>
 </ol>
-<p class="all"><a href="/">Tutte le pubblicazioni sul sito →</a></p>
+<p class="all"><a href="/">Tutte le pubblicazioni sul sito</a></p>
 <aside class="follow">
 <h3>Ricevi le prossime direttamente</h3>
 <p>Ogni nuova pubblicazione arriva sul canale Telegram e nel feed RSS, senza passare dall&#x27;algoritmo dei social.</p>
@@ -129,9 +145,6 @@ html[data-lang=it] #bar .en,html[data-lang=en] #bar .it{display:none}</style>
 <a class="b" href="https://www.facebook.com/iwillnotlookaway" rel="noopener" data-umami-event="feed-facebook-it">Facebook</a>
 <a class="b" href="https://www.linkedin.com/company/iwillnotlookaway" rel="noopener" data-umami-event="feed-linkedin-it">LinkedIn</a>
 </div></aside>
-<nav class="langs" aria-label="Altre lingue"><p>Altre lingue</p>
-<a href="/" hreflang="it" lang="it">Italiano</a> <a href="/en/" hreflang="en" lang="en">English</a> <a href="/fr/" hreflang="fr" lang="fr">Français</a> <a href="/de/" hreflang="de" lang="de">Deutsch</a> <a href="/es/" hreflang="es" lang="es">Español</a> <a href="/pt/" hreflang="pt" lang="pt">Português</a> <a href="/tr/" hreflang="tr" lang="tr">Türkçe</a> <a href="/ru/" hreflang="ru" lang="ru">Русский</a> <a href="/zh/" hreflang="zh" lang="zh">中文</a> <a href="/ar/" hreflang="ar" lang="ar">العربية</a> <a href="/he/" hreflang="he" lang="he">עברית</a>
-</nav>
 <footer><a href="/s/it/note-legali.html">Note legali</a> · <a href="/s/it/privacy.html">Privacy e cookie</a> · <button type="button" class="ck" data-iwnla-cookie>Gestisci cookie</button></footer>
 </section>
 <section class="v v-en" lang="en">
@@ -140,7 +153,7 @@ html[data-lang=it] #bar .en,html[data-lang=en] #bar .it{display:none}</style>
 <p class="meta"><span class="c c-an">Analysis</span> · <time datetime="2026-12-02">2 December 2026</time></p>
 <h2><a href="https://iwillnotlookaway.org/s/en/nd-nigeria-goes-to-the-polls.html">Nigeria goes to the polls: a hundred million voters, fewer European eyes</a></h2>
 <p class="sum">On 16 January Africa&#x27;s largest electorate votes. The opposition has thinned, the main challenger&#x27;s candidacy hangs on an appeal, the electoral law has left an exception precisely where the 2023 vote cracked, and there will be at most four European observers.</p>
-<a class="cta" href="https://iwillnotlookaway.org/s/en/nd-nigeria-goes-to-the-polls.html" data-umami-event="feed-cta-en">Read the full analysis →</a>
+<a class="cta" href="https://iwillnotlookaway.org/s/en/nd-nigeria-goes-to-the-polls.html" data-umami-event="feed-cta-en">Read the full analysis</a>
 </article>
 <h3 class="lh">Earlier publications</h3>
 <ol class="list">
@@ -160,7 +173,7 @@ html[data-lang=it] #bar .en,html[data-lang=en] #bar .it{display:none}</style>
 <li><a href="https://iwillnotlookaway.org/s/en/nd-rules-they-wrote.html"><span class="meta"><span class="c c-an">Analysis</span> · <time datetime="2026-11-10">10 November 2026</time></span><span class="t">The rules they wrote: how the United States built the 1945 order, and the first exceptions</span></a></li>
 <li><a href="https://iwillnotlookaway.org/s/en/m-riarmo.html"><span class="meta"><span class="c c-ma">Manifesto</span> · <time datetime="2026-11-08">8 November 2026</time></span><span class="t">Needs first, then the number</span></a></li>
 </ol>
-<p class="all"><a href="/en/">All publications on the site →</a></p>
+<p class="all"><a href="/en/">All publications on the site</a></p>
 <aside class="follow">
 <h3>Get the next ones directly</h3>
 <p>Every new publication goes out on the Telegram channel and the RSS feed, with no social-media algorithm in between.</p>
@@ -170,18 +183,357 @@ html[data-lang=it] #bar .en,html[data-lang=en] #bar .it{display:none}</style>
 <a class="b" href="https://www.facebook.com/iwillnotlookaway" rel="noopener" data-umami-event="feed-facebook-en">Facebook</a>
 <a class="b" href="https://www.linkedin.com/company/iwillnotlookaway" rel="noopener" data-umami-event="feed-linkedin-en">LinkedIn</a>
 </div></aside>
-<nav class="langs" aria-label="Other languages"><p>Other languages</p>
-<a href="/" hreflang="it" lang="it">Italiano</a> <a href="/en/" hreflang="en" lang="en">English</a> <a href="/fr/" hreflang="fr" lang="fr">Français</a> <a href="/de/" hreflang="de" lang="de">Deutsch</a> <a href="/es/" hreflang="es" lang="es">Español</a> <a href="/pt/" hreflang="pt" lang="pt">Português</a> <a href="/tr/" hreflang="tr" lang="tr">Türkçe</a> <a href="/ru/" hreflang="ru" lang="ru">Русский</a> <a href="/zh/" hreflang="zh" lang="zh">中文</a> <a href="/ar/" hreflang="ar" lang="ar">العربية</a> <a href="/he/" hreflang="he" lang="he">עברית</a>
-</nav>
 <footer><a href="/s/en/legal-notice.html">Legal notice</a> · <a href="/s/en/privacy.html">Privacy and cookies</a> · <button type="button" class="ck" data-iwnla-cookie>Manage cookies</button></footer>
+</section>
+<section class="v v-fr" lang="fr">
+<article class="top">
+<p class="k">Dernière publication</p>
+<p class="meta"><span class="c c-an">Analyse</span> · <time datetime="2026-12-02">2 décembre 2026</time></p>
+<h2><a href="https://iwillnotlookaway.org/s/fr/nd-le-nigeria-aux-urnes.html">Le Nigeria aux urnes : cent millions d&#x27;électeurs, moins d&#x27;yeux européens</a></h2>
+<p class="sum">Le 16 janvier vote le plus grand électorat d&#x27;Afrique. L&#x27;opposition s&#x27;est amenuisée, la candidature du principal challenger est suspendue à un appel, la loi électorale a laissé une exception précisément là où le scrutin de 2023 s&#x27;était fissuré, et les observateurs européens seront quatre au plus.</p>
+<a class="cta" href="https://iwillnotlookaway.org/s/fr/nd-le-nigeria-aux-urnes.html" data-umami-event="feed-cta-fr">Lire l&#x27;analyse complète</a>
+</article>
+<h3 class="lh">Publications précédentes</h3>
+<ol class="list">
+<li><a href="https://iwillnotlookaway.org/s/fr/glo-nigeria.html"><span class="meta"><span class="c c-glo">Glossaire</span> · <time datetime="2026-12-02">2 décembre 2026</time></span><span class="t">Nigeria : les peuples, l&#x27;histoire, qui combat et pourquoi</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/fr/serie-une-terre-partie-1.html"><span class="meta"><span class="c c-serie">Série</span> · <time datetime="2026-11-29">29 novembre 2026</time></span><span class="t">Une terre et ses peuples — Partie I : de l&#x27;Antiquité à 1949</span><span class="s">8 articles publiés ensemble</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/fr/glo-genocide.html"><span class="meta"><span class="c c-glo">Glossaire</span> · <time datetime="2026-11-23">23 novembre 2026</time></span><span class="t">Génocide : la définition la plus stricte du droit international, et pourquoi elle est presque impossible à prouver</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/fr/glo-cij.html"><span class="meta"><span class="c c-glo">Glossaire</span> · <time datetime="2026-11-23">23 novembre 2026</time></span><span class="t">La Cour internationale de Justice : ce qu’elle est, comment elle fonctionne, et pourquoi ce n’est pas la CPI</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/fr/nd-awa-arariboia.html"><span class="meta"><span class="c c-an">Analyse</span> · <time datetime="2026-11-22">22 novembre 2026</time></span><span class="t">Les Awá d&#x27;Arariboia et le devoir de protéger ceux qui ne veulent pas être trouvés</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/fr/nd-neuf-arsenaux.html"><span class="meta"><span class="c c-an">Analyse</span> · <time datetime="2026-11-21">21 novembre 2026</time></span><span class="t">Neuf arsenaux, un traité et un silence : la Corée du Nord après Shenzhen</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/fr/glo-corea-del-nord.html"><span class="meta"><span class="c c-glo">Glossaire</span> · <time datetime="2026-11-21">21 novembre 2026</time></span><span class="t">Corée du Nord : le peuple, l&#x27;histoire, le régime et la bombe</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/fr/nd-cpi-shenzhen.html"><span class="meta"><span class="c c-ca">Actualité</span> · <time datetime="2026-11-19">19 novembre 2026</time></span><span class="t">Trois signatures contre la Cour : à Shenzhen, Washington, Moscou et Pékin réclament l&#x27;immunité pour ceux qui gouvernent</span><span class="s">Série « La Cour assiégée » · 6 sur 7</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/fr/op-deux-poids.html"><span class="meta"><span class="c c-op">Opinion</span> · <time datetime="2026-11-18">18 novembre 2026</time></span><span class="t">Deux poids, deux mesures, une loi</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/fr/nd-loi-antisemitisme.html"><span class="meta"><span class="c c-an">Analyse</span> · <time datetime="2026-11-18">18 novembre 2026</time></span><span class="t">La loi qui définit l&#x27;antisémitisme : ce qu&#x27;elle dit, ce qu&#x27;elle tait</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/fr/serie-a-qui-appartiennent-les-machines.html"><span class="meta"><span class="c c-serie">Série</span> · <time datetime="2026-11-17">17 novembre 2026</time></span><span class="t">À qui appartiennent les machines</span><span class="s">2 articles publiés ensemble</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/fr/nd-armes-autonomes-geneve.html"><span class="meta"><span class="c c-ca">Actualité</span> · <time datetime="2026-11-12">12 novembre 2026</time></span><span class="t">Armes autonomes, la semaine de Genève : les États décident si les machines qui choisissent qui frapper auront des règles</span><span class="s">Série « Intelligence artificielle » · 6 sur 7</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/fr/nd-elections-israel-2026.html"><span class="meta"><span class="c c-an">Analyse</span> · <time datetime="2026-11-10">10 novembre 2026</time></span><span class="t">Israël après le vote : une majorité qui ne sait pas gouverner, le vote arabe mis en accusation, les élections palestiniennes reportées</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/fr/nd-regles-quils-ont-ecrites.html"><span class="meta"><span class="c c-an">Analyse</span> · <time datetime="2026-11-10">10 novembre 2026</time></span><span class="t">Les règles qu&#x27;ils ont écrites : comment les États-Unis ont bâti l&#x27;ordre de 1945, et les premières exceptions</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/fr/m-riarmo.html"><span class="meta"><span class="c c-ma">Manifeste</span> · <time datetime="2026-11-08">8 novembre 2026</time></span><span class="t">D&#x27;abord les besoins, ensuite le chiffre</span></a></li>
+</ol>
+<p class="all"><a href="/fr/">Toutes les publications du site</a></p>
+<aside class="follow">
+<h3>Recevez les prochaines directement</h3>
+<p>Chaque nouvelle publication arrive sur la chaîne Telegram et dans le flux RSS, sans passer par l&#x27;algorithme des réseaux sociaux.</p>
+<div class="fb">
+<a class="b tg" href="https://t.me/iwillnotlookaway" rel="noopener" data-umami-event="feed-telegram-fr">Chaîne Telegram</a>
+<a class="b" href="/s/fr/feed.xml" type="application/rss+xml" data-umami-event="feed-rss-fr">Flux RSS</a>
+<a class="b" href="https://www.facebook.com/iwillnotlookaway" rel="noopener" data-umami-event="feed-facebook-fr">Facebook</a>
+<a class="b" href="https://www.linkedin.com/company/iwillnotlookaway" rel="noopener" data-umami-event="feed-linkedin-fr">LinkedIn</a>
+</div></aside>
+<footer><a href="/s/fr/mentions-legales.html">Mentions légales</a> · <a href="/s/fr/confidentialite.html">Confidentialité et cookies</a> · <button type="button" class="ck" data-iwnla-cookie>Gérer les cookies</button></footer>
+</section>
+<section class="v v-de" lang="de">
+<article class="top">
+<p class="k">Neueste Veröffentlichung</p>
+<p class="meta"><span class="c c-an">Analyse</span> · <time datetime="2026-12-02">2. Dezember 2026</time></p>
+<h2><a href="https://iwillnotlookaway.org/s/de/nd-nigeria-waehlt.html">Nigeria wählt: hundert Millionen Wähler, weniger europäische Augen</a></h2>
+<p class="sum">Am 16. Januar wählt die größte Wählerschaft Afrikas. Die Opposition ist geschrumpft, die Kandidatur des wichtigsten Herausforderers hängt an einer Berufung, das Wahlgesetz hat eine Ausnahme genau dort gelassen, wo die Wahl von 2023 Risse bekommen hatte, und aus Europa kommen höchstens vier Beobachter.</p>
+<a class="cta" href="https://iwillnotlookaway.org/s/de/nd-nigeria-waehlt.html" data-umami-event="feed-cta-de">Die ganze Analyse lesen</a>
+</article>
+<h3 class="lh">Frühere Veröffentlichungen</h3>
+<ol class="list">
+<li><a href="https://iwillnotlookaway.org/s/de/glo-nigeria.html"><span class="meta"><span class="c c-glo">Glossar</span> · <time datetime="2026-12-02">2. Dezember 2026</time></span><span class="t">Nigeria: die Völker, die Geschichte, wer kämpft und warum</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/de/serie-ein-land-teil-1.html"><span class="meta"><span class="c c-serie">Serie</span> · <time datetime="2026-11-29">29. November 2026</time></span><span class="t">Ein Land und seine Völker — Teil I: von der Antike bis 1949</span><span class="s">8 Beiträge, gemeinsam veröffentlicht</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/de/glo-igh.html"><span class="meta"><span class="c c-glo">Glossar</span> · <time datetime="2026-11-23">23. November 2026</time></span><span class="t">Der Internationale Gerichtshof: was er ist, wie er funktioniert, und warum er nicht der IStGH ist</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/de/glo-volkermord.html"><span class="meta"><span class="c c-glo">Glossar</span> · <time datetime="2026-11-23">23. November 2026</time></span><span class="t">Völkermord: die engste Definition des Völkerrechts, und warum sie fast unmöglich zu beweisen ist</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/de/nd-awa-arariboia.html"><span class="meta"><span class="c c-an">Analyse</span> · <time datetime="2026-11-22">22. November 2026</time></span><span class="t">Die Awá von Arariboia und die Pflicht, jene zu schützen, die nicht gefunden werden wollen</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/de/nd-neun-arsenale.html"><span class="meta"><span class="c c-an">Analyse</span> · <time datetime="2026-11-21">21. November 2026</time></span><span class="t">Neun Arsenale, ein Vertrag und ein Schweigen: Nordkorea nach Shenzhen</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/de/glo-corea-del-nord.html"><span class="meta"><span class="c c-glo">Glossar</span> · <time datetime="2026-11-21">21. November 2026</time></span><span class="t">Nordkorea: das Volk, die Geschichte, das Regime und die Bombe</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/de/nd-istgh-shenzhen.html"><span class="meta"><span class="c c-ca">Aktuelles</span> · <time datetime="2026-11-19">19. November 2026</time></span><span class="t">Drei Unterschriften gegen den Gerichtshof: In Shenzhen fordern Washington, Moskau und Peking Immunität für die Regierenden</span><span class="s">Serie „Der Gerichtshof unter Belagerung“ · 6 von 7</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/de/nd-antisemitismus-gesetz.html"><span class="meta"><span class="c c-an">Analyse</span> · <time datetime="2026-11-18">18. November 2026</time></span><span class="t">Das Gesetz, das Antisemitismus definiert: was es sagt, was es verschweigt</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/de/op-zweierlei-mass.html"><span class="meta"><span class="c c-op">Meinung</span> · <time datetime="2026-11-18">18. November 2026</time></span><span class="t">Zweierlei Maß, ein Gesetz</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/de/serie-wem-gehoeren-die-maschinen.html"><span class="meta"><span class="c c-serie">Serie</span> · <time datetime="2026-11-17">17. November 2026</time></span><span class="t">Wem gehören die Maschinen</span><span class="s">2 Beiträge, gemeinsam veröffentlicht</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/de/nd-autonome-waffen-genf.html"><span class="meta"><span class="c c-ca">Aktuelles</span> · <time datetime="2026-11-12">12. November 2026</time></span><span class="t">Autonome Waffen, die Genfer Woche: Die Staaten entscheiden, ob Maschinen, die wählen, wen sie treffen, Regeln bekommen</span><span class="s">Serie „Künstliche Intelligenz“ · 6 von 7</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/de/nd-regeln-die-sie-schrieben.html"><span class="meta"><span class="c c-an">Analyse</span> · <time datetime="2026-11-10">10. November 2026</time></span><span class="t">Die Regeln, die sie schrieben: wie die Vereinigten Staaten die Ordnung von 1945 errichteten, und die ersten Ausnahmen</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/de/nd-wahl-israel-2026.html"><span class="meta"><span class="c c-an">Analyse</span> · <time datetime="2026-11-10">10. November 2026</time></span><span class="t">Israel nach der Wahl: eine Mehrheit, die nicht regieren kann, die arabische Stimme unter Verdacht, die palästinensischen Wahlen verschoben</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/de/m-riarmo.html"><span class="meta"><span class="c c-ma">Manifest</span> · <time datetime="2026-11-08">8. November 2026</time></span><span class="t">Erst der Bedarf, dann die Zahl</span></a></li>
+</ol>
+<p class="all"><a href="/de/">Alle Veröffentlichungen auf der Website</a></p>
+<aside class="follow">
+<h3>Die nächsten direkt erhalten</h3>
+<p>Jede neue Veröffentlichung erscheint im Telegram-Kanal und im RSS-Feed, ohne den Umweg über den Algorithmus der sozialen Netzwerke.</p>
+<div class="fb">
+<a class="b tg" href="https://t.me/iwillnotlookaway" rel="noopener" data-umami-event="feed-telegram-de">Telegram-Kanal</a>
+<a class="b" href="/s/de/feed.xml" type="application/rss+xml" data-umami-event="feed-rss-de">RSS-Feed</a>
+<a class="b" href="https://www.facebook.com/iwillnotlookaway" rel="noopener" data-umami-event="feed-facebook-de">Facebook</a>
+<a class="b" href="https://www.linkedin.com/company/iwillnotlookaway" rel="noopener" data-umami-event="feed-linkedin-de">LinkedIn</a>
+</div></aside>
+<footer><a href="/s/de/rechtliche-hinweise.html">Rechtliche Hinweise</a> · <a href="/s/de/datenschutz.html">Datenschutz und Cookies</a> · <button type="button" class="ck" data-iwnla-cookie>Cookies verwalten</button></footer>
+</section>
+<section class="v v-es" lang="es">
+<article class="top">
+<p class="k">Última publicación</p>
+<p class="meta"><span class="c c-an">Análisis</span> · <time datetime="2026-12-02">2 de diciembre de 2026</time></p>
+<h2><a href="https://iwillnotlookaway.org/s/es/nd-nigeria-vota.html">Nigeria vota: cien millones de electores, menos ojos europeos</a></h2>
+<p class="sum">El 16 de enero vota el mayor electorado de África. La oposición se ha reducido, la candidatura del principal aspirante pende de una apelación, la ley electoral ha dejado una excepción justo donde el voto de 2023 se había resquebrajado, y los observadores europeos serán como mucho cuatro.</p>
+<a class="cta" href="https://iwillnotlookaway.org/s/es/nd-nigeria-vota.html" data-umami-event="feed-cta-es">Leer el análisis completo</a>
+</article>
+<h3 class="lh">Publicaciones anteriores</h3>
+<ol class="list">
+<li><a href="https://iwillnotlookaway.org/s/es/glo-nigeria.html"><span class="meta"><span class="c c-glo">Glosario</span> · <time datetime="2026-12-02">2 de diciembre de 2026</time></span><span class="t">Nigeria: los pueblos, la historia, quién combate y por qué</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/es/serie-una-tierra-parte-1.html"><span class="meta"><span class="c c-serie">Serie</span> · <time datetime="2026-11-29">29 de noviembre de 2026</time></span><span class="t">Una tierra y sus pueblos — Parte I: de la Antigüedad a 1949</span><span class="s">8 piezas publicadas juntas</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/es/glo-genocidio.html"><span class="meta"><span class="c c-glo">Glosario</span> · <time datetime="2026-11-23">23 de noviembre de 2026</time></span><span class="t">Genocidio: la definición más estricta del derecho internacional, y por qué es casi imposible de probar</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/es/glo-cij.html"><span class="meta"><span class="c c-glo">Glosario</span> · <time datetime="2026-11-23">23 de noviembre de 2026</time></span><span class="t">La Corte Internacional de Justicia: qué es, cómo funciona, y por qué no es la CPI</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/es/nd-awa-arariboia.html"><span class="meta"><span class="c c-an">Análisis</span> · <time datetime="2026-11-22">22 de noviembre de 2026</time></span><span class="t">Los Awá de Arariboia y el deber de proteger a quien no quiere ser encontrado</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/es/nd-nueve-arsenales.html"><span class="meta"><span class="c c-an">Análisis</span> · <time datetime="2026-11-21">21 de noviembre de 2026</time></span><span class="t">Nueve arsenales, un tratado y un silencio: Corea del Norte después de Shenzhen</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/es/glo-corea-del-nord.html"><span class="meta"><span class="c c-glo">Glosario</span> · <time datetime="2026-11-21">21 de noviembre de 2026</time></span><span class="t">Corea del Norte: el pueblo, la historia, el régimen y la bomba</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/es/nd-cpi-shenzhen.html"><span class="meta"><span class="c c-ca">Actualidad</span> · <time datetime="2026-11-19">19 de noviembre de 2026</time></span><span class="t">Tres firmas contra la Corte: en Shenzhen, Washington, Moscú y Pekín piden inmunidad para quienes gobiernan</span><span class="s">Serie «La Corte bajo asedio» · 6 de 7</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/es/op-doble-rasero.html"><span class="meta"><span class="c c-op">Opinión</span> · <time datetime="2026-11-18">18 de noviembre de 2026</time></span><span class="t">Dos pesos, dos medidas, una ley</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/es/nd-ley-antisemitismo.html"><span class="meta"><span class="c c-an">Análisis</span> · <time datetime="2026-11-18">18 de noviembre de 2026</time></span><span class="t">La ley que define el antisemitismo: qué dice y qué calla</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/es/serie-de-quien-son-las-maquinas.html"><span class="meta"><span class="c c-serie">Serie</span> · <time datetime="2026-11-17">17 de noviembre de 2026</time></span><span class="t">De quién son las máquinas</span><span class="s">2 piezas publicadas juntas</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/es/nd-armas-autonomas-ginebra.html"><span class="meta"><span class="c c-ca">Actualidad</span> · <time datetime="2026-11-12">12 de noviembre de 2026</time></span><span class="t">Armas autónomas, la semana de Ginebra: los Estados deciden si las máquinas que eligen a quién atacar tendrán reglas</span><span class="s">Serie «Inteligencia artificial» · 6 de 7</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/es/nd-elecciones-israel-2026.html"><span class="meta"><span class="c c-an">Análisis</span> · <time datetime="2026-11-10">10 de noviembre de 2026</time></span><span class="t">Israel tras el voto: una mayoría que no sabe gobernar, el voto árabe bajo acusación, las elecciones palestinas aplazadas</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/es/nd-reglas-que-escribieron.html"><span class="meta"><span class="c c-an">Análisis</span> · <time datetime="2026-11-10">10 de noviembre de 2026</time></span><span class="t">Las reglas que escribieron: cómo Estados Unidos construyó el orden de 1945, y las primeras excepciones</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/es/serie-paz-rearme.html"><span class="meta"><span class="c c-serie">Serie</span> · <time datetime="2026-11-08">8 de noviembre de 2026</time></span><span class="t">La paz y el rearme</span><span class="s">4 piezas publicadas juntas</span></a></li>
+</ol>
+<p class="all"><a href="/es/">Todas las publicaciones del sitio</a></p>
+<aside class="follow">
+<h3>Recibe las próximas directamente</h3>
+<p>Cada nueva publicación llega al canal de Telegram y al feed RSS, sin pasar por el algoritmo de las redes sociales.</p>
+<div class="fb">
+<a class="b tg" href="https://t.me/iwillnotlookaway" rel="noopener" data-umami-event="feed-telegram-es">Canal de Telegram</a>
+<a class="b" href="/s/es/feed.xml" type="application/rss+xml" data-umami-event="feed-rss-es">Feed RSS</a>
+<a class="b" href="https://www.facebook.com/iwillnotlookaway" rel="noopener" data-umami-event="feed-facebook-es">Facebook</a>
+<a class="b" href="https://www.linkedin.com/company/iwillnotlookaway" rel="noopener" data-umami-event="feed-linkedin-es">LinkedIn</a>
+</div></aside>
+<footer><a href="/s/es/aviso-legal.html">Aviso legal</a> · <a href="/s/es/privacidad.html">Privacidad y cookies</a> · <button type="button" class="ck" data-iwnla-cookie>Gestionar cookies</button></footer>
+</section>
+<section class="v v-pt" lang="pt">
+<article class="top">
+<p class="k">Última publicação</p>
+<p class="meta"><span class="c c-an">Análise</span> · <time datetime="2026-12-02">2 de dezembro de 2026</time></p>
+<h2><a href="https://iwillnotlookaway.org/s/pt/nd-a-nigeria-vai-a-votos.html">A Nigéria vai a votos: cem milhões de eleitores, menos olhos europeus</a></h2>
+<p class="sum">A 16 de janeiro vota o maior eleitorado de África. A oposição encolheu, a candidatura do principal adversário está suspensa de um recurso, a lei eleitoral deixou uma exceção precisamente onde a votação de 2023 tinha falhado, e os observadores europeus serão, no máximo, quatro.</p>
+<a class="cta" href="https://iwillnotlookaway.org/s/pt/nd-a-nigeria-vai-a-votos.html" data-umami-event="feed-cta-pt">Ler a análise completa</a>
+</article>
+<h3 class="lh">Publicações anteriores</h3>
+<ol class="list">
+<li><a href="https://iwillnotlookaway.org/s/pt/glo-nigeria.html"><span class="meta"><span class="c c-glo">Glossário</span> · <time datetime="2026-12-02">2 de dezembro de 2026</time></span><span class="t">Nigéria: os povos, a história, quem combate e porquê</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/pt/serie-uma-terra-parte-1.html"><span class="meta"><span class="c c-serie">Série</span> · <time datetime="2026-11-29">29 de novembro de 2026</time></span><span class="t">Uma terra e os seus povos — Parte I: da Antiguidade a 1949</span><span class="s">8 textos publicados em conjunto</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/pt/glo-genocidio.html"><span class="meta"><span class="c c-glo">Glossário</span> · <time datetime="2026-11-23">23 de novembro de 2026</time></span><span class="t">Genocídio: a definição mais estrita do direito internacional, e por que é quase impossível de provar</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/pt/glo-cij.html"><span class="meta"><span class="c c-glo">Glossário</span> · <time datetime="2026-11-23">23 de novembro de 2026</time></span><span class="t">O Tribunal Internacional de Justiça: o que é, como funciona, e por que não é o TPI</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/pt/nd-awa-arariboia.html"><span class="meta"><span class="c c-an">Análise</span> · <time datetime="2026-11-22">22 de novembro de 2026</time></span><span class="t">Os Awá de Arariboia e o dever de proteger quem não quer ser encontrado</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/pt/nd-nove-arsenais.html"><span class="meta"><span class="c c-an">Análise</span> · <time datetime="2026-11-21">21 de novembro de 2026</time></span><span class="t">Nove arsenais, um tratado e um silêncio: a Coreia do Norte depois de Shenzhen</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/pt/glo-corea-del-nord.html"><span class="meta"><span class="c c-glo">Glossário</span> · <time datetime="2026-11-21">21 de novembro de 2026</time></span><span class="t">Coreia do Norte: o povo, a história, o regime e a bomba</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/pt/nd-tpi-shenzhen.html"><span class="meta"><span class="c c-ca">Atualidade</span> · <time datetime="2026-11-19">19 de novembro de 2026</time></span><span class="t">Três assinaturas contra o Tribunal: em Shenzhen, Washington, Moscovo e Pequim pedem imunidade para quem governa</span><span class="s">Série «O Tribunal sob cerco» · 6 de 7</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/pt/nd-lei-antissemitismo.html"><span class="meta"><span class="c c-an">Análise</span> · <time datetime="2026-11-18">18 de novembro de 2026</time></span><span class="t">A lei que define o antissemitismo: o que diz, o que cala</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/pt/op-dois-pesos.html"><span class="meta"><span class="c c-op">Opinião</span> · <time datetime="2026-11-18">18 de novembro de 2026</time></span><span class="t">Dois pesos, duas medidas, uma lei</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/pt/serie-de-quem-sao-as-maquinas.html"><span class="meta"><span class="c c-serie">Série</span> · <time datetime="2026-11-17">17 de novembro de 2026</time></span><span class="t">De quem são as máquinas</span><span class="s">2 textos publicados em conjunto</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/pt/nd-armas-autonomas-genebra.html"><span class="meta"><span class="c c-ca">Atualidade</span> · <time datetime="2026-11-12">12 de novembro de 2026</time></span><span class="t">Armas autónomas, a semana de Genebra: os Estados decidem se as máquinas que escolhem quem atingir terão regras</span><span class="s">Série «Inteligência artificial» · 6 de 7</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/pt/nd-regras-que-escreveram.html"><span class="meta"><span class="c c-an">Análise</span> · <time datetime="2026-11-10">10 de novembro de 2026</time></span><span class="t">As regras que escreveram: como os Estados Unidos construíram a ordem de 1945, e as primeiras exceções</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/pt/nd-eleicoes-israel-2026.html"><span class="meta"><span class="c c-an">Análise</span> · <time datetime="2026-11-10">10 de novembro de 2026</time></span><span class="t">Israel depois do voto: uma maioria que não sabe governar, o voto árabe sob acusação, as eleições palestinianas adiadas</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/pt/serie-paz-rearmamento.html"><span class="meta"><span class="c c-serie">Série</span> · <time datetime="2026-11-08">8 de novembro de 2026</time></span><span class="t">A paz e o rearmamento</span><span class="s">4 textos publicados em conjunto</span></a></li>
+</ol>
+<p class="all"><a href="/pt/">Todas as publicações do site</a></p>
+<aside class="follow">
+<h3>Receba as próximas diretamente</h3>
+<p>Cada nova publicação chega ao canal do Telegram e ao feed RSS, sem passar pelo algoritmo das redes sociais.</p>
+<div class="fb">
+<a class="b tg" href="https://t.me/iwillnotlookaway" rel="noopener" data-umami-event="feed-telegram-pt">Canal do Telegram</a>
+<a class="b" href="/s/pt/feed.xml" type="application/rss+xml" data-umami-event="feed-rss-pt">Feed RSS</a>
+<a class="b" href="https://www.facebook.com/iwillnotlookaway" rel="noopener" data-umami-event="feed-facebook-pt">Facebook</a>
+<a class="b" href="https://www.linkedin.com/company/iwillnotlookaway" rel="noopener" data-umami-event="feed-linkedin-pt">LinkedIn</a>
+</div></aside>
+<footer><a href="/s/pt/aviso-legal.html">Aviso legal</a> · <a href="/s/pt/privacidade.html">Privacidade e cookies</a> · <button type="button" class="ck" data-iwnla-cookie>Gerir cookies</button></footer>
+</section>
+<section class="v v-tr" lang="tr">
+<article class="top">
+<p class="k">Son yayın</p>
+<p class="meta"><span class="c c-an">Analiz</span> · <time datetime="2026-12-02">2 Aralık 2026</time></p>
+<h2><a href="https://iwillnotlookaway.org/s/tr/nd-nijerya-sandik-basinda.html">Nijerya sandık başında: yüz milyon seçmen, Avrupa&#x27;dan daha az göz</a></h2>
+<p class="sum">16 Ocak&#x27;ta Afrika&#x27;nın en büyük seçmen kitlesi oy kullanıyor. Muhalefet zayıfladı, başlıca rakibin adaylığı bir temyize bağlı, seçim yasası 2023 seçiminin tam çatırdadığı noktada bir istisna bıraktı ve Avrupalı gözlemciler en fazla dört kişi olacak.</p>
+<a class="cta" href="https://iwillnotlookaway.org/s/tr/nd-nijerya-sandik-basinda.html" data-umami-event="feed-cta-tr">Analizin tamamını okuyun</a>
+</article>
+<h3 class="lh">Önceki yayınlar</h3>
+<ol class="list">
+<li><a href="https://iwillnotlookaway.org/s/tr/glo-nigeria.html"><span class="meta"><span class="c c-glo">Sözlük</span> · <time datetime="2026-12-02">2 Aralık 2026</time></span><span class="t">Nijerya: halklar, tarih, kim savaşıyor ve neden</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/tr/dizi-bir-toprak-bolum-1.html"><span class="meta"><span class="c c-serie">Dizi</span> · <time datetime="2026-11-29">29 Kasım 2026</time></span><span class="t">Bir toprak ve halkları — I. Bölüm: Antik Çağ&#x27;dan 1949&#x27;a</span><span class="s">Birlikte yayımlanan 8 yazı</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/tr/glo-soykirim.html"><span class="meta"><span class="c c-glo">Sözlük</span> · <time datetime="2026-11-23">23 Kasım 2026</time></span><span class="t">Soykırım: uluslararası hukukun en dar tanımı, ve neden ispatlanması neredeyse imkansızdır</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/tr/glo-uad.html"><span class="meta"><span class="c c-glo">Sözlük</span> · <time datetime="2026-11-23">23 Kasım 2026</time></span><span class="t">Uluslararası Adalet Divanı: nedir, nasıl işler ve neden UCM değildir</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/tr/nd-awa-arariboia.html"><span class="meta"><span class="c c-an">Analiz</span> · <time datetime="2026-11-22">22 Kasım 2026</time></span><span class="t">Arariboia&#x27;nın Awáları ve bulunmak istemeyenleri koruma yükümlülüğü</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/tr/nd-dokuz-cephanelik.html"><span class="meta"><span class="c c-an">Analiz</span> · <time datetime="2026-11-21">21 Kasım 2026</time></span><span class="t">Dokuz cephanelik, bir antlaşma ve bir sessizlik: Shenzhen&#x27;den sonra Kuzey Kore</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/tr/glo-corea-del-nord.html"><span class="meta"><span class="c c-glo">Sözlük</span> · <time datetime="2026-11-21">21 Kasım 2026</time></span><span class="t">Kuzey Kore: halk, tarih, rejim ve bomba</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/tr/nd-ucm-shenzhen.html"><span class="meta"><span class="c c-ca">Güncel</span> · <time datetime="2026-11-19">19 Kasım 2026</time></span><span class="t">Mahkemeye karşı üç imza: Shenzhen&#x27;de Washington, Moskova ve Pekin yönetenler için dokunulmazlık istiyor</span><span class="s">«Kuşatma altındaki Mahkeme» dizisi · 6/7</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/tr/nd-antisemitizm-yasasi.html"><span class="meta"><span class="c c-an">Analiz</span> · <time datetime="2026-11-18">18 Kasım 2026</time></span><span class="t">Antisemitizmi tanımlayan yasa: ne söylüyor, neyi söylemiyor</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/tr/op-cifte-standart.html"><span class="meta"><span class="c c-op">Görüş</span> · <time datetime="2026-11-18">18 Kasım 2026</time></span><span class="t">Çifte standart, tek yasa</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/tr/dizi-makineler-kimin.html"><span class="meta"><span class="c c-serie">Dizi</span> · <time datetime="2026-11-17">17 Kasım 2026</time></span><span class="t">Makineler kimin</span><span class="s">Birlikte yayımlanan 2 yazı</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/tr/nd-otonom-silahlar-cenevre.html"><span class="meta"><span class="c c-ca">Güncel</span> · <time datetime="2026-11-12">12 Kasım 2026</time></span><span class="t">Otonom silahlar, Cenevre haftası: Devletler kimi vuracağını seçen makinelerin kurallara bağlanıp bağlanmayacağına karar veriyor</span><span class="s">«Yapay zekâ» dizisi · 6/7</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/tr/nd-israil-secimleri-2026.html"><span class="meta"><span class="c c-an">Analiz</span> · <time datetime="2026-11-10">10 Kasım 2026</time></span><span class="t">Seçimden sonra İsrail: yönetemeyen bir çoğunluk, suçlanan Arap oyu, ertelenen Filistin seçimleri</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/tr/nd-yazdiklari-kurallar.html"><span class="meta"><span class="c c-an">Analiz</span> · <time datetime="2026-11-10">10 Kasım 2026</time></span><span class="t">Yazdıkları kurallar: ABD 1945 düzenini nasıl kurdu ve ilk istisnalar</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/tr/dizi-baris-silahlanma.html"><span class="meta"><span class="c c-serie">Dizi</span> · <time datetime="2026-11-08">8 Kasım 2026</time></span><span class="t">Barış ve silahlanma</span><span class="s">Birlikte yayımlanan 4 yazı</span></a></li>
+</ol>
+<p class="all"><a href="/tr/">Sitedeki tüm yayınlar</a></p>
+<aside class="follow">
+<h3>Sonrakileri doğrudan alın</h3>
+<p>Her yeni yayın, sosyal medya algoritmasına uğramadan Telegram kanalına ve RSS akışına gelir.</p>
+<div class="fb">
+<a class="b tg" href="https://t.me/iwillnotlookaway" rel="noopener" data-umami-event="feed-telegram-tr">Telegram kanalı</a>
+<a class="b" href="/s/tr/feed.xml" type="application/rss+xml" data-umami-event="feed-rss-tr">RSS akışı</a>
+<a class="b" href="https://www.facebook.com/iwillnotlookaway" rel="noopener" data-umami-event="feed-facebook-tr">Facebook</a>
+<a class="b" href="https://www.linkedin.com/company/iwillnotlookaway" rel="noopener" data-umami-event="feed-linkedin-tr">LinkedIn</a>
+</div></aside>
+<footer><a href="/s/tr/yasal-uyari.html">Yasal uyarı</a> · <a href="/s/tr/gizlilik.html">Gizlilik ve çerezler</a> · <button type="button" class="ck" data-iwnla-cookie>Çerezleri yönet</button></footer>
+</section>
+<section class="v v-ru" lang="ru">
+<article class="top">
+<p class="k">Последняя публикация</p>
+<p class="meta"><span class="c c-an">Анализ</span> · <time datetime="2026-12-02">2 декабря 2026</time></p>
+<h2><a href="https://iwillnotlookaway.org/s/ru/nd-nigeria-goes-to-the-polls.html">Нигерия голосует: сто миллионов избирателей, меньше европейских глаз</a></h2>
+<p class="sum">16 января голосует крупнейший электорат Африки. Оппозиция поредела, кандидатура главного соперника зависит от исхода апелляции, избирательный закон оставил исключение именно там, где выборы 2023 года дали трещину, а европейских наблюдателей будет не больше четырёх.</p>
+<a class="cta" href="https://iwillnotlookaway.org/s/ru/nd-nigeria-goes-to-the-polls.html" data-umami-event="feed-cta-ru">Читать анализ полностью</a>
+</article>
+<h3 class="lh">Предыдущие публикации</h3>
+<ol class="list">
+<li><a href="https://iwillnotlookaway.org/s/ru/glo-nigeria.html"><span class="meta"><span class="c c-glo">Глоссарий</span> · <time datetime="2026-12-02">2 декабря 2026</time></span><span class="t">Нигерия: народы, история, кто воюет и почему</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/ru/series-one-land-part-1.html"><span class="meta"><span class="c c-serie">Серия</span> · <time datetime="2026-11-29">29 ноября 2026</time></span><span class="t">Одна земля и её народы — Часть I: от древности до 1949 года</span><span class="s">8 материалов, опубликованных вместе</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/ru/glo-genocide.html"><span class="meta"><span class="c c-glo">Глоссарий</span> · <time datetime="2026-11-23">23 ноября 2026</time></span><span class="t">Геноцид: самое узкое определение в международном праве и почему его почти невозможно доказать</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/ru/glo-ms.html"><span class="meta"><span class="c c-glo">Глоссарий</span> · <time datetime="2026-11-23">23 ноября 2026</time></span><span class="t">Международный суд ООН: что это, как он работает и почему это не МУС</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/ru/nd-awa-arariboia.html"><span class="meta"><span class="c c-an">Анализ</span> · <time datetime="2026-11-22">22 ноября 2026</time></span><span class="t">Народ ава из Арарибои и обязанность защищать тех, кто не хочет быть найденным</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/ru/nd-nine-arsenals.html"><span class="meta"><span class="c c-an">Анализ</span> · <time datetime="2026-11-21">21 ноября 2026</time></span><span class="t">Девять арсеналов, один договор и одно молчание: Северная Корея после Шэньчжэня</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/ru/glo-corea-del-nord.html"><span class="meta"><span class="c c-glo">Глоссарий</span> · <time datetime="2026-11-21">21 ноября 2026</time></span><span class="t">Северная Корея: народ, история, режим и бомба</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/ru/nd-icc-shenzhen.html"><span class="meta"><span class="c c-ca">Актуальное</span> · <time datetime="2026-11-19">19 ноября 2026</time></span><span class="t">Три подписи против Суда: в Шэньчжэне Вашингтон, Москва и Пекин требуют иммунитета для тех, кто правит</span><span class="s">Серия «Суд в осаде» · 6 из 7</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/ru/op-double-standards.html"><span class="meta"><span class="c c-op">Мнение</span> · <time datetime="2026-11-18">18 ноября 2026</time></span><span class="t">Двойные стандарты, один закон</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/ru/nd-antisemitism-law.html"><span class="meta"><span class="c c-an">Анализ</span> · <time datetime="2026-11-18">18 ноября 2026</time></span><span class="t">Закон, который определяет антисемитизм: что в нём сказано и о чём он молчит</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/ru/series-who-owns-the-machines.html"><span class="meta"><span class="c c-serie">Серия</span> · <time datetime="2026-11-17">17 ноября 2026</time></span><span class="t">Кому принадлежат машины</span><span class="s">2 материалов, опубликованных вместе</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/ru/nd-autonomous-weapons-geneva.html"><span class="meta"><span class="c c-ca">Актуальное</span> · <time datetime="2026-11-12">12 ноября 2026</time></span><span class="t">Автономное оружие, женевская неделя: государства решают, будут ли у машин, которые выбирают, кого поразить, правила</span><span class="s">Серия «Искусственный интеллект» · 6 из 7</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/ru/nd-israel-election-2026.html"><span class="meta"><span class="c c-an">Анализ</span> · <time datetime="2026-11-10">10 ноября 2026</time></span><span class="t">Израиль после выборов: большинство, которое не умеет управлять, арабский голос под обвинением, отложенные палестинские выборы</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/ru/nd-rules-they-wrote.html"><span class="meta"><span class="c c-an">Анализ</span> · <time datetime="2026-11-10">10 ноября 2026</time></span><span class="t">Правила, которые они написали: как США построили порядок 1945 года, и первые исключения</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/ru/series-peace-rearmament.html"><span class="meta"><span class="c c-serie">Серия</span> · <time datetime="2026-11-08">8 ноября 2026</time></span><span class="t">Мир и перевооружение</span><span class="s">4 материалов, опубликованных вместе</span></a></li>
+</ol>
+<p class="all"><a href="/ru/">Все публикации на сайте</a></p>
+<aside class="follow">
+<h3>Получайте новые публикации напрямую</h3>
+<p>Каждая новая публикация выходит в Telegram-канале и в RSS-ленте, без алгоритмов социальных сетей.</p>
+<div class="fb">
+<a class="b tg" href="https://t.me/iwillnotlookaway" rel="noopener" data-umami-event="feed-telegram-ru">Telegram-канал</a>
+<a class="b" href="/s/ru/feed.xml" type="application/rss+xml" data-umami-event="feed-rss-ru">RSS-лента</a>
+<a class="b" href="https://www.facebook.com/iwillnotlookaway" rel="noopener" data-umami-event="feed-facebook-ru">Facebook</a>
+<a class="b" href="https://www.linkedin.com/company/iwillnotlookaway" rel="noopener" data-umami-event="feed-linkedin-ru">LinkedIn</a>
+</div></aside>
+<footer><a href="/s/ru/legal-notice.html">Правовая информация</a> · <a href="/s/ru/privacy.html">Конфиденциальность и cookie</a></footer>
+</section>
+<section class="v v-zh" lang="zh">
+<article class="top">
+<p class="k">最新发布</p>
+<p class="meta"><span class="c c-an">分析</span> · <time datetime="2026-12-02">2026年12月2日</time></p>
+<h2><a href="https://iwillnotlookaway.org/s/zh/nd-nigeria-goes-to-the-polls.html">尼日利亚投票：一亿选民，更少的欧洲目光</a></h2>
+<p class="sum">1月16日，非洲最大的选民群体将投票。反对派日渐单薄，主要挑战者的候选资格悬于一项上诉，选举法恰恰在2023年投票出现裂痕的地方留下了例外，而欧洲观察员最多只有四人。</p>
+<a class="cta" href="https://iwillnotlookaway.org/s/zh/nd-nigeria-goes-to-the-polls.html" data-umami-event="feed-cta-zh">阅读完整分析</a>
+</article>
+<h3 class="lh">此前发布</h3>
+<ol class="list">
+<li><a href="https://iwillnotlookaway.org/s/zh/glo-nigeria.html"><span class="meta"><span class="c c-glo">词汇表</span> · <time datetime="2026-12-02">2026年12月2日</time></span><span class="t">尼日利亚：民族、历史、谁在打仗以及原因</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/zh/series-one-land-part-1.html"><span class="meta"><span class="c c-serie">系列</span> · <time datetime="2026-11-29">2026年11月29日</time></span><span class="t">一片土地与其民族——第一部分：从古代到1949年</span><span class="s">同时发布的 8 篇</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/zh/glo-icj.html"><span class="meta"><span class="c c-glo">词汇表</span> · <time datetime="2026-11-23">2026年11月23日</time></span><span class="t">国际法院：是什么、如何运作，以及为什么它不是国际刑事法院</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/zh/glo-genocide.html"><span class="meta"><span class="c c-glo">词汇表</span> · <time datetime="2026-11-23">2026年11月23日</time></span><span class="t">种族灭绝：国际法中最狭窄的定义，为何几乎无法证明</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/zh/nd-awa-arariboia.html"><span class="meta"><span class="c c-an">分析</span> · <time datetime="2026-11-22">2026年11月22日</time></span><span class="t">阿拉里博亚的阿瓦人与保护不愿被找到者的义务</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/zh/nd-nine-arsenals.html"><span class="meta"><span class="c c-an">分析</span> · <time datetime="2026-11-21">2026年11月21日</time></span><span class="t">九个核武库、一项条约与一场沉默：深圳峰会后的朝鲜</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/zh/glo-corea-del-nord.html"><span class="meta"><span class="c c-glo">词汇表</span> · <time datetime="2026-11-21">2026年11月21日</time></span><span class="t">朝鲜：人民、历史、政权与核弹</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/zh/nd-icc-shenzhen.html"><span class="meta"><span class="c c-ca">时事</span> · <time datetime="2026-11-19">2026年11月19日</time></span><span class="t">针对法院的三个签名：华盛顿、莫斯科和北京在深圳要求执政者享有豁免</span><span class="s">“被围困的法院”系列 · 第6篇，共7篇</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/zh/op-double-standards.html"><span class="meta"><span class="c c-op">观点</span> · <time datetime="2026-11-18">2026年11月18日</time></span><span class="t">双重标准，一部法律</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/zh/nd-antisemitism-law.html"><span class="meta"><span class="c c-an">分析</span> · <time datetime="2026-11-18">2026年11月18日</time></span><span class="t">界定反犹主义的法律：它说了什么，没说什么</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/zh/series-who-owns-the-machines.html"><span class="meta"><span class="c c-serie">系列</span> · <time datetime="2026-11-17">2026年11月17日</time></span><span class="t">机器归谁所有</span><span class="s">同时发布的 2 篇</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/zh/nd-autonomous-weapons-geneva.html"><span class="meta"><span class="c c-ca">时事</span> · <time datetime="2026-11-12">2026年11月12日</time></span><span class="t">自主武器的日内瓦一周：各国决定，自行选择攻击对象的机器是否将受规则约束</span><span class="s">“人工智能”系列 · 第6篇，共7篇</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/zh/nd-rules-they-wrote.html"><span class="meta"><span class="c c-an">分析</span> · <time datetime="2026-11-10">2026年11月10日</time></span><span class="t">他们亲手写下的规则：美国如何建立1945年的秩序，以及最初的例外</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/zh/nd-israel-election-2026.html"><span class="meta"><span class="c c-an">分析</span> · <time datetime="2026-11-10">2026年11月10日</time></span><span class="t">选举后的以色列：无法执政的多数、受指控的阿拉伯选票、被推迟的巴勒斯坦选举</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/zh/m-riarmo.html"><span class="meta"><span class="c c-ma">宣言</span> · <time datetime="2026-11-08">2026年11月8日</time></span><span class="t">先看需要，再定数字</span></a></li>
+</ol>
+<p class="all"><a href="/zh/">网站全部内容</a></p>
+<aside class="follow">
+<h3>直接获取后续内容</h3>
+<p>每篇新内容都会发布在 Telegram 频道和 RSS 订阅源，不经过社交媒体的算法。</p>
+<div class="fb">
+<a class="b tg" href="https://t.me/iwillnotlookaway" rel="noopener" data-umami-event="feed-telegram-zh">Telegram 频道</a>
+<a class="b" href="/s/zh/feed.xml" type="application/rss+xml" data-umami-event="feed-rss-zh">RSS 订阅</a>
+<a class="b" href="https://www.facebook.com/iwillnotlookaway" rel="noopener" data-umami-event="feed-facebook-zh">Facebook</a>
+<a class="b" href="https://www.linkedin.com/company/iwillnotlookaway" rel="noopener" data-umami-event="feed-linkedin-zh">LinkedIn</a>
+</div></aside>
+<footer><a href="/s/zh/legal-notice.html">法律声明</a> · <a href="/s/zh/privacy.html">隐私与 Cookie</a></footer>
+</section>
+<section class="v v-ar" lang="ar" dir="rtl">
+<article class="top">
+<p class="k">أحدث منشور</p>
+<p class="meta"><span class="c c-an">تحليل</span> · <time datetime="2026-12-02">2 ديسمبر 2026</time></p>
+<h2><a href="https://iwillnotlookaway.org/s/ar/nd-nigeria-goes-to-the-polls.html">نيجيريا إلى صناديق الاقتراع: مئة مليون ناخب وعيون أوروبية أقل</a></h2>
+<p class="sum">في 16 يناير يصوّت أكبر جمهور ناخبين في أفريقيا. تقلّصت المعارضة، وبات ترشّح أبرز المنافسين معلّقًا على استئناف، وترك قانون الانتخابات استثناءً في الموضع نفسه الذي تصدّع فيه اقتراع 2023، ولن يتجاوز عدد المراقبين الأوروبيين أربعة.</p>
+<a class="cta" href="https://iwillnotlookaway.org/s/ar/nd-nigeria-goes-to-the-polls.html" data-umami-event="feed-cta-ar">اقرأ التحليل كاملاً</a>
+</article>
+<h3 class="lh">منشورات سابقة</h3>
+<ol class="list">
+<li><a href="https://iwillnotlookaway.org/s/ar/glo-nigeria.html"><span class="meta"><span class="c c-glo">مسرد المصطلحات</span> · <time datetime="2026-12-02">2 ديسمبر 2026</time></span><span class="t">نيجيريا: الشعوب، والتاريخ، ومن يقاتل ولماذا</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/ar/series-one-land-part-1.html"><span class="meta"><span class="c c-serie">سلسلة</span> · <time datetime="2026-11-29">29 نوفمبر 2026</time></span><span class="t">أرض وشعوبها — الجزء الأول: من العصور القديمة إلى 1949</span><span class="s">8 مواد نُشرت معاً</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/ar/glo-genocide.html"><span class="meta"><span class="c c-glo">مسرد المصطلحات</span> · <time datetime="2026-11-23">23 نوفمبر 2026</time></span><span class="t">الإبادة الجماعية: أضيق تعريف في القانون الدولي، ولماذا يكاد يكون إثباتها مستحيلاً</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/ar/glo-icj.html"><span class="meta"><span class="c c-glo">مسرد المصطلحات</span> · <time datetime="2026-11-23">23 نوفمبر 2026</time></span><span class="t">محكمة العدل الدولية: ما هي، وكيف تعمل، ولماذا ليست المحكمة الجنائية الدولية</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/ar/nd-awa-arariboia.html"><span class="meta"><span class="c c-an">تحليل</span> · <time datetime="2026-11-22">22 نوفمبر 2026</time></span><span class="t">شعب الأوا في أراريبويا وواجب حماية من لا يريد أن يُعثَر عليه</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/ar/nd-nine-arsenals.html"><span class="meta"><span class="c c-an">تحليل</span> · <time datetime="2026-11-21">21 نوفمبر 2026</time></span><span class="t">تسع ترسانات ومعاهدة واحدة وصمت: كوريا الشمالية بعد شنتشن</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/ar/glo-corea-del-nord.html"><span class="meta"><span class="c c-glo">مسرد المصطلحات</span> · <time datetime="2026-11-21">21 نوفمبر 2026</time></span><span class="t">كوريا الشمالية: الشعب والتاريخ والنظام والقنبلة</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/ar/nd-icc-shenzhen.html"><span class="meta"><span class="c c-ca">أحداث جارية</span> · <time datetime="2026-11-19">19 نوفمبر 2026</time></span><span class="t">ثلاثة تواقيع ضد المحكمة: في شنتشن، واشنطن وموسكو وبكين تطالب بالحصانة لمن يحكمون</span><span class="s">سلسلة «المحكمة تحت الحصار» · 6 من 7</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/ar/nd-antisemitism-law.html"><span class="meta"><span class="c c-an">تحليل</span> · <time datetime="2026-11-18">18 نوفمبر 2026</time></span><span class="t">القانون الذي يعرّف معاداة السامية: ماذا يقول، وماذا يسكت عنه</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/ar/op-double-standards.html"><span class="meta"><span class="c c-op">رأي</span> · <time datetime="2026-11-18">18 نوفمبر 2026</time></span><span class="t">كيل بمكيالين في قانون واحد</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/ar/series-who-owns-the-machines.html"><span class="meta"><span class="c c-serie">سلسلة</span> · <time datetime="2026-11-17">17 نوفمبر 2026</time></span><span class="t">لمن الآلات</span><span class="s">2 مواد نُشرت معاً</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/ar/nd-autonomous-weapons-geneva.html"><span class="meta"><span class="c c-ca">أحداث جارية</span> · <time datetime="2026-11-12">12 نوفمبر 2026</time></span><span class="t">الأسلحة الذاتية التشغيل، أسبوع جنيف: الدول تقرّر هل ستخضع الآلات التي تختار من تضرب لقواعد</span><span class="s">سلسلة «الذكاء الاصطناعي» · 6 من 7</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/ar/nd-israel-election-2026.html"><span class="meta"><span class="c c-an">تحليل</span> · <time datetime="2026-11-10">10 نوفمبر 2026</time></span><span class="t">إسرائيل بعد الاقتراع: أغلبية لا تعرف كيف تحكم، وصوت عربي في قفص الاتهام، وانتخابات فلسطينية مؤجّلة</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/ar/nd-rules-they-wrote.html"><span class="meta"><span class="c c-an">تحليل</span> · <time datetime="2026-11-10">10 نوفمبر 2026</time></span><span class="t">القواعد التي كتبوها: كيف بنت الولايات المتحدة نظام 1945، والاستثناءات الأولى</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/ar/m-riarmo.html"><span class="meta"><span class="c c-ma">بيان</span> · <time datetime="2026-11-08">8 نوفمبر 2026</time></span><span class="t">الحاجات أولاً، ثم الرقم</span></a></li>
+</ol>
+<p class="all"><a href="/ar/">جميع منشورات الموقع</a></p>
+<aside class="follow">
+<h3>تلقَّ المنشورات القادمة مباشرة</h3>
+<p>يصل كل منشور جديد إلى قناة تيليغرام وإلى موجز RSS، من دون المرور بخوارزمية وسائل التواصل الاجتماعي.</p>
+<div class="fb">
+<a class="b tg" href="https://t.me/iwillnotlookaway" rel="noopener" data-umami-event="feed-telegram-ar">قناة تيليغرام</a>
+<a class="b" href="/s/ar/feed.xml" type="application/rss+xml" data-umami-event="feed-rss-ar">موجز RSS</a>
+<a class="b" href="https://www.facebook.com/iwillnotlookaway" rel="noopener" data-umami-event="feed-facebook-ar">Facebook</a>
+<a class="b" href="https://www.linkedin.com/company/iwillnotlookaway" rel="noopener" data-umami-event="feed-linkedin-ar">LinkedIn</a>
+</div></aside>
+<footer><a href="/s/ar/legal-notice.html">الإشعار القانوني</a> · <a href="/s/ar/privacy.html">الخصوصية وملفات تعريف الارتباط</a> · <button type="button" class="ck" data-iwnla-cookie>إدارة ملفات تعريف الارتباط</button></footer>
+</section>
+<section class="v v-he" lang="he" dir="rtl">
+<article class="top">
+<p class="k">הפרסום האחרון</p>
+<p class="meta"><span class="c c-an">ניתוח</span> · <time datetime="2026-12-02">2 בדצמבר 2026</time></p>
+<h2><a href="https://iwillnotlookaway.org/s/he/nd-nigeria-goes-to-the-polls.html">ניגריה הולכת לקלפי: מאה מיליון בוחרים, פחות עיניים אירופיות</a></h2>
+<p class="sum">ב-16 בינואר מצביע ציבור הבוחרים הגדול ביותר באפריקה. האופוזיציה הצטמקה, מועמדותו של המתמודד העיקרי תלויה בערעור, חוק הבחירות השאיר חריג בדיוק במקום שבו בחירות 2023 נסדקו, והמשקיפים האירופים יהיו לכל היותר ארבעה.</p>
+<a class="cta" href="https://iwillnotlookaway.org/s/he/nd-nigeria-goes-to-the-polls.html" data-umami-event="feed-cta-he">לקריאת הניתוח המלא</a>
+</article>
+<h3 class="lh">פרסומים קודמים</h3>
+<ol class="list">
+<li><a href="https://iwillnotlookaway.org/s/he/glo-nigeria.html"><span class="meta"><span class="c c-glo">מילון מונחים</span> · <time datetime="2026-12-02">2 בדצמבר 2026</time></span><span class="t">ניגריה: העמים, ההיסטוריה, מי נלחם ולמה</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/he/series-one-land-part-1.html"><span class="meta"><span class="c c-serie">סדרה</span> · <time datetime="2026-11-29">29 בנובמבר 2026</time></span><span class="t">ארץ ועמיה — חלק א׳: מימי קדם עד 1949</span><span class="s">8 פרסומים שיצאו יחד</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/he/glo-icj.html"><span class="meta"><span class="c c-glo">מילון מונחים</span> · <time datetime="2026-11-23">23 בנובמבר 2026</time></span><span class="t">בית הדין הבינלאומי לצדק: מה זה, איך זה עובד, ולמה זה לא בית הדין הפלילי הבינלאומי</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/he/glo-genocide.html"><span class="meta"><span class="c c-glo">מילון מונחים</span> · <time datetime="2026-11-23">23 בנובמבר 2026</time></span><span class="t">רצח עם: ההגדרה הצרה ביותר במשפט הבינלאומי, ומדוע כמעט בלתי אפשרי להוכיח אותה</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/he/nd-awa-arariboia.html"><span class="meta"><span class="c c-an">ניתוח</span> · <time datetime="2026-11-22">22 בנובמבר 2026</time></span><span class="t">האוואה של אראריבויה והחובה להגן על מי שאינו רוצה שימצאו אותו</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/he/nd-nine-arsenals.html"><span class="meta"><span class="c c-an">ניתוח</span> · <time datetime="2026-11-21">21 בנובמבר 2026</time></span><span class="t">תשעה ארסנלים, אמנה אחת ושתיקה אחת: צפון קוריאה אחרי שנג&#x27;ן</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/he/glo-corea-del-nord.html"><span class="meta"><span class="c c-glo">מילון מונחים</span> · <time datetime="2026-11-21">21 בנובמבר 2026</time></span><span class="t">צפון קוריאה: העם, ההיסטוריה, המשטר והפצצה</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/he/nd-icc-shenzhen.html"><span class="meta"><span class="c c-ca">אקטואליה</span> · <time datetime="2026-11-19">19 בנובמבר 2026</time></span><span class="t">שלוש חתימות נגד בית הדין: בשנג&#x27;ן, וושינגטון, מוסקבה ובייג&#x27;ינג דורשות חסינות לשליטים</span><span class="s">סדרה: בית הדין במצור · 6 מתוך 7</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/he/op-double-standards.html"><span class="meta"><span class="c c-op">דעה</span> · <time datetime="2026-11-18">18 בנובמבר 2026</time></span><span class="t">איפה ואיפה, חוק אחד</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/he/nd-antisemitism-law.html"><span class="meta"><span class="c c-an">ניתוח</span> · <time datetime="2026-11-18">18 בנובמבר 2026</time></span><span class="t">החוק שמגדיר אנטישמיות: מה הוא אומר, ומה הוא לא אומר</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/he/series-who-owns-the-machines.html"><span class="meta"><span class="c c-serie">סדרה</span> · <time datetime="2026-11-17">17 בנובמבר 2026</time></span><span class="t">למי שייכות המכונות</span><span class="s">2 פרסומים שיצאו יחד</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/he/nd-autonomous-weapons-geneva.html"><span class="meta"><span class="c c-ca">אקטואליה</span> · <time datetime="2026-11-12">12 בנובמבר 2026</time></span><span class="t">נשק אוטונומי, השבוע של ז&#x27;נבה: המדינות מחליטות אם למכונות שבוחרות את מי לתקוף יהיו כללים</span><span class="s">סדרה: בינה מלאכותית · 6 מתוך 7</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/he/nd-rules-they-wrote.html"><span class="meta"><span class="c c-an">ניתוח</span> · <time datetime="2026-11-10">10 בנובמבר 2026</time></span><span class="t">הכללים שהם כתבו: כיצד בנתה ארצות הברית את הסדר של 1945, והחריגים הראשונים</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/he/nd-israel-election-2026.html"><span class="meta"><span class="c c-an">ניתוח</span> · <time datetime="2026-11-10">10 בנובמבר 2026</time></span><span class="t">ישראל אחרי הבחירות: רוב שאינו יודע למשול, הקול הערבי על ספסל הנאשמים, הבחירות הפלסטיניות שנדחו</span></a></li>
+<li><a href="https://iwillnotlookaway.org/s/he/series-peace-rearmament.html"><span class="meta"><span class="c c-serie">סדרה</span> · <time datetime="2026-11-08">8 בנובמבר 2026</time></span><span class="t">השלום והחימוש מחדש</span><span class="s">4 פרסומים שיצאו יחד</span></a></li>
+</ol>
+<p class="all"><a href="/he/">כל הפרסומים באתר</a></p>
+<aside class="follow">
+<h3>קבלו את הבאים ישירות</h3>
+<p>כל פרסום חדש מגיע לערוץ הטלגרם ולפיד ה-RSS, בלי לעבור דרך האלגוריתם של הרשתות החברתיות.</p>
+<div class="fb">
+<a class="b tg" href="https://t.me/iwillnotlookaway" rel="noopener" data-umami-event="feed-telegram-he">ערוץ טלגרם</a>
+<a class="b" href="/s/he/feed.xml" type="application/rss+xml" data-umami-event="feed-rss-he">פיד RSS</a>
+<a class="b" href="https://www.facebook.com/iwillnotlookaway" rel="noopener" data-umami-event="feed-facebook-he">Facebook</a>
+<a class="b" href="https://www.linkedin.com/company/iwillnotlookaway" rel="noopener" data-umami-event="feed-linkedin-he">LinkedIn</a>
+</div></aside>
+<footer><a href="/s/he/legal-notice.html">הודעה משפטית</a> · <a href="/s/he/privacy.html">פרטיות ועוגיות</a> · <button type="button" class="ck" data-iwnla-cookie>ניהול עוגיות</button></footer>
 </section>
 </main>
 </div>
 <div id="bar" role="region" aria-label="Telegram"><div class="in">
-<p><span class="it">Ogni nuova uscita, su Telegram</span><span class="en" lang="en">Every new piece, on Telegram</span></p>
-<a class="go" href="https://t.me/iwillnotlookaway" rel="noopener" data-umami-event="feed-telegram-bar"><span class="it">Segui</span><span class="en" lang="en">Follow</span></a>
+<p><span class="v v-it" lang="it">Ogni nuova uscita, su Telegram</span><span class="v v-en" lang="en">Every new piece, on Telegram</span><span class="v v-fr" lang="fr">Chaque nouvelle publication, sur Telegram</span><span class="v v-de" lang="de">Jede neue Veröffentlichung, auf Telegram</span><span class="v v-es" lang="es">Cada nueva publicación, en Telegram</span><span class="v v-pt" lang="pt">Cada nova publicação, no Telegram</span><span class="v v-tr" lang="tr">Her yeni yayın, Telegram&#x27;da</span><span class="v v-ru" lang="ru">Все новые публикации — в Telegram</span><span class="v v-zh" lang="zh">每篇新内容，尽在 Telegram</span><span class="v v-ar" lang="ar">كل منشور جديد على تيليغرام</span><span class="v v-he" lang="he">כל פרסום חדש, בטלגרם</span></p>
+<a class="go" href="https://t.me/iwillnotlookaway" rel="noopener" data-umami-event="feed-telegram-bar"><span class="v v-it" lang="it">Segui</span><span class="v v-en" lang="en">Follow</span><span class="v v-fr" lang="fr">Suivre</span><span class="v v-de" lang="de">Folgen</span><span class="v v-es" lang="es">Seguir</span><span class="v v-pt" lang="pt">Seguir</span><span class="v v-tr" lang="tr">Takip et</span><span class="v v-ru" lang="ru">Подписаться</span><span class="v v-zh" lang="zh">关注</span><span class="v v-ar" lang="ar">تابِع</span><span class="v v-he" lang="he">מעקב</span></a>
 <button type="button" class="x" aria-label="Chiudi / Close">×</button>
 </div></div>
-<script>(function(){var d=document.documentElement;document.querySelectorAll('.sw a').forEach(function(a){a.addEventListener('click',function(ev){ev.preventDefault();var l=a.getAttribute('data-l');d.lang=l;d.setAttribute('data-lang',l);try{localStorage.setItem('iwnla_feed_lang',l);history.replaceState(null,'','?lang='+l)}catch(x){}})});var x=document.querySelector('#bar .x');if(x)x.addEventListener('click',function(){d.className+=' nobar';try{sessionStorage.setItem('iwnla_feed_bar','0')}catch(e){}})})();</script>
+<script>(function(){var d=document.documentElement;document.querySelectorAll('.sw a').forEach(function(a){a.addEventListener('click',function(ev){ev.preventDefault();var l=a.getAttribute('data-l');d.lang=l;d.setAttribute('data-lang',l);window.iwnlaFeedConsent(l);try{localStorage.setItem('iwnla_feed_lang',l);history.replaceState(null,'','?lang='+l)}catch(x){}})});var x=document.querySelector('#bar .x');if(x)x.addEventListener('click',function(){d.className+=' nobar';try{sessionStorage.setItem('iwnla_feed_bar','0')}catch(e){}})})();</script>
 </body>
 </html>

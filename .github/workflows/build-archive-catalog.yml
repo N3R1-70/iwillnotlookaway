@@ -7,6 +7,7 @@ on:
     paths:
       - 's/**/*.html'
       - 'scripts/build_archive.py'
+      - 'scripts/build_feed_page.py'
       - '.github/workflows/build-archive-catalog.yml'
 
 permissions:
@@ -33,17 +34,20 @@ jobs:
       - name: Build catalog
         run: python scripts/build_archive.py --root . --output data/archive.json --strict
 
+      - name: Build feed landing page
+        run: python scripts/build_feed_page.py --root . --output feed/index.html
+
       - name: Validate catalog
         run: python -m unittest discover -s tests -v
 
-      - name: Commit generated catalog when changed
+      - name: Commit generated catalog and feed page when changed
         run: |
-          git add -f data/archive.json
-          if git diff --cached --quiet -- data/archive.json; then
-            echo 'Catalog is already up to date.'
+          git add -f data/archive.json feed/index.html
+          if git diff --cached --quiet -- data/archive.json feed/index.html; then
+            echo 'Catalog and feed page are already up to date.'
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'chore(archive): refresh published article catalog'
+          git commit -m 'chore(archive): refresh published article catalog and feed page'
           git push

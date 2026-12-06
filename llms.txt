@@ -1,0 +1,57 @@
+# I Will Not Look Away
+
+> Independent, self-funded documentary site on international law, published in 11 languages (Italian original; English, French, German, Spanish, Portuguese, Turkish, Chinese, Arabic, Hebrew, Russian). Its single editorial criterion is the consistent application of international law regardless of who the actor is: every piece names the norm at stake, cites a dated primary or high-quality source for each fact, and applies the same standard of proof to every party.
+
+Author and editor: N3R1-70 (one person, no organisation, no funding, advertising or ties to parties or governments). Italian is the reference text; translations are prepared with the help of translation tools; corrections: corrections@iwillnotlookaway.org.
+
+How to read and cite the content:
+- Facts and editorial judgment are kept separate. Analysis and Current Affairs pieces report verified, dated facts with their legal framing; Opinions are signed first-person judgment and should be cited as opinion, not as fact.
+- Each article page carries its publication date, sources and the legal norms invoked. Prefer the canonical URL of the language version you quote; every page links its other-language versions via hreflang.
+- Corrections and updates are recorded on the page itself (update box and modification date).
+
+## Method
+
+- [Method](https://iwillnotlookaway.org/s/en/method.html): How we choose what to publish, and why we don't start from the news cycle.
+- [About](https://iwillnotlookaway.org/s/en/about.html): One person alone, no organisation. A site born for Gaza that has become a watch on international law, applied by the same standard to everyone.
+- [Sources](https://iwillnotlookaway.org/s/en/sources.html): Every fact we publish is checked against several independent international sources before publication. We cite primary sources — official UN and ICC t
+- [Legal references](https://iwillnotlookaway.org/s/en/legal-references.html): The primary legal texts against which every analysis on this platform is measured. Each entry links to the official full text. United Nations treaties
+- [Legal notice](https://iwillnotlookaway.org/s/en/legal-notice.html): Who publishes the site, how we work, presumption of innocence, corrections, sources and personal data.
+
+## Sections
+
+- [Analysis](https://iwillnotlookaway.org/s/en/news.html): Verified cases in which a norm of international law has been violated — or threatened with violation — in contexts that receive little or no international media coverage. Each case is selected using the SDR-70 method: not for isolated severity, but for the gap between the severity of the fact and the attention it receives. Every piece states the relevant norm, the dated source, and the symmetry test applied.
+- [Current Affairs](https://iwillnotlookaway.org/s/en/current-affairs.html): Legal readings of facts already at the centre of international media coverage at the moment they happen. Same verification method as Analysis — dated source, cited norm, symmetry test — applied to events the public is already following elsewhere. Every piece carries a precise publication date, to stay anchored to the moment it was written.
+- [Opinions](https://iwillnotlookaway.org/s/en/opinions.html): Where the law stays silent, judgment must not
+- [Manifestos](https://iwillnotlookaway.org/s/en/manifestos.html): Documents grounded in international law: documented facts, violated norms, concrete measures.
+- [Glossary](https://iwillnotlookaway.org/s/en/glossary.html): The I Will Not Look Away glossary: the international-law institutions and treaties cited in this site's reporting, each explained on its own terms.
+- [Documents](https://iwillnotlookaway.org/s/en/documents.html): Judgments, opinions, inquiry reports and resolutions cited on this site: what they establish, with what certainty, with a link to the original text.
+- [ICC Fugitives](https://iwillnotlookaway.org/s/en/icc-fugitives.html): The people wanted by the International Criminal Court and never handed over: 30 warrants in force, who ignored them, and the requests awaiting a decision.
+- [Conflict map](https://iwillnotlookaway.org/s/en/map.html): Map of conflict theatres: one measure per tab, each with its own source, and how much this site has written on each.
+- [Topics](https://iwillnotlookaway.org/s/en/topics.html): All topics analysed
+
+## Series
+
+- [One Land and Its Peoples — Part I: from antiquity to 1949](https://iwillnotlookaway.org/s/en/series-one-land-part-1.html): The history of Israel and Palestine from antiquity to 1949, in eight pieces: what is documented, what is contested and who argues what, with the same yardstick for both sides. It begins with who is writing, and how. Published all at once, it counts as a single piece in the site's total; since it ends in 1949, it stays outside the Israel–Palestine quota.
+- [Who owns the machines](https://iwillnotlookaway.org/s/en/series-who-owns-the-machines.html): Who owns the machines, the energy and the data, and who risks being left out. First the problems, then the solutions put to the test, including in countries at war. The series will close with an opinion piece.
+- [Peace and rearmament](https://iwillnotlookaway.org/s/en/series-peace-rearmament.html): How Europe responds to threats: how fast it arms, how slowly it negotiates, and who pays. It starts with the supermarket freezers tampered with remotely on 2 November, to separate facts from suspicion. Then two Analyses: the bill for rearmament, meaning which rules were changed for weapons and not for public services, and the limits of self-defence, with Ukraine's strikes inside Russia examined case by case. It closes with a signed Opinion on the asymmetry between defence and diplomacy.
+- [Bitcoin, a refuge from whom?](https://iwillnotlookaway.org/s/en/series-bitcoin-refuge.html): Bitcoin in four pieces. The first explains how it works, one feature at a time, set against gold and money. The second looks at who really uses the property that makes it impossible to freeze, from Russia's reserves to the Hormuz toll. The third shows how states monitor and tax those who buy and sell cryptocurrencies. At the end, a signed Opinion on the fear Bitcoin stirs in institutions.
+- [Europe's choices](https://iwillnotlookaway.org/s/en/series-europes-choices.html): The choices of Europe's leaders measured against the facts: who Europe depends on for energy, who builds the electric car, what is left of the market with Russia, how the war in Ukraine came about, what Europe chose after 2022, why Ukraine counts for more than Sudan, who really decides Europe's choices, whether Nord Stream was a military objective, which doors Europe closes and opens to migrants and, to close, what Europe could do: seven proposals for civil coexistence. In every piece the facts are kept apart from our assessment.
+- [Yemen](https://iwillnotlookaway.org/s/en/series-yemen.html): The war in Yemen, from its origins to today, in six pieces: who the Houthis are, how the war with Saudi Arabia came back and what the parties want, then two in-depth pieces on civilians: the detained UN staff and the children recruited to fight. The fifth piece covers 2026, the year the war returned in full, and explains why no one can say how many people it has killed. At the end comes the country profile, with the peoples, the history and the actors, for readers who want to go deeper.
+- [The Court under siege](https://iwillnotlookaway.org/s/en/series-court-under-siege.html): The International Criminal Court under pressure from several sides, in seven pieces: the warrants nobody executes, Moscow's convictions of its judges, the states that leave, Trump's appeal at the UN, the US sanctions against the whole institution, the Shenzhen summit where Washington, Moscow and Beijing call for immunity for those who govern. At the end, an opinion.
+- [Artificial intelligence](https://iwillnotlookaway.org/s/en/series-artificial-intelligence.html): What is happening with artificial intelligence, in seven pieces: how it works, where it has already done harm, where it could go, how it can be governed, and the Geneva week in which states decide whether to give autonomous weapons rules. At the end, an opinion.
+- [Ethiopia](https://iwillnotlookaway.org/s/en/series-ethiopia.html): The war in Ethiopia, rarely reported: first the guide to find your bearings, then the in-depth pieces on the Pretoria peace agreement and on the war in Amhara. The fourth piece shows how the war risks merging with Sudan's. At the end comes the country profile, with the peoples, the history and the actors, for readers who want to go deeper.
+- [Anatomy](https://iwillnotlookaway.org/s/en/series-anatomy.html): We take an article or an interview that has stirred debate and check every claim against the sources: what is true, what is distorted, what is missing.
+- [How a war is built](https://iwillnotlookaway.org/s/en/series-how-a-war-is-built.html): Wars do not break out suddenly: they are built step by step, through broken promises, torn-up agreements, diplomatic windows left to close. Three conflicts traced from the beginning, and a forecasting exercise on how Europe could end up at war without having chosen it.
+- [The paradox of flows](https://iwillnotlookaway.org/s/en/series-paradox-of-flows.html): Six news pieces verified one by one, six different governments (Israel, the United States, Russia, Turkey, China, Iran) and the same mechanism: funding, arming or protecting an armed group they do not directly control. At the end, the opinion that ties them together.
+- [All series](https://iwillnotlookaway.org/s/en/series.html)
+
+## Languages and feeds
+
+- Home pages: [Italiano](https://iwillnotlookaway.org/) · [English](https://iwillnotlookaway.org/en/) · [Français](https://iwillnotlookaway.org/fr/) · [Deutsch](https://iwillnotlookaway.org/de/) · [Español](https://iwillnotlookaway.org/es/) · [Português](https://iwillnotlookaway.org/pt/) · [Türkçe](https://iwillnotlookaway.org/tr/) · [中文](https://iwillnotlookaway.org/zh/) · [العربية](https://iwillnotlookaway.org/ar/) · [עברית](https://iwillnotlookaway.org/he/) · [Русский](https://iwillnotlookaway.org/ru/)
+- RSS: one feed per language at `https://iwillnotlookaway.org/s/{lang}/feed.xml` (e.g. [English feed](https://iwillnotlookaway.org/s/en/feed.xml)) and an [all-languages feed](https://iwillnotlookaway.org/feed.xml)
+- [Sitemap](https://iwillnotlookaway.org/sitemap.xml)
+
+## Optional
+
+- [Petitions](https://iwillnotlookaway.org/s/en/petitions.html): Every manifesto has its own dedicated petition. Signing means giving collective weight to a principle.
+- [Privacy and cookies](https://iwillnotlookaway.org/s/en/privacy.html): What data this site collects, which tools it uses and how you can choose.

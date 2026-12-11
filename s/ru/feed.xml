@@ -6,9 +6,54 @@
 <description>Нарушения международного права — от Газы до Украины и Судана: аналитика, актуальные материалы и манифесты с указанием нормы, датированным источником и единой меркой для всех.</description>
 <language>ru-RU</language>
 <atom:link href="https://iwillnotlookaway.org/s/ru/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 02 Dec 2026 18:00:00 +0100</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 20:00:00 +0100</lastBuildDate>
 <generator>iwillnotlookaway.org gen_feeds.py</generator>
 <ttl>1440</ttl>
+<item>
+<title>Голоса без имени</title>
+<link>https://iwillnotlookaway.org/s/ru/op-who-is-speaking-the-voices.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/ru/op-who-is-speaking-the-voices.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>МНЕНИЕ</category>
+<description>Фразы без имени, написанные так, чтобы их мог произнести и израильтянин, и палестинец. Попробуй угадать, кто говорит.</description>
+<enclosure url="https://iwillnotlookaway.org/s/ru/op-who-is-speaking-the-voices.jpg" length="32356" type="image/jpeg"/>
+</item>
+<item>
+<title>Факты и те, кто их судит</title>
+<link>https://iwillnotlookaway.org/s/ru/op-who-is-speaking-the-facts.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/ru/op-who-is-speaking-the-facts.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>МНЕНИЕ</category>
+<description>С 7 октября до наших дней: погибшие, руины, дела в двух гаагских судах и американские санкции против тех, кто судит.</description>
+<enclosure url="https://iwillnotlookaway.org/s/ru/op-who-is-speaking-the-facts.jpg" length="35674" type="image/jpeg"/>
+</item>
+<item>
+<title>Кому это выгодно?</title>
+<link>https://iwillnotlookaway.org/s/ru/op-who-is-speaking-who-benefits.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/ru/op-who-is-speaking-who-benefits.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>МНЕНИЕ</category>
+<description>Проданное оружие, Совет мира, бизнес посредников. Вопрос о том, кому выгодна война, не говорит, кто её хотел, но объясняет, почему её так трудно остановить.</description>
+<enclosure url="https://iwillnotlookaway.org/s/ru/op-who-is-speaking-who-benefits.jpg" length="33159" type="image/jpeg"/>
+</item>
+<item>
+<title>ХАМАС и те, кто дал ему вырасти</title>
+<link>https://iwillnotlookaway.org/s/ru/op-who-is-speaking-hamas.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/ru/op-who-is-speaking-hamas.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>МНЕНИЕ</category>
+<description>ХАМАС, выборы, которые всё никак не наступят, живой щит. И та часть истории ХАМАС, которую не понять без Израиля.</description>
+<enclosure url="https://iwillnotlookaway.org/s/ru/op-who-is-speaking-hamas.jpg" length="40687" type="image/jpeg"/>
+</item>
+<item>
+<title>Кто решает и какими словами</title>
+<link>https://iwillnotlookaway.org/s/ru/op-who-is-speaking-who-decides.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/ru/op-who-is-speaking-who-decides.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>МНЕНИЕ</category>
+<description>Суд над Нетаньяху, выборы, новое правительство и комиссия, которой семьи добиваются уже три года. Затем — слова тех, кто принимал решения, с обеих сторон.</description>
+<enclosure url="https://iwillnotlookaway.org/s/ru/op-who-is-speaking-who-decides.jpg" length="39663" type="image/jpeg"/>
+</item>
 <item>
 <title>Нигерия голосует: сто миллионов избирателей, меньше европейских глаз</title>
 <link>https://iwillnotlookaway.org/s/ru/nd-nigeria-goes-to-the-polls.html</link>

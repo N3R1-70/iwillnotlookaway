@@ -5,9 +5,559 @@
 <link>https://iwillnotlookaway.org/</link>
 <description>Tutti gli aggiornamenti di I Will Not Look Away, in tutte le 11 lingue del sito.</description>
 <atom:link href="https://iwillnotlookaway.org/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 02 Dec 2026 18:00:00 +0100</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 20:00:00 +0100</lastBuildDate>
 <generator>iwillnotlookaway.org gen_feeds.py</generator>
 <ttl>1440</ttl>
+<item>
+<title>Le voci senza nome [IT]</title>
+<link>https://iwillnotlookaway.org/s/it/op-chi-parla-le-voci.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/it/op-chi-parla-le-voci.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>OPINIONE</category>
+<category>IT</category>
+<description>Frasi senza nome, scritte perché potessero dirle tanto un israeliano quanto un palestinese. Prova a indovinare chi parla.</description>
+<enclosure url="https://iwillnotlookaway.org/s/it/op-chi-parla-le-voci.jpg" length="29135" type="image/jpeg"/>
+</item>
+<item>
+<title>The nameless voices [EN]</title>
+<link>https://iwillnotlookaway.org/s/en/op-who-is-speaking-the-voices.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/en/op-who-is-speaking-the-voices.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>OPINION</category>
+<category>EN</category>
+<description>Sentences without names, written so that an Israeli or a Palestinian could equally have said them. Try to guess who is speaking.</description>
+<enclosure url="https://iwillnotlookaway.org/s/en/op-who-is-speaking-the-voices.jpg" length="29796" type="image/jpeg"/>
+</item>
+<item>
+<title>Les voix sans nom [FR]</title>
+<link>https://iwillnotlookaway.org/s/fr/op-qui-parle-les-voix.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/fr/op-qui-parle-les-voix.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>OPINION</category>
+<category>FR</category>
+<description>Des phrases sans nom, écrites pour qu'un Israélien comme un Palestinien puisse les prononcer. Essaie de deviner qui parle.</description>
+<enclosure url="https://iwillnotlookaway.org/s/fr/op-qui-parle-les-voix.jpg" length="28542" type="image/jpeg"/>
+</item>
+<item>
+<title>Die Stimmen ohne Namen [DE]</title>
+<link>https://iwillnotlookaway.org/s/de/op-wer-spricht-die-stimmen.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/de/op-wer-spricht-die-stimmen.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>MEINUNG</category>
+<category>DE</category>
+<description>Sätze ohne Namen, so geschrieben, dass sie ein Israeli ebenso sagen könnte wie ein Palästinenser. Versuch zu erraten, wer spricht.</description>
+<enclosure url="https://iwillnotlookaway.org/s/de/op-wer-spricht-die-stimmen.jpg" length="32828" type="image/jpeg"/>
+</item>
+<item>
+<title>Las voces sin nombre [ES]</title>
+<link>https://iwillnotlookaway.org/s/es/op-quien-habla-las-voces.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/es/op-quien-habla-las-voces.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>OPINIÓN</category>
+<category>ES</category>
+<description>Frases sin nombre, escritas para que pudiera decirlas tanto un israelí como un palestino. Intenta adivinar quién habla.</description>
+<enclosure url="https://iwillnotlookaway.org/s/es/op-quien-habla-las-voces.jpg" length="29924" type="image/jpeg"/>
+</item>
+<item>
+<title>As vozes sem nome [PT]</title>
+<link>https://iwillnotlookaway.org/s/pt/op-quem-fala-as-vozes.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/pt/op-quem-fala-as-vozes.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>OPINIÃO</category>
+<category>PT</category>
+<description>Frases sem nome, escritas para que pudessem ser ditas tanto por um israelita como por um palestiniano. Tenta adivinhar quem fala.</description>
+<enclosure url="https://iwillnotlookaway.org/s/pt/op-quem-fala-as-vozes.jpg" length="29013" type="image/jpeg"/>
+</item>
+<item>
+<title>İsimsiz sesler [TR]</title>
+<link>https://iwillnotlookaway.org/s/tr/op-kim-konusuyor-sesler.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/tr/op-kim-konusuyor-sesler.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>GÖRÜŞ</category>
+<category>TR</category>
+<description>İsimsiz cümleler; hem bir İsrailli hem de bir Filistinli söyleyebilsin diye yazıldı. Kimin konuştuğunu tahmin etmeye çalış.</description>
+<enclosure url="https://iwillnotlookaway.org/s/tr/op-kim-konusuyor-sesler.jpg" length="27548" type="image/jpeg"/>
+</item>
+<item>
+<title>无名的声音 [ZH]</title>
+<link>https://iwillnotlookaway.org/s/zh/op-who-is-speaking-the-voices.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/zh/op-who-is-speaking-the-voices.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>观点</category>
+<category>ZH</category>
+<description>没有署名的句子，写成以色列人和巴勒斯坦人都可能说出口的样子。猜猜是谁在说话。</description>
+<enclosure url="https://iwillnotlookaway.org/s/zh/op-who-is-speaking-the-voices.jpg" length="28263" type="image/jpeg"/>
+</item>
+<item>
+<title>أصوات بلا أسماء [AR]</title>
+<link>https://iwillnotlookaway.org/s/ar/op-who-is-speaking-the-voices.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/ar/op-who-is-speaking-the-voices.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>رأي</category>
+<category>AR</category>
+<description>عبارات بلا أسماء، كُتبت بحيث يمكن أن يقولها إسرائيلي أو فلسطيني على حدّ سواء. حاول أن تخمّن مَن يتكلّم.</description>
+<enclosure url="https://iwillnotlookaway.org/s/ar/op-who-is-speaking-the-voices.jpg" length="26720" type="image/jpeg"/>
+</item>
+<item>
+<title>קולות בלי שם [HE]</title>
+<link>https://iwillnotlookaway.org/s/he/op-who-is-speaking-the-voices.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/he/op-who-is-speaking-the-voices.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>דעה</category>
+<category>HE</category>
+<description>משפטים בלי שם, שנכתבו כך שיוכל לומר אותם ישראלי ופלסטיני כאחד. נסה לנחש מי מדבר.</description>
+<enclosure url="https://iwillnotlookaway.org/s/he/op-who-is-speaking-the-voices.jpg" length="27252" type="image/jpeg"/>
+</item>
+<item>
+<title>Голоса без имени [RU]</title>
+<link>https://iwillnotlookaway.org/s/ru/op-who-is-speaking-the-voices.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/ru/op-who-is-speaking-the-voices.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>МНЕНИЕ</category>
+<category>RU</category>
+<description>Фразы без имени, написанные так, чтобы их мог произнести и израильтянин, и палестинец. Попробуй угадать, кто говорит.</description>
+<enclosure url="https://iwillnotlookaway.org/s/ru/op-who-is-speaking-the-voices.jpg" length="32356" type="image/jpeg"/>
+</item>
+<item>
+<title>I fatti, e chi li giudica [IT]</title>
+<link>https://iwillnotlookaway.org/s/it/op-chi-parla-i-fatti.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/it/op-chi-parla-i-fatti.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>OPINIONE</category>
+<category>IT</category>
+<description>Dal 7 ottobre a oggi: i morti, le macerie, le cause davanti alle due Corti dell'Aia e le sanzioni americane contro chi giudica.</description>
+<enclosure url="https://iwillnotlookaway.org/s/it/op-chi-parla-i-fatti.jpg" length="31058" type="image/jpeg"/>
+</item>
+<item>
+<title>The facts, and who judges them [EN]</title>
+<link>https://iwillnotlookaway.org/s/en/op-who-is-speaking-the-facts.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/en/op-who-is-speaking-the-facts.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>OPINION</category>
+<category>EN</category>
+<description>From October 7 to today: the dead, the rubble, the cases before the two courts in The Hague and the American sanctions against those who judge.</description>
+<enclosure url="https://iwillnotlookaway.org/s/en/op-who-is-speaking-the-facts.jpg" length="34952" type="image/jpeg"/>
+</item>
+<item>
+<title>Les faits, et qui les juge [FR]</title>
+<link>https://iwillnotlookaway.org/s/fr/op-qui-parle-les-faits.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/fr/op-qui-parle-les-faits.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>OPINION</category>
+<category>FR</category>
+<description>Du 7 octobre à aujourd'hui : les morts, les décombres, les affaires devant les deux Cours de La Haye et les sanctions américaines contre ceux qui jugent.</description>
+<enclosure url="https://iwillnotlookaway.org/s/fr/op-qui-parle-les-faits.jpg" length="31552" type="image/jpeg"/>
+</item>
+<item>
+<title>Die Fakten, und wer über sie urteilt [DE]</title>
+<link>https://iwillnotlookaway.org/s/de/op-wer-spricht-die-fakten.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/de/op-wer-spricht-die-fakten.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>MEINUNG</category>
+<category>DE</category>
+<description>Vom 7. Oktober bis heute: die Toten, die Trümmer, die Verfahren vor den beiden Gerichtshöfen in Den Haag und die amerikanischen Sanktionen gegen jene, die richten.</description>
+<enclosure url="https://iwillnotlookaway.org/s/de/op-wer-spricht-die-fakten.jpg" length="36415" type="image/jpeg"/>
+</item>
+<item>
+<title>Los hechos, y quién los juzga [ES]</title>
+<link>https://iwillnotlookaway.org/s/es/op-quien-habla-los-hechos.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/es/op-quien-habla-los-hechos.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>OPINIÓN</category>
+<category>ES</category>
+<description>Del 7 de octubre a hoy: los muertos, los escombros, las causas ante los dos tribunales de La Haya y las sanciones estadounidenses contra quienes juzgan.</description>
+<enclosure url="https://iwillnotlookaway.org/s/es/op-quien-habla-los-hechos.jpg" length="33590" type="image/jpeg"/>
+</item>
+<item>
+<title>Os factos, e quem os julga [PT]</title>
+<link>https://iwillnotlookaway.org/s/pt/op-quem-fala-os-factos.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/pt/op-quem-fala-os-factos.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>OPINIÃO</category>
+<category>PT</category>
+<description>Do 7 de outubro até hoje: os mortos, os escombros, os processos perante os dois Tribunais da Haia e as sanções americanas contra quem julga.</description>
+<enclosure url="https://iwillnotlookaway.org/s/pt/op-quem-fala-os-factos.jpg" length="32258" type="image/jpeg"/>
+</item>
+<item>
+<title>Olgular ve onları yargılayanlar [TR]</title>
+<link>https://iwillnotlookaway.org/s/tr/op-kim-konusuyor-olgular.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/tr/op-kim-konusuyor-olgular.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>GÖRÜŞ</category>
+<category>TR</category>
+<description>7 Ekim'den bugüne: ölüler, enkaz, Lahey'deki iki mahkemede görülen davalar ve yargılayanlara yönelik Amerikan yaptırımları.</description>
+<enclosure url="https://iwillnotlookaway.org/s/tr/op-kim-konusuyor-olgular.jpg" length="34593" type="image/jpeg"/>
+</item>
+<item>
+<title>事实，以及谁来评判 [ZH]</title>
+<link>https://iwillnotlookaway.org/s/zh/op-who-is-speaking-the-facts.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/zh/op-who-is-speaking-the-facts.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>观点</category>
+<category>ZH</category>
+<description>从10月7日至今：死者、废墟、海牙两个法院受理的案件，以及美国对评判者的制裁。</description>
+<enclosure url="https://iwillnotlookaway.org/s/zh/op-who-is-speaking-the-facts.jpg" length="33420" type="image/jpeg"/>
+</item>
+<item>
+<title>الوقائع، ومَن يحكم فيها [AR]</title>
+<link>https://iwillnotlookaway.org/s/ar/op-who-is-speaking-the-facts.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/ar/op-who-is-speaking-the-facts.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>رأي</category>
+<category>AR</category>
+<description>من 7 أكتوبر حتى اليوم: القتلى، والأنقاض، والدعاوى أمام محكمتَي لاهاي، والعقوبات الأمريكية على مَن يحكم.</description>
+<enclosure url="https://iwillnotlookaway.org/s/ar/op-who-is-speaking-the-facts.jpg" length="29948" type="image/jpeg"/>
+</item>
+<item>
+<title>העובדות, ומי ששופט אותן [HE]</title>
+<link>https://iwillnotlookaway.org/s/he/op-who-is-speaking-the-facts.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/he/op-who-is-speaking-the-facts.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>דעה</category>
+<category>HE</category>
+<description>מ-7 באוקטובר ועד היום: ההרוגים, ההריסות, התיקים בפני שני בתי הדין בהאג והסנקציות האמריקניות נגד מי ששופט.</description>
+<enclosure url="https://iwillnotlookaway.org/s/he/op-who-is-speaking-the-facts.jpg" length="32158" type="image/jpeg"/>
+</item>
+<item>
+<title>Факты и те, кто их судит [RU]</title>
+<link>https://iwillnotlookaway.org/s/ru/op-who-is-speaking-the-facts.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/ru/op-who-is-speaking-the-facts.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>МНЕНИЕ</category>
+<category>RU</category>
+<description>С 7 октября до наших дней: погибшие, руины, дела в двух гаагских судах и американские санкции против тех, кто судит.</description>
+<enclosure url="https://iwillnotlookaway.org/s/ru/op-who-is-speaking-the-facts.jpg" length="35674" type="image/jpeg"/>
+</item>
+<item>
+<title>A chi conviene? [IT]</title>
+<link>https://iwillnotlookaway.org/s/it/op-chi-parla-a-chi-conviene.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/it/op-chi-parla-a-chi-conviene.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>OPINIONE</category>
+<category>IT</category>
+<description>Le armi vendute, il Board of Peace, gli affari di chi media. Chiedersi a chi conviene una guerra non dice chi l'ha voluta, ma spiega perché è difficile fermarla.</description>
+<enclosure url="https://iwillnotlookaway.org/s/it/op-chi-parla-a-chi-conviene.jpg" length="28273" type="image/jpeg"/>
+</item>
+<item>
+<title>Who benefits? [EN]</title>
+<link>https://iwillnotlookaway.org/s/en/op-who-is-speaking-who-benefits.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/en/op-who-is-speaking-who-benefits.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>OPINION</category>
+<category>EN</category>
+<description>The weapons sold, the Board of Peace, the business of those who mediate. Asking who benefits from a war does not tell you who wanted it, but it explains why it is hard to stop.</description>
+<enclosure url="https://iwillnotlookaway.org/s/en/op-who-is-speaking-who-benefits.jpg" length="28168" type="image/jpeg"/>
+</item>
+<item>
+<title>À qui cela profite ? [FR]</title>
+<link>https://iwillnotlookaway.org/s/fr/op-qui-parle-a-qui-profite.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/fr/op-qui-parle-a-qui-profite.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>OPINION</category>
+<category>FR</category>
+<description>Les armes vendues, le Board of Peace, les affaires de ceux qui servent de médiateurs. Se demander à qui profite une guerre ne dit pas qui l'a voulue, mais explique pourquoi il est difficile de l'arrêter.</description>
+<enclosure url="https://iwillnotlookaway.org/s/fr/op-qui-parle-a-qui-profite.jpg" length="29770" type="image/jpeg"/>
+</item>
+<item>
+<title>Wem nützt es? [DE]</title>
+<link>https://iwillnotlookaway.org/s/de/op-wer-spricht-wem-nuetzt-es.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/de/op-wer-spricht-wem-nuetzt-es.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>MEINUNG</category>
+<category>DE</category>
+<description>Die verkauften Waffen, das Board of Peace, die Geschäfte der Vermittler. Die Frage, wem ein Krieg nützt, sagt nicht, wer ihn gewollt hat, erklärt aber, warum er so schwer zu beenden ist.</description>
+<enclosure url="https://iwillnotlookaway.org/s/de/op-wer-spricht-wem-nuetzt-es.jpg" length="28059" type="image/jpeg"/>
+</item>
+<item>
+<title>¿A quién beneficia? [ES]</title>
+<link>https://iwillnotlookaway.org/s/es/op-quien-habla-a-quien-beneficia.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/es/op-quien-habla-a-quien-beneficia.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>OPINIÓN</category>
+<category>ES</category>
+<description>Las armas vendidas, el Board of Peace, los negocios de quienes median. Preguntarse a quién beneficia una guerra no dice quién la quiso, pero explica por qué es difícil detenerla.</description>
+<enclosure url="https://iwillnotlookaway.org/s/es/op-quien-habla-a-quien-beneficia.jpg" length="30416" type="image/jpeg"/>
+</item>
+<item>
+<title>A quem convém? [PT]</title>
+<link>https://iwillnotlookaway.org/s/pt/op-quem-fala-a-quem-serve.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/pt/op-quem-fala-a-quem-serve.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>OPINIÃO</category>
+<category>PT</category>
+<description>As armas vendidas, o Board of Peace, os negócios de quem medeia. Perguntar a quem convém uma guerra não diz quem a quis, mas explica por que é difícil pará-la.</description>
+<enclosure url="https://iwillnotlookaway.org/s/pt/op-quem-fala-a-quem-serve.jpg" length="28571" type="image/jpeg"/>
+</item>
+<item>
+<title>Kimin işine yarıyor? [TR]</title>
+<link>https://iwillnotlookaway.org/s/tr/op-kim-konusuyor-kimin-isine-yarar.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/tr/op-kim-konusuyor-kimin-isine-yarar.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>GÖRÜŞ</category>
+<category>TR</category>
+<description>Satılan silahlar, Board of Peace, arabuluculuk yapanların işleri. Bir savaşın kimin işine yaradığını sormak onu kimin istediğini söylemez, ama durdurmanın neden zor olduğunu açıklar.</description>
+<enclosure url="https://iwillnotlookaway.org/s/tr/op-kim-konusuyor-kimin-isine-yarar.jpg" length="30742" type="image/jpeg"/>
+</item>
+<item>
+<title>谁从中获利？ [ZH]</title>
+<link>https://iwillnotlookaway.org/s/zh/op-who-is-speaking-who-benefits.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/zh/op-who-is-speaking-who-benefits.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>观点</category>
+<category>ZH</category>
+<description>卖出的武器、和平委员会、调停者的生意。追问一场战争对谁有利，并不能说明是谁想要这场战争，却能解释为什么它如此难以停止。</description>
+<enclosure url="https://iwillnotlookaway.org/s/zh/op-who-is-speaking-who-benefits.jpg" length="29224" type="image/jpeg"/>
+</item>
+<item>
+<title>لمصلحة مَن؟ [AR]</title>
+<link>https://iwillnotlookaway.org/s/ar/op-who-is-speaking-who-benefits.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/ar/op-who-is-speaking-who-benefits.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>رأي</category>
+<category>AR</category>
+<description>الأسلحة المُباعة، و«مجلس السلام»، وصفقات الوسطاء. السؤال عمّن تخدم الحرب مصلحته لا يقول مَن أرادها، لكنّه يفسّر لماذا يصعب إيقافها.</description>
+<enclosure url="https://iwillnotlookaway.org/s/ar/op-who-is-speaking-who-benefits.jpg" length="25547" type="image/jpeg"/>
+</item>
+<item>
+<title>למי זה משתלם? [HE]</title>
+<link>https://iwillnotlookaway.org/s/he/op-who-is-speaking-who-benefits.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/he/op-who-is-speaking-who-benefits.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>דעה</category>
+<category>HE</category>
+<description>הנשק שנמכר, מועצת השלום, העסקים של המתווכים. לשאול למי מלחמה משתלמת לא אומר מי רצה בה, אבל מסביר למה קשה לעצור אותה.</description>
+<enclosure url="https://iwillnotlookaway.org/s/he/op-who-is-speaking-who-benefits.jpg" length="28336" type="image/jpeg"/>
+</item>
+<item>
+<title>Кому это выгодно? [RU]</title>
+<link>https://iwillnotlookaway.org/s/ru/op-who-is-speaking-who-benefits.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/ru/op-who-is-speaking-who-benefits.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>МНЕНИЕ</category>
+<category>RU</category>
+<description>Проданное оружие, Совет мира, бизнес посредников. Вопрос о том, кому выгодна война, не говорит, кто её хотел, но объясняет, почему её так трудно остановить.</description>
+<enclosure url="https://iwillnotlookaway.org/s/ru/op-who-is-speaking-who-benefits.jpg" length="33159" type="image/jpeg"/>
+</item>
+<item>
+<title>Hamas, e chi lo ha lasciato crescere [IT]</title>
+<link>https://iwillnotlookaway.org/s/it/op-chi-parla-hamas.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/it/op-chi-parla-hamas.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>OPINIONE</category>
+<category>IT</category>
+<description>Hamas, le elezioni che non arrivano, gli scudi umani. E la parte di storia di Hamas che non si capisce senza Israele.</description>
+<enclosure url="https://iwillnotlookaway.org/s/it/op-chi-parla-hamas.jpg" length="35590" type="image/jpeg"/>
+</item>
+<item>
+<title>Hamas, and who let it grow [EN]</title>
+<link>https://iwillnotlookaway.org/s/en/op-who-is-speaking-hamas.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/en/op-who-is-speaking-hamas.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>OPINION</category>
+<category>EN</category>
+<description>Hamas, the elections that do not come, the human shields. And the part of Hamas's history that cannot be understood without Israel.</description>
+<enclosure url="https://iwillnotlookaway.org/s/en/op-who-is-speaking-hamas.jpg" length="32950" type="image/jpeg"/>
+</item>
+<item>
+<title>Le Hamas, et qui l'a laissé grandir [FR]</title>
+<link>https://iwillnotlookaway.org/s/fr/op-qui-parle-hamas.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/fr/op-qui-parle-hamas.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>OPINION</category>
+<category>FR</category>
+<description>Le Hamas, les élections qui n'arrivent pas, les boucliers humains. Et la part de l'histoire du Hamas qu'on ne comprend pas sans Israël.</description>
+<enclosure url="https://iwillnotlookaway.org/s/fr/op-qui-parle-hamas.jpg" length="35783" type="image/jpeg"/>
+</item>
+<item>
+<title>Die Hamas, und wer sie wachsen ließ [DE]</title>
+<link>https://iwillnotlookaway.org/s/de/op-wer-spricht-hamas.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/de/op-wer-spricht-hamas.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>MEINUNG</category>
+<category>DE</category>
+<description>Die Hamas, die Wahlen, die nicht kommen, die menschlichen Schutzschilde. Und der Teil der Geschichte der Hamas, der ohne Israel nicht zu verstehen ist.</description>
+<enclosure url="https://iwillnotlookaway.org/s/de/op-wer-spricht-hamas.jpg" length="36866" type="image/jpeg"/>
+</item>
+<item>
+<title>Hamás, y quién lo dejó crecer [ES]</title>
+<link>https://iwillnotlookaway.org/s/es/op-quien-habla-hamas.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/es/op-quien-habla-hamas.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>OPINIÓN</category>
+<category>ES</category>
+<description>Hamás, las elecciones que no llegan, los escudos humanos. Y la parte de la historia de Hamás que no se entiende sin Israel.</description>
+<enclosure url="https://iwillnotlookaway.org/s/es/op-quien-habla-hamas.jpg" length="33841" type="image/jpeg"/>
+</item>
+<item>
+<title>O Hamas, e quem o deixou crescer [PT]</title>
+<link>https://iwillnotlookaway.org/s/pt/op-quem-fala-hamas.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/pt/op-quem-fala-hamas.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>OPINIÃO</category>
+<category>PT</category>
+<description>O Hamas, as eleições que não chegam, os escudos humanos. E a parte da história do Hamas que não se compreende sem Israel.</description>
+<enclosure url="https://iwillnotlookaway.org/s/pt/op-quem-fala-hamas.jpg" length="34953" type="image/jpeg"/>
+</item>
+<item>
+<title>Hamas ve büyümesine göz yumanlar [TR]</title>
+<link>https://iwillnotlookaway.org/s/tr/op-kim-konusuyor-hamas.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/tr/op-kim-konusuyor-hamas.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>GÖRÜŞ</category>
+<category>TR</category>
+<description>Hamas, bir türlü gelmeyen seçimler, canlı kalkanlar. Ve Hamas'ın tarihinin İsrail olmadan anlaşılamayan kısmı.</description>
+<enclosure url="https://iwillnotlookaway.org/s/tr/op-kim-konusuyor-hamas.jpg" length="37041" type="image/jpeg"/>
+</item>
+<item>
+<title>哈马斯，以及任其坐大的人 [ZH]</title>
+<link>https://iwillnotlookaway.org/s/zh/op-who-is-speaking-hamas.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/zh/op-who-is-speaking-hamas.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>观点</category>
+<category>ZH</category>
+<description>哈马斯、迟迟不来的选举、人体盾牌。还有哈马斯历史中离开以色列就无法理解的那一部分。</description>
+<enclosure url="https://iwillnotlookaway.org/s/zh/op-who-is-speaking-hamas.jpg" length="36285" type="image/jpeg"/>
+</item>
+<item>
+<title>حماس، ومَن تركها تكبر [AR]</title>
+<link>https://iwillnotlookaway.org/s/ar/op-who-is-speaking-hamas.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/ar/op-who-is-speaking-hamas.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>رأي</category>
+<category>AR</category>
+<description>حماس، والانتخابات التي لا تأتي، والدروع البشرية. والجزء من تاريخ حماس الذي لا يُفهَم من دون إسرائيل.</description>
+<enclosure url="https://iwillnotlookaway.org/s/ar/op-who-is-speaking-hamas.jpg" length="28939" type="image/jpeg"/>
+</item>
+<item>
+<title>חמאס, ומי שנתן לו לגדול [HE]</title>
+<link>https://iwillnotlookaway.org/s/he/op-who-is-speaking-hamas.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/he/op-who-is-speaking-hamas.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>דעה</category>
+<category>HE</category>
+<description>חמאס, הבחירות שאינן מגיעות, המגנים האנושיים. והחלק בתולדות חמאס שאי אפשר להבין בלי ישראל.</description>
+<enclosure url="https://iwillnotlookaway.org/s/he/op-who-is-speaking-hamas.jpg" length="31522" type="image/jpeg"/>
+</item>
+<item>
+<title>ХАМАС и те, кто дал ему вырасти [RU]</title>
+<link>https://iwillnotlookaway.org/s/ru/op-who-is-speaking-hamas.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/ru/op-who-is-speaking-hamas.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>МНЕНИЕ</category>
+<category>RU</category>
+<description>ХАМАС, выборы, которые всё никак не наступят, живой щит. И та часть истории ХАМАС, которую не понять без Израиля.</description>
+<enclosure url="https://iwillnotlookaway.org/s/ru/op-who-is-speaking-hamas.jpg" length="40687" type="image/jpeg"/>
+</item>
+<item>
+<title>Chi decide, e con quali parole [IT]</title>
+<link>https://iwillnotlookaway.org/s/it/op-chi-parla-chi-decide.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/it/op-chi-parla-chi-decide.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>OPINIONE</category>
+<category>IT</category>
+<description>Il processo a Netanyahu, il voto, il nuovo governo e la commissione che le famiglie chiedono da tre anni. Poi le parole di chi ha deciso, da entrambe le parti.</description>
+<enclosure url="https://iwillnotlookaway.org/s/it/op-chi-parla-chi-decide.jpg" length="33597" type="image/jpeg"/>
+</item>
+<item>
+<title>Who decides, and with what words [EN]</title>
+<link>https://iwillnotlookaway.org/s/en/op-who-is-speaking-who-decides.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/en/op-who-is-speaking-who-decides.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>OPINION</category>
+<category>EN</category>
+<description>Netanyahu's trial, the vote, the new government and the commission the families have been demanding for three years. Then the words of those who decided, on both sides.</description>
+<enclosure url="https://iwillnotlookaway.org/s/en/op-who-is-speaking-who-decides.jpg" length="36142" type="image/jpeg"/>
+</item>
+<item>
+<title>Qui décide, et avec quels mots [FR]</title>
+<link>https://iwillnotlookaway.org/s/fr/op-qui-parle-qui-decide.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/fr/op-qui-parle-qui-decide.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>OPINION</category>
+<category>FR</category>
+<description>Le procès de Netanyahu, le vote, le nouveau gouvernement et la commission que les familles réclament depuis trois ans. Puis les paroles de ceux qui ont décidé, des deux côtés.</description>
+<enclosure url="https://iwillnotlookaway.org/s/fr/op-qui-parle-qui-decide.jpg" length="34093" type="image/jpeg"/>
+</item>
+<item>
+<title>Wer entscheidet, und mit welchen Worten [DE]</title>
+<link>https://iwillnotlookaway.org/s/de/op-wer-spricht-wer-entscheidet.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/de/op-wer-spricht-wer-entscheidet.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>MEINUNG</category>
+<category>DE</category>
+<description>Der Prozess gegen Netanjahu, die Wahl, die neue Regierung und die Kommission, die die Familien seit drei Jahren fordern. Dann die Worte derer, die entschieden haben, auf beiden Seiten.</description>
+<enclosure url="https://iwillnotlookaway.org/s/de/op-wer-spricht-wer-entscheidet.jpg" length="39342" type="image/jpeg"/>
+</item>
+<item>
+<title>Quién decide, y con qué palabras [ES]</title>
+<link>https://iwillnotlookaway.org/s/es/op-quien-habla-quien-decide.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/es/op-quien-habla-quien-decide.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>OPINIÓN</category>
+<category>ES</category>
+<description>El juicio a Netanyahu, la votación, el nuevo Gobierno y la comisión que las familias piden desde hace tres años. Después, las palabras de quienes decidieron, de ambas partes.</description>
+<enclosure url="https://iwillnotlookaway.org/s/es/op-quien-habla-quien-decide.jpg" length="35540" type="image/jpeg"/>
+</item>
+<item>
+<title>Quem decide, e com que palavras [PT]</title>
+<link>https://iwillnotlookaway.org/s/pt/op-quem-fala-quem-decide.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/pt/op-quem-fala-quem-decide.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>OPINIÃO</category>
+<category>PT</category>
+<description>O julgamento de Netanyahu, o voto, o novo governo e a comissão que as famílias pedem há três anos. Depois, as palavras de quem decidiu, de ambas as partes.</description>
+<enclosure url="https://iwillnotlookaway.org/s/pt/op-quem-fala-quem-decide.jpg" length="34976" type="image/jpeg"/>
+</item>
+<item>
+<title>Kim karar veriyor, hangi sözlerle [TR]</title>
+<link>https://iwillnotlookaway.org/s/tr/op-kim-konusuyor-kim-karar-veriyor.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/tr/op-kim-konusuyor-kim-karar-veriyor.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>GÖRÜŞ</category>
+<category>TR</category>
+<description>Netanyahu davası, seçim, yeni hükümet ve ailelerin üç yıldır istediği komisyon. Ardından iki taraftan da karar verenlerin sözleri.</description>
+<enclosure url="https://iwillnotlookaway.org/s/tr/op-kim-konusuyor-kim-karar-veriyor.jpg" length="35707" type="image/jpeg"/>
+</item>
+<item>
+<title>谁在决定，用什么样的言辞 [ZH]</title>
+<link>https://iwillnotlookaway.org/s/zh/op-who-is-speaking-who-decides.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/zh/op-who-is-speaking-who-decides.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>观点</category>
+<category>ZH</category>
+<description>内塔尼亚胡案的审判、选举、新政府，以及遇难者家属三年来一直要求设立的调查委员会。然后是双方决策者的言辞。</description>
+<enclosure url="https://iwillnotlookaway.org/s/zh/op-who-is-speaking-who-decides.jpg" length="36989" type="image/jpeg"/>
+</item>
+<item>
+<title>مَن يقرّر، وبأيّ كلمات [AR]</title>
+<link>https://iwillnotlookaway.org/s/ar/op-who-is-speaking-who-decides.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/ar/op-who-is-speaking-who-decides.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>رأي</category>
+<category>AR</category>
+<description>محاكمة نتنياهو، والاقتراع، والحكومة الجديدة، ولجنة التحقيق التي تطالب بها العائلات منذ ثلاث سنوات. ثم كلمات مَن قرّروا، من الطرفين.</description>
+<enclosure url="https://iwillnotlookaway.org/s/ar/op-who-is-speaking-who-decides.jpg" length="28864" type="image/jpeg"/>
+</item>
+<item>
+<title>מי מחליט, ובאילו מילים [HE]</title>
+<link>https://iwillnotlookaway.org/s/he/op-who-is-speaking-who-decides.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/he/op-who-is-speaking-who-decides.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>דעה</category>
+<category>HE</category>
+<description>משפט נתניהו, הבחירות, הממשלה החדשה וועדת החקירה שהמשפחות דורשות כבר שלוש שנים. ואז המילים של מי שהחליטו, משני הצדדים.</description>
+<enclosure url="https://iwillnotlookaway.org/s/he/op-who-is-speaking-who-decides.jpg" length="31137" type="image/jpeg"/>
+</item>
+<item>
+<title>Кто решает и какими словами [RU]</title>
+<link>https://iwillnotlookaway.org/s/ru/op-who-is-speaking-who-decides.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/ru/op-who-is-speaking-who-decides.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>МНЕНИЕ</category>
+<category>RU</category>
+<description>Суд над Нетаньяху, выборы, новое правительство и комиссия, которой семьи добиваются уже три года. Затем — слова тех, кто принимал решения, с обеих сторон.</description>
+<enclosure url="https://iwillnotlookaway.org/s/ru/op-who-is-speaking-who-decides.jpg" length="39663" type="image/jpeg"/>
+</item>
 <item>
 <title>La Nigeria al voto: cento milioni di elettori, meno occhi europei [IT]</title>
 <link>https://iwillnotlookaway.org/s/it/nd-nigeria-al-voto.html</link>

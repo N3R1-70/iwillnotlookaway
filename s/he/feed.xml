@@ -6,9 +6,54 @@
 <description>הפרות של המשפט הבין-לאומי, מעזה ועד אוקראינה וסודאן: ניתוחים, אקטואליה ומניפסטים, עם הנורמה המצוטטת, מקור מתוארך ואותה אמת מידה לכולם.</description>
 <language>he</language>
 <atom:link href="https://iwillnotlookaway.org/s/he/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 02 Dec 2026 18:00:00 +0100</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 20:00:00 +0100</lastBuildDate>
 <generator>iwillnotlookaway.org gen_feeds.py</generator>
 <ttl>1440</ttl>
+<item>
+<title>קולות בלי שם</title>
+<link>https://iwillnotlookaway.org/s/he/op-who-is-speaking-the-voices.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/he/op-who-is-speaking-the-voices.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>דעה</category>
+<description>משפטים בלי שם, שנכתבו כך שיוכל לומר אותם ישראלי ופלסטיני כאחד. נסה לנחש מי מדבר.</description>
+<enclosure url="https://iwillnotlookaway.org/s/he/op-who-is-speaking-the-voices.jpg" length="27252" type="image/jpeg"/>
+</item>
+<item>
+<title>העובדות, ומי ששופט אותן</title>
+<link>https://iwillnotlookaway.org/s/he/op-who-is-speaking-the-facts.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/he/op-who-is-speaking-the-facts.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>דעה</category>
+<description>מ-7 באוקטובר ועד היום: ההרוגים, ההריסות, התיקים בפני שני בתי הדין בהאג והסנקציות האמריקניות נגד מי ששופט.</description>
+<enclosure url="https://iwillnotlookaway.org/s/he/op-who-is-speaking-the-facts.jpg" length="32158" type="image/jpeg"/>
+</item>
+<item>
+<title>למי זה משתלם?</title>
+<link>https://iwillnotlookaway.org/s/he/op-who-is-speaking-who-benefits.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/he/op-who-is-speaking-who-benefits.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>דעה</category>
+<description>הנשק שנמכר, מועצת השלום, העסקים של המתווכים. לשאול למי מלחמה משתלמת לא אומר מי רצה בה, אבל מסביר למה קשה לעצור אותה.</description>
+<enclosure url="https://iwillnotlookaway.org/s/he/op-who-is-speaking-who-benefits.jpg" length="28336" type="image/jpeg"/>
+</item>
+<item>
+<title>חמאס, ומי שנתן לו לגדול</title>
+<link>https://iwillnotlookaway.org/s/he/op-who-is-speaking-hamas.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/he/op-who-is-speaking-hamas.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>דעה</category>
+<description>חמאס, הבחירות שאינן מגיעות, המגנים האנושיים. והחלק בתולדות חמאס שאי אפשר להבין בלי ישראל.</description>
+<enclosure url="https://iwillnotlookaway.org/s/he/op-who-is-speaking-hamas.jpg" length="31522" type="image/jpeg"/>
+</item>
+<item>
+<title>מי מחליט, ובאילו מילים</title>
+<link>https://iwillnotlookaway.org/s/he/op-who-is-speaking-who-decides.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/he/op-who-is-speaking-who-decides.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>דעה</category>
+<description>משפט נתניהו, הבחירות, הממשלה החדשה וועדת החקירה שהמשפחות דורשות כבר שלוש שנים. ואז המילים של מי שהחליטו, משני הצדדים.</description>
+<enclosure url="https://iwillnotlookaway.org/s/he/op-who-is-speaking-who-decides.jpg" length="31137" type="image/jpeg"/>
+</item>
 <item>
 <title>ניגריה הולכת לקלפי: מאה מיליון בוחרים, פחות עיניים אירופיות</title>
 <link>https://iwillnotlookaway.org/s/he/nd-nigeria-goes-to-the-polls.html</link>

@@ -6,9 +6,54 @@
 <description>انتهاكات القانون الدولي من غزة إلى أوكرانيا والسودان: تحليلات ومستجدات وبيانات، مع ذكر القاعدة القانونية ومصدر مؤرَّخ والمعيار نفسه للجميع.</description>
 <language>ar</language>
 <atom:link href="https://iwillnotlookaway.org/s/ar/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 02 Dec 2026 18:00:00 +0100</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 20:00:00 +0100</lastBuildDate>
 <generator>iwillnotlookaway.org gen_feeds.py</generator>
 <ttl>1440</ttl>
+<item>
+<title>أصوات بلا أسماء</title>
+<link>https://iwillnotlookaway.org/s/ar/op-who-is-speaking-the-voices.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/ar/op-who-is-speaking-the-voices.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>رأي</category>
+<description>عبارات بلا أسماء، كُتبت بحيث يمكن أن يقولها إسرائيلي أو فلسطيني على حدّ سواء. حاول أن تخمّن مَن يتكلّم.</description>
+<enclosure url="https://iwillnotlookaway.org/s/ar/op-who-is-speaking-the-voices.jpg" length="26720" type="image/jpeg"/>
+</item>
+<item>
+<title>الوقائع، ومَن يحكم فيها</title>
+<link>https://iwillnotlookaway.org/s/ar/op-who-is-speaking-the-facts.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/ar/op-who-is-speaking-the-facts.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>رأي</category>
+<description>من 7 أكتوبر حتى اليوم: القتلى، والأنقاض، والدعاوى أمام محكمتَي لاهاي، والعقوبات الأمريكية على مَن يحكم.</description>
+<enclosure url="https://iwillnotlookaway.org/s/ar/op-who-is-speaking-the-facts.jpg" length="29948" type="image/jpeg"/>
+</item>
+<item>
+<title>لمصلحة مَن؟</title>
+<link>https://iwillnotlookaway.org/s/ar/op-who-is-speaking-who-benefits.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/ar/op-who-is-speaking-who-benefits.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>رأي</category>
+<description>الأسلحة المُباعة، و«مجلس السلام»، وصفقات الوسطاء. السؤال عمّن تخدم الحرب مصلحته لا يقول مَن أرادها، لكنّه يفسّر لماذا يصعب إيقافها.</description>
+<enclosure url="https://iwillnotlookaway.org/s/ar/op-who-is-speaking-who-benefits.jpg" length="25547" type="image/jpeg"/>
+</item>
+<item>
+<title>حماس، ومَن تركها تكبر</title>
+<link>https://iwillnotlookaway.org/s/ar/op-who-is-speaking-hamas.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/ar/op-who-is-speaking-hamas.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>رأي</category>
+<description>حماس، والانتخابات التي لا تأتي، والدروع البشرية. والجزء من تاريخ حماس الذي لا يُفهَم من دون إسرائيل.</description>
+<enclosure url="https://iwillnotlookaway.org/s/ar/op-who-is-speaking-hamas.jpg" length="28939" type="image/jpeg"/>
+</item>
+<item>
+<title>مَن يقرّر، وبأيّ كلمات</title>
+<link>https://iwillnotlookaway.org/s/ar/op-who-is-speaking-who-decides.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/ar/op-who-is-speaking-who-decides.html</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate>
+<category>رأي</category>
+<description>محاكمة نتنياهو، والاقتراع، والحكومة الجديدة، ولجنة التحقيق التي تطالب بها العائلات منذ ثلاث سنوات. ثم كلمات مَن قرّروا، من الطرفين.</description>
+<enclosure url="https://iwillnotlookaway.org/s/ar/op-who-is-speaking-who-decides.jpg" length="28864" type="image/jpeg"/>
+</item>
 <item>
 <title>نيجيريا إلى صناديق الاقتراع: مئة مليون ناخب وعيون أوروبية أقل</title>
 <link>https://iwillnotlookaway.org/s/ar/nd-nigeria-goes-to-the-polls.html</link>

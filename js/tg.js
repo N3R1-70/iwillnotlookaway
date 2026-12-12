@@ -48,7 +48,7 @@
     return e;
   }
   function link(cls, ev, text) {
-    var a = el('a', { 'class': cls, href: URL, rel: 'noopener', 'data-umami-event': ev + '-' + lang });
+    var a = el('a', { 'class': cls, href: URL, target: '_blank', rel: 'noopener noreferrer', 'data-umami-event': ev + '-' + lang });
     a.textContent = text;
     return a;
   }

@@ -8,7 +8,7 @@
  },
  "copertura": {
   "commit": "v233",
-  "data": "2026-12-11",
+  "data": "2026-12-14",
   "base": "pagine tag IT, unione dei tag del teatro, Opinioni incluse",
   "quota_israele_palestina": {
    "oggi": {
@@ -223,7 +223,7 @@
     "he": "/s/he/tag/syria.html",
     "ru": "/s/ru/tag/syria.html"
    },
-   "copertura": 3,
+   "copertura": 4,
    "nomi": {
     "it": "Siria",
     "en": "Syria",
@@ -443,7 +443,7 @@
     "he": "/s/he/tag/russia-ukraine.html",
     "ru": "/s/ru/tag/russia-ukraine.html"
    },
-   "copertura": 23,
+   "copertura": 24,
    "nomi": {
     "it": "Russia–Ucraina",
     "en": "Russia–Ukraine",
@@ -516,7 +516,7 @@
     "he": "/s/he/tag/sudan.html",
     "ru": "/s/ru/tag/sudan.html"
    },
-   "copertura": 7,
+   "copertura": 8,
    "nomi": {
     "it": "Sudan",
     "en": "Sudan",

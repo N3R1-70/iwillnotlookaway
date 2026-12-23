@@ -6,9 +6,18 @@
 <description>Нарушения международного права — от Газы до Украины и Судана: аналитика, актуальные материалы и манифесты с указанием нормы, датированным источником и единой меркой для всех.</description>
 <language>ru-RU</language>
 <atom:link href="https://iwillnotlookaway.org/s/ru/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 22 Dec 2026 20:33:45 +0100</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 18:27:51 +0100</lastBuildDate>
 <generator>iwillnotlookaway.org gen_feeds.py</generator>
 <ttl>1440</ttl>
+<item>
+<title>Несостоявшееся государство</title>
+<link>https://iwillnotlookaway.org/s/ru/op-cuba-failed-state.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/ru/op-cuba-failed-state.html</guid>
+<pubDate>Wed, 23 Dec 2026 18:27:51 +0100</pubDate>
+<category>МНЕНИЕ</category>
+<description>Вашингтон называет Кубу «несостоявшимся государством» и угрожает силой. Но Устав ООН запрещает и угрозу, а тот, кто шестьдесят лет затягивает верёвку, не может говорить, что страна задыхается сама.</description>
+<enclosure url="https://iwillnotlookaway.org/s/ru/op-cuba-failed-state.jpg" length="38830" type="image/jpeg"/>
+</item>
 <item>
 <title>Вернуться куда? Решение по делу рохинджа и земля, которую Мьянма больше не контролирует</title>
 <link>https://iwillnotlookaway.org/s/ru/nd-rohingya-return-where.html</link>

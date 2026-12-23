@@ -6,9 +6,18 @@
 <description>הפרות של המשפט הבין-לאומי, מעזה ועד אוקראינה וסודאן: ניתוחים, אקטואליה ומניפסטים, עם הנורמה המצוטטת, מקור מתוארך ואותה אמת מידה לכולם.</description>
 <language>he</language>
 <atom:link href="https://iwillnotlookaway.org/s/he/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 22 Dec 2026 20:33:45 +0100</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 18:27:51 +0100</lastBuildDate>
 <generator>iwillnotlookaway.org gen_feeds.py</generator>
 <ttl>1440</ttl>
+<item>
+<title>מדינה כושלת</title>
+<link>https://iwillnotlookaway.org/s/he/op-cuba-failed-state.html</link>
+<guid isPermaLink="true">https://iwillnotlookaway.org/s/he/op-cuba-failed-state.html</guid>
+<pubDate>Wed, 23 Dec 2026 18:27:51 +0100</pubDate>
+<category>דעה</category>
+<description>וושינגטון מכנה את קובה "מדינה כושלת" ומאיימת בכוח. אבל מגילת האו"ם אוסרת גם על האיום, ומי שמהדק את החבל כבר שישים שנה אינו יכול לומר שהמדינה נחנקת מעצמה.</description>
+<enclosure url="https://iwillnotlookaway.org/s/he/op-cuba-failed-state.jpg" length="27193" type="image/jpeg"/>
+</item>
 <item>
 <title>לחזור לאן? פסק הדין בעניין הרוהינגה והאדמה שמיאנמר כבר אינה שולטת בה</title>
 <link>https://iwillnotlookaway.org/s/he/nd-rohingya-return-where.html</link>

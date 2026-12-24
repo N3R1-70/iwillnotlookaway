@@ -17,7 +17,7 @@ from urllib.parse import urljoin, urlparse
 
 BASE_URL = "https://iwillnotlookaway.org/"
 LANGUAGES = ("it", "en", "fr", "de", "zh", "ar", "es", "pt", "tr", "he", "ru")
-ARTICLE_TYPES = {"Article", "NewsArticle", "ReportageNewsArticle", "AnalysisNewsArticle"}
+ARTICLE_TYPES = {"Article", "NewsArticle", "ReportageNewsArticle", "AnalysisNewsArticle", "OpinionNewsArticle"}
 
 def clean(value: str | None) -> str | None:
     if value is None:

@@ -12,6 +12,7 @@
  *   {"v":"accepted"|"rejected","ts":<ms epoch scelta>,"exp":<ms epoch scadenza>,"ver":2}
  * Durata: 180 giorni. Scaduta (o mancante, o nel vecchio formato "granted"/"denied") → banner di nuovo.
  *
+ * v263 (24/12/2026): testo del banner più corto (approvato da Neri); regole del consenso invariate.
  * Nessuna libreria esterna. Nessun cookie scritto da questo file.
  */
 (function () {
@@ -33,47 +34,47 @@
 
   var T = {
     it: {
-      txt: 'Questo sito usa solo strumenti tecnici e Umami, che conta le visite in forma anonima e senza cookie. Solo se clicchi «Accetto» attiviamo anche Google Analytics 4, che usa cookie per misurare il traffico: i dati non vengono venduti e vanno solo a Google per questo scopo. Se clicchi «Rifiuto» o chiudi con la X, resta tutto com’è: nessun cookie di analisi o di profilazione. Puoi cambiare scelta quando vuoi da «Gestisci cookie», in fondo a ogni pagina.',
+      txt: 'Contiamo le visite in forma anonima, senza cookie. Google Analytics, che usa i cookie, parte solo se accetti. Chiudere con la X vale come rifiuto.',
       link: 'Informativa privacy e cookie', ok: 'Accetto', no: 'Rifiuto',
       close: 'Chiudi e rifiuta i cookie facoltativi', label: 'Scelta sui cookie', manage: 'Gestisci cookie'
     },
     en: {
-      txt: 'This site only uses technical tools and Umami, which counts visits anonymously and without cookies. Only if you click “Accept” do we also turn on Google Analytics 4, which uses cookies to measure traffic: data is not sold and goes only to Google for this purpose. If you click “Decline” or close with the X, nothing changes: no analytics or profiling cookies. You can change your choice at any time from “Manage cookies” at the bottom of every page.',
+      txt: 'We count visits anonymously, without cookies. Google Analytics, which uses cookies, starts only if you accept. Closing with the X counts as declining.',
       link: 'Privacy and cookie policy', ok: 'Accept', no: 'Decline',
       close: 'Close and decline optional cookies', label: 'Cookie choice', manage: 'Manage cookies'
     },
     fr: {
-      txt: 'Ce site n’utilise que des outils techniques et Umami, qui compte les visites de façon anonyme et sans cookies. C’est seulement si vous cliquez sur « J’accepte » que nous activons aussi Google Analytics 4, qui utilise des cookies pour mesurer le trafic : les données ne sont pas vendues et vont uniquement à Google à cette fin. Si vous cliquez sur « Je refuse » ou fermez avec le X, rien ne change : aucun cookie de mesure d’audience ni de profilage. Vous pouvez modifier votre choix à tout moment via « Gérer les cookies », en bas de chaque page.',
+      txt: 'Nous comptons les visites de façon anonyme, sans cookies. Google Analytics, qui utilise des cookies, ne démarre que si vous acceptez. Fermer avec le X équivaut à un refus.',
       link: 'Politique de confidentialité et cookies', ok: 'J’accepte', no: 'Je refuse',
       close: 'Fermer et refuser les cookies facultatifs', label: 'Choix des cookies', manage: 'Gérer les cookies'
     },
     de: {
-      txt: 'Diese Website nutzt nur technische Hilfsmittel und Umami, das Besuche anonym und ohne Cookies zählt. Nur wenn Sie auf „Akzeptieren“ klicken, aktivieren wir zusätzlich Google Analytics 4, das Cookies verwendet, um den Datenverkehr zu messen: Daten werden nicht verkauft und gehen nur zu diesem Zweck an Google. Wenn Sie auf „Ablehnen“ klicken oder mit dem X schließen, bleibt alles, wie es ist: keine Analyse- oder Profiling-Cookies. Sie können Ihre Wahl jederzeit über „Cookies verwalten“ unten auf jeder Seite ändern.',
+      txt: 'Wir zählen Besuche anonym und ohne Cookies. Google Analytics, das Cookies verwendet, startet nur, wenn Sie zustimmen. Schließen mit dem X gilt als Ablehnung.',
       link: 'Datenschutz- und Cookie-Hinweise', ok: 'Akzeptieren', no: 'Ablehnen',
       close: 'Schließen und optionale Cookies ablehnen', label: 'Cookie-Auswahl', manage: 'Cookies verwalten'
     },
     es: {
-      txt: 'Este sitio solo usa herramientas técnicas y Umami, que cuenta las visitas de forma anónima y sin cookies. Solo si haces clic en «Acepto» activamos también Google Analytics 4, que usa cookies para medir el tráfico: los datos no se venden y van solo a Google para este fin. Si haces clic en «Rechazo» o cierras con la X, todo sigue igual: ninguna cookie de análisis ni de elaboración de perfiles. Puedes cambiar tu elección cuando quieras desde «Gestionar cookies», al final de cada página.',
+      txt: 'Contamos las visitas de forma anónima, sin cookies. Google Analytics, que usa cookies, solo se activa si aceptas. Cerrar con la X equivale a rechazar.',
       link: 'Política de privacidad y cookies', ok: 'Acepto', no: 'Rechazo',
       close: 'Cerrar y rechazar las cookies opcionales', label: 'Elección sobre cookies', manage: 'Gestionar cookies'
     },
     pt: {
-      txt: 'Este site usa apenas ferramentas técnicas e o Umami, que conta as visitas de forma anónima e sem cookies. Só se clicar em «Aceito» ativamos também o Google Analytics 4, que usa cookies para medir o tráfego: os dados não são vendidos e vão apenas para a Google para este fim. Se clicar em «Recuso» ou fechar com o X, fica tudo como está: nenhum cookie de análise ou de definição de perfis. Pode alterar a sua escolha a qualquer momento em «Gerir cookies», no fundo de cada página.',
+      txt: 'Contamos as visitas de forma anónima, sem cookies. O Google Analytics, que usa cookies, só é ativado se aceitar. Fechar com o X equivale a recusar.',
       link: 'Política de privacidade e cookies', ok: 'Aceito', no: 'Recuso',
       close: 'Fechar e recusar os cookies opcionais', label: 'Escolha sobre cookies', manage: 'Gerir cookies'
     },
     tr: {
-      txt: 'Bu site yalnızca teknik araçları ve ziyaretleri anonim olarak, çerez kullanmadan sayan Umami’yi kullanır. Google Analytics 4’ü yalnızca “Kabul” düğmesine tıklarsanız etkinleştiririz; trafiği ölçmek için çerez kullanır. Veriler satılmaz, yalnızca bu amaçla Google’a gider. “Reddet” düğmesine tıklarsanız ya da X ile kapatırsanız hiçbir şey değişmez: analiz veya profil oluşturma çerezi kullanılmaz. Seçiminizi istediğiniz zaman her sayfanın altındaki “Çerezleri yönet” bağlantısından değiştirebilirsiniz.',
+      txt: 'Ziyaretleri çerez kullanmadan, anonim olarak sayıyoruz. Çerez kullanan Google Analytics yalnızca kabul ederseniz çalışır. X ile kapatmak reddetmek sayılır.',
       link: 'Gizlilik ve çerez politikası', ok: 'Kabul', no: 'Reddet',
       close: 'Kapat ve isteğe bağlı çerezleri reddet', label: 'Çerez seçimi', manage: 'Çerezleri yönet'
     },
     ar: {
-      txt: 'يستخدم هذا الموقع أدوات تقنية فقط، إضافة إلى Umami الذي يحصي الزيارات بشكل مجهول ومن دون ملفات تعريف الارتباط. ولا نفعّل Google Analytics 4، الذي يستخدم ملفات تعريف الارتباط لقياس حركة الزيارات، إلا إذا نقرت على «أوافق». لا تُباع البيانات، ولا تذهب إلا إلى Google لهذا الغرض. إذا نقرت على «أرفض» أو أغلقت الشريط بعلامة X، يبقى كل شيء كما هو: لا ملفات تعريف ارتباط للتحليل أو التنميط. يمكنك تغيير اختيارك في أي وقت من «إدارة ملفات تعريف الارتباط» أسفل كل صفحة.',
+      txt: 'نحصي الزيارات بشكل مجهول ومن دون ملفات تعريف الارتباط. أما Google Analytics، الذي يستخدم هذه الملفات، فلا يعمل إلا إذا وافقت. الإغلاق بعلامة X يُعدّ رفضًا.',
       link: 'سياسة الخصوصية وملفات تعريف الارتباط', ok: 'أوافق', no: 'أرفض',
       close: 'إغلاق ورفض ملفات تعريف الارتباط الاختيارية', label: 'اختيار ملفات تعريف الارتباط', manage: 'إدارة ملفات تعريف الارتباط'
     },
     he: {
-      txt: 'האתר משתמש רק בכלים טכניים וב-Umami, שסופר ביקורים באופן אנונימי וללא עוגיות. רק אם תלחצו על „מסכים” נפעיל גם את Google Analytics 4, שמשתמש בעוגיות כדי למדוד את התנועה באתר: הנתונים אינם נמכרים ומועברים רק ל-Google למטרה זו. אם תלחצו על „דוחה” או תסגרו עם ה-X, שום דבר לא משתנה: אין עוגיות ניתוח או פרופיילינג. אפשר לשנות את הבחירה בכל עת דרך „ניהול עוגיות” בתחתית כל עמוד.',
+      txt: 'אנחנו סופרים ביקורים באופן אנונימי, ללא עוגיות. Google Analytics, שמשתמש בעוגיות, יופעל רק אם תסכימו. סגירה באמצעות ה-X נחשבת לסירוב.',
       link: 'מדיניות פרטיות ועוגיות', ok: 'מסכים', no: 'דוחה',
       close: 'סגירה ודחיית עוגיות אופציונליות', label: 'בחירה לגבי עוגיות', manage: 'ניהול עוגיות'
     }
@@ -153,11 +154,11 @@
   var CSS =
     '#iwnla-ck{position:fixed;left:0;right:0;bottom:0;z-index:300;background:rgba(8,8,8,.98);' +
     'backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-top:1px solid var(--blood,#6b1414);' +
-    'padding:22px 56px 20px 24px;display:none;justify-content:center;color:var(--dust,#8a8a8a)}' +
-    '[dir="rtl"] #iwnla-ck{padding:22px 24px 20px 56px}' +
+    'padding:14px 60px 14px 24px;display:none;justify-content:center;color:var(--dust,#8a8a8a)}' +
+    '[dir="rtl"] #iwnla-ck{padding:14px 24px 14px 60px}' +
     '#iwnla-ck.on{display:flex}' +
-    '#iwnla-ck .ck-in{max-width:760px;width:100%;display:flex;flex-direction:column;gap:14px;align-items:center}' +
-    '#iwnla-ck .ck-txt{font-size:.85rem;line-height:1.6;margin:0;text-align:start}' +
+    '#iwnla-ck .ck-in{max-width:760px;width:100%;display:flex;flex-direction:column;gap:10px;align-items:center}' +
+    '#iwnla-ck .ck-txt{font-size:.85rem;line-height:1.5;margin:0;text-align:start}' +
     '#iwnla-ck .ck-txt a{color:var(--bone,#ece8e0);text-decoration:underline;text-underline-offset:3px}' +
     '#iwnla-ck .ck-txt a:hover{color:var(--glow,#a83030)}' +
     '#iwnla-ck .ck-btns{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}' +

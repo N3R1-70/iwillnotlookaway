@@ -26,3 +26,88 @@
 #main-nav.open #lang-bar{display:flex;border-top:1px solid var(--line);padding:6px 8px}
 #main-nav.open{max-height:100vh;overflow-y:auto}
 }
+/* TIPI:inizio — tipi di contenuto riconoscibili (v263). Copia di lavoro: tools/site/tipi.css; la scrive in nav.css tipi.py.
+   Attualità = orologio ambra, linea piena · Analisi = lente azzurra, linea doppia · Opinione = virgolette lilla, filo a lato e corsivo
+   Manifesto = bandiera rossa, doppia cornice · Serie = fogli sovrapposti. Nessun fondo colorato. */
+:root{--t-an:#93b7cc;--t-ca:#dba94c;--t-op:#bba8cc;--t-ma:#dd6b62;--t-se:#ece8e0;
+--i-an:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2393b7cc' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='10.5' cy='10.5' r='6.5'/%3E%3Cpath d='M15.500 15.500 21 21'/%3E%3C/svg%3E");
+--i-ca:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23dba94c' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 7v5.500l3.500 2'/%3E%3C/svg%3E");
+--i-op:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23bba8cc'%3E%3Cpath d='M10 6C6 7.500 4 10 4 14v4h6v-6H7c0-2 1-3.300 3-4zM20 6c-4 1.500-6 4-6 8v4h6v-6h-3c0-2 1-3.300 3-4z'/%3E%3C/svg%3E");
+--i-ma:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23dd6b62' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 22V3M5 4h14l-3.500 5L19 14H5'/%3E%3C/svg%3E");
+--i-se:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ece8e0' stroke-width='2' stroke-linejoin='round'%3E%3Cpath d='M12 3 3 8l9 5 9-5zM3 12.500l9 5 9-5M3 17l9 5 9-5'/%3E%3C/svg%3E")}
+/* etichetta con icona */
+.ty,.cat.tc-an,.cat.tc-ca,.cat.tc-op,.cat.tc-ma,.ti-cat.tc-an,.ti-cat.tc-ca,.ti-cat.tc-op,.ti-cat.tc-ma{display:block;font-family:'Source Serif 4',serif;font-size:15px;font-weight:600;line-height:22px;letter-spacing:0;background:0 0/20px 20px no-repeat;padding:0;padding-inline-start:28px;margin:0 0 8px}
+.cat.tc-an,.cat.tc-ca,.cat.tc-op,.cat.tc-ma,.ti-cat.tc-an,.ti-cat.tc-ca,.ti-cat.tc-op,.ti-cat.tc-ma{text-transform:lowercase}
+.cat.tc-an::first-letter,.cat.tc-ca::first-letter,.cat.tc-op::first-letter,.cat.tc-ma::first-letter,.ti-cat.tc-an::first-letter,.ti-cat.tc-ca::first-letter,.ti-cat.tc-op::first-letter,.ti-cat.tc-ma::first-letter{text-transform:uppercase}
+[dir=rtl] .ty,[dir=rtl] .cat,[dir=rtl] .ti-cat{background-position:100% 0!important}
+.ty-an,.cat.tc-an,.ti-cat.tc-an{color:var(--t-an)!important;background-image:var(--i-an)}
+.ty-ca,.cat.tc-ca,.ti-cat.tc-ca{color:var(--t-ca)!important;background-image:var(--i-ca)}
+.ty-op,.cat.tc-op,.ti-cat.tc-op{color:var(--t-op)!important;background-image:var(--i-op)}
+.ty-ma,.cat.tc-ma,.ti-cat.tc-ma{color:var(--t-ma)!important;background-image:var(--i-ma)}
+.ty-se{color:var(--t-se);background-image:var(--i-se)}
+.ty small{font-size:15px;font-weight:400;margin-inline-start:7px}
+/* testata dei pezzi */
+.cat.tc-an,.cat.tc-ca,.cat.tc-op,.cat.tc-ma{font-size:19px;line-height:26px;background-size:24px 24px;padding-inline-start:34px;margin-bottom:14px}
+.cat.tc-op::after,.cat.tc-ca::after{display:block;color:var(--pale);font-size:16px;font-weight:400;line-height:1.5;text-transform:none;margin-inline-start:-34px;padding-top:8px}
+.cat.tc-op:lang(it)::after{content:"È il giudizio dell’autore, firmato."}.cat.tc-ca:lang(it)::after{content:"Un fatto di attualità, letto con il diritto internazionale."}
+.cat.tc-op:lang(en)::after{content:"This is the author’s own judgment, signed."}.cat.tc-ca:lang(en)::after{content:"A current event, read through international law."}
+.cat.tc-op:lang(fr)::after{content:"C’est le jugement de l’auteur, signé."}.cat.tc-ca:lang(fr)::after{content:"Un fait d’actualité, lu à travers le droit international."}
+.cat.tc-op:lang(de)::after{content:"Das ist das Urteil des Autors, namentlich gezeichnet."}.cat.tc-ca:lang(de)::after{content:"Ein aktuelles Ereignis, aus der Sicht des Völkerrechts gelesen."}
+.cat.tc-op:lang(es)::after{content:"Es el juicio del autor, firmado."}.cat.tc-ca:lang(es)::after{content:"Un hecho de actualidad, leído con el derecho internacional."}
+.cat.tc-op:lang(pt)::after{content:"É o juízo do autor, assinado."}.cat.tc-ca:lang(pt)::after{content:"Um facto da atualidade, lido à luz do direito internacional."}
+.cat.tc-op:lang(tr)::after{content:"Bu, yazarın imzalı kişisel görüşüdür."}.cat.tc-ca:lang(tr)::after{content:"Güncel bir olay, uluslararası hukukun ışığında."}
+.cat.tc-op:lang(zh)::after{content:"这是作者署名的个人判断。"}.cat.tc-ca:lang(zh)::after{content:"以国际法解读时事。"}
+.cat.tc-op:lang(ar)::after{content:"هذا رأي الكاتب، موقَّعًا باسمه."}.cat.tc-ca:lang(ar)::after{content:"حدث راهن، نقرؤه في ضوء القانون الدولي."}
+.cat.tc-op:lang(he)::after{content:"זהו שיפוטו של הכותב, בחתימתו."}.cat.tc-ca:lang(he)::after{content:"אירוע אקטואלי, לאור המשפט הבינלאומי."}
+.cat.tc-op:lang(ru)::after{content:"Это суждение автора, за его подписью."}.cat.tc-ca:lang(ru)::after{content:"Актуальное событие, прочитанное через международное право."}
+.cat.tc-ca{border-top:3px solid var(--t-ca);padding-top:20px;background-position:0 21px}[dir=rtl] .cat.tc-ca{background-position:100% 21px!important}
+.cat.tc-an{border-top:4px double var(--t-an);padding-top:20px;background-position:0 21px}[dir=rtl] .cat.tc-an{background-position:100% 21px!important}
+.cat.tc-op,.cat.tc-op+h1,.cat.tc-op+h1+.date{border-inline-start:1px solid var(--t-op);margin-bottom:0}
+.cat.tc-op{padding-inline-start:58px;padding-bottom:14px;background-position:24px 0}[dir=rtl] .cat.tc-op{background-position:calc(100% - 24px) 0!important}
+.cat.tc-op+h1{font-style:italic;font-weight:500;padding-inline-start:24px;padding-bottom:12px;margin-top:0}
+.cat.tc-op+h1+.date{padding-inline-start:24px;margin-top:0;margin-bottom:30px}
+:is(:lang(ar),:lang(he),:lang(zh)) :is(.cat.tc-op+h1,.it-op .ti-title,.tl-op~.opinion-card .opinion-card-title,#home-opinioni .otit,.apo strong){font-style:normal}
+/* pagine degli argomenti */
+.tag-item:has(>.tc-op){border-top:0;border-inline-start:1px solid var(--t-op);padding:4px 0 6px;padding-inline-start:20px;margin:24px 0}
+.tag-item:has(>.tc-op) .ti-title{font-style:italic}.tag-item:has(>.tc-op)+.tag-item:not(:has(>.tc-op)){border-top:0}
+:is(:lang(ar),:lang(he),:lang(zh)) .tag-item:has(>.tc-op) .ti-title{font-style:normal}
+.tag-item:has(>.tc-ma){border:1px solid #a5443d;box-shadow:0 0 0 3px #080808,0 0 0 4px #a5443d;padding:20px;margin:18px 4px}
+.tag-item[hidden]{display:none}
+.fb{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}.fb button{min-height:44px;padding:0 14px;background:none;border:1px solid #5a5a5a;color:var(--bone);font:15px 'Source Serif 4',serif;cursor:pointer;display:flex;align-items:center}
+.fb button .ty{margin:0;font-weight:400;color:var(--bone)!important}.fb button[aria-pressed=true]{border-color:var(--bone);box-shadow:inset 0 0 0 1px var(--bone)}
+.fb button:focus-visible,.fl :focus-visible,.pi:focus-visible,.eln summary:focus-visible{outline:2px solid var(--bone);outline-offset:2px}
+.fb~.tc-legend,.fb~.tc-count{display:none}
+/* titoli di sezione e di pagina */
+.sh{font:700 29px/36px 'EB Garamond',serif;color:var(--bone);margin:0 0 20px;padding-inline-start:42px;background:0 5px/28px 28px no-repeat}[dir=rtl] .sh{background-position:100% 5px}
+.tl{background:0 .1em/.8em .8em no-repeat;padding-inline-start:1.05em}[dir=rtl] .tl{background-position:100% .1em}
+.sh-an,.tl-an{background-image:var(--i-an)}.sh-ca,.tl-ca{background-image:var(--i-ca)}.sh-op,.tl-op{background-image:var(--i-op)}.sh-ma,.tl-ma{background-image:var(--i-ma)}.tl-se{background-image:var(--i-se)}
+h1.page-title{font-style:normal}
+/* elenchi */
+.tagpanel-toggle{background:none;border:1px solid var(--line);color:var(--pale);font-family:'Source Serif 4',serif;font-size:.8rem;letter-spacing:.08em;padding:12px 18px;min-height:44px;cursor:pointer}.tagpanel-toggle:hover{border-color:var(--ember);color:var(--bone)}
+.tl~.tagpanel{margin-bottom:24px}
+.tl-ca~.news-block .news-card{border-top:3px solid var(--t-ca)}.tl-an~.news-block .news-card{border-top:4px double var(--t-an)}
+.tl-op~.opinion-card{border:0;border-inline-start:1px solid var(--t-op);padding:4px 0 8px;padding-inline-start:24px;margin-bottom:44px}
+.tl-op~.opinion-card .opinion-card-title{font-weight:500;font-size:1.75rem;line-height:1.2}.tl-op~.opinion-card .opinion-card-sub{border:0;padding:0;color:var(--pale);font-size:1rem;line-height:1.55}
+.tl-op~.opinion-card .btn-read{color:var(--t-op);border-color:#6d5f7a}.tl-op~.opinion-card .btn-read:hover{background:none;color:var(--bone)}
+.tl-ma~.manifesto-card{border:1px solid #a5443d;box-shadow:0 0 0 3px #080808,0 0 0 4px #a5443d;margin:0 4px 32px}
+.tl-se~.opinion-card,.hserie{border-color:var(--line);box-shadow:5px 5px 0 -1px #080808,5px 5px 0 0 #5a5a5a,10px 10px 0 -1px #080808,10px 10px 0 0 #444;margin-right:10px}.tl-se~.opinion-card{margin-bottom:40px}
+/* elenco delle Analisi (js/tipi.js) */
+.eln-on .news-block,.eln-on .tagpanel{display:none}
+.fl{display:grid;gap:10px}.fl input,.fl select{width:100%;min-width:0;min-height:46px;background:#0e0e0e;border:1px solid #5a5a5a;color:var(--bone);font:16px 'Source Serif 4',serif;padding:0 12px;border-radius:0}@media(min-width:700px){.fl{grid-template-columns:1.5fr 1.2fr 1fr}}
+.fc{color:var(--dust);font-size:15px;margin:14px 0 22px}.fc button{background:none;border:0;color:var(--bone);text-decoration:underline;font:inherit;padding:10px;cursor:pointer}
+.eln .me{font:700 22px/1.2 'EB Garamond',serif;text-transform:none;letter-spacing:0;border:0;padding:0;color:#cf5a52;margin:30px 0 6px}.eln .ri{display:block;border-top:1px solid var(--line);padding:16px 0;text-decoration:none}
+.eln .ri b,.eln summary b{display:block;font:700 22px/1.22 'EB Garamond',serif;color:var(--bone)}.eln .ri:hover b,.eln summary:hover b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}.eln .ri span{display:block;color:var(--dust);font-size:14.5px;margin-top:5px}
+.eln details{border-top:1px solid var(--line)}.eln summary{list-style:none;cursor:pointer;padding:16px 0;padding-inline-end:34px;position:relative}.eln summary::-webkit-details-marker{display:none}.eln summary::after{content:"+";position:absolute;inset-inline-end:4px;top:12px;font:28px/1 'EB Garamond',serif;color:#cf5a52}.eln details[open] summary::after{content:"–"}.eln summary .ty{margin:7px 0 0;font-weight:400}
+.eln details .ri{margin-inline-start:18px;padding:12px 0}.eln details .ri b{font-size:19px;font-weight:500}.pi{width:100%;min-height:48px;margin:20px 0 40px;background:none;border:1px solid var(--line);color:var(--bone);font:16px 'Source Serif 4',serif;cursor:pointer}
+/* home */
+#page-home #hero{padding:44px 0 22px}#page-home .ap{padding-top:22px;padding-bottom:26px}.ap .section-header{margin-bottom:22px}.ap a{text-decoration:none;display:block}.ap strong{display:block;font-family:'EB Garamond',serif;color:var(--bone);line-height:1.15}.ap-1 strong{font-size:clamp(29px,4.4vw,46px)}.ap-2 strong{font-size:23px}.ap-d{display:block;color:var(--pale);font-size:17px;line-height:1.55;margin-top:12px}.ap-2 a{border-top:1px solid var(--line);padding:18px 0}.ap a:hover strong{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}.ap-g{display:grid;gap:22px}@media(min-width:861px){.ap-g{grid-template-columns:1.7fr 1fr;gap:48px}}
+.ap-2 a.apo{border:0;border-inline-start:1px solid var(--t-op);padding:2px 0 4px;padding-inline-start:18px;margin:4px 0 20px}.apo strong{font-style:italic;font-weight:500}
+#home-mappa>.breadth{margin:26px 0 0;max-width:none;letter-spacing:.06em;font-size:.74rem;text-transform:none;line-height:2.2}
+.home-news .hcard{border:1px solid var(--line);border-top:4px double var(--t-an)}.home-news-attualita .hcard{border:1px solid var(--line);border-top:3px solid var(--t-ca)}.home-news .hcard .hdate{color:var(--dust);letter-spacing:0;text-transform:none;font-size:14px}.home-news .hserie{margin-bottom:10px}
+#home-opinioni{border:0;border-inline-start:1px solid var(--t-op);padding-inline-start:18px}#home-opinioni .orow{border-left:0;border-right:0;padding-left:0;padding-right:0}[dir=rtl] #home-opinioni .oarr,[dir=rtl] #home-manifesti .marr{float:left}#home-opinioni .oarr{color:var(--t-op)}#page-home .home-duo{align-items:start}
+#home-manifesti{border:1px solid #a5443d;box-shadow:0 0 0 3px #080808,0 0 0 4px #a5443d;margin:4px 4px 18px;padding:4px 18px 14px}#home-manifesti .mrow{padding-left:0;padding-right:0}#home-manifesti .mrow:last-of-type{border-bottom:0}#home-manifesti .marr{color:var(--t-ma)}
+.counter{border-color:var(--line)}:is(#cnt-attualita,#cnt-analisi,#cnt-opinioni,#cnt-serie,#cnt-manifesti)::before{content:"";display:block;width:20px;height:20px;margin:0 auto 6px;background:center/contain no-repeat}#cnt-attualita::before{background-image:var(--i-ca)}#cnt-analisi::before{background-image:var(--i-an)}#cnt-opinioni::before{background-image:var(--i-op)}#cnt-serie::before{background-image:var(--i-se)}#cnt-manifesti::before{background-image:var(--i-ma)}
+footer a,footer .iwnla-ck-manage{color:var(--dust)}footer a:hover{color:var(--bone)}
+:lang(ar) :is(.sh,.ty,.ap strong,.ap-d,.eln b,.eln span,.eln .me,.fl input,.fl select,.fc,.pi,.fb button,.home-news .htitle,.home-news .hdate,.home-duo .otit,.home-duo .mtit){font-family:'Amiri',serif!important}
+:lang(he) :is(.sh,.ty,.ap strong,.ap-d,.eln b,.eln span,.eln .me,.fl input,.fl select,.fc,.pi,.fb button,.home-news .htitle,.home-news .hdate,.home-duo .otit,.home-duo .mtit){font-family:'Frank Ruhl Libre',serif!important}
+/* TIPI:fine */

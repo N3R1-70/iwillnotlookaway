@@ -15,8 +15,8 @@
     "he",
     "ru"
   ],
-  "article_count": 199,
-  "variant_count": 2179,
+  "article_count": 200,
+  "variant_count": 2190,
   "articles": [
     {
       "id": "e630a097f73bc9717286",
@@ -219,6 +219,222 @@
             "Дети",
             "Женщины",
             "Международное право"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fe2b54b60f43764f09cc",
+      "status": "PUBLISHED_EXTERNAL",
+      "primary_language": "it",
+      "primary_url": "https://iwillnotlookaway.org/s/it/glo-afghanistan.html",
+      "title": "Afghanistan: i popoli, la storia, chi governa e perché",
+      "description": "Scheda Paese sull'Afghanistan: i popoli e il confine che divide i pashtun, le invasioni e i colpi di Stato, i vent'anni di guerra americana, il ritorno dei talebani, le regole contro donne e ragazze, lo scontro con il Pakistan, chi ci guadagna e che cosa dice il diritto internazionale. Voce aggiornabile.",
+      "category": "GLOSSARIO",
+      "image": "https://iwillnotlookaway.org/s/it/glo-afghanistan.jpg",
+      "date_published": "2026-12-25",
+      "date_source": "jsonld.datePublished",
+      "date_modified": "2026-12-25",
+      "available_languages": [
+        "it",
+        "en",
+        "fr",
+        "de",
+        "zh",
+        "ar",
+        "es",
+        "pt",
+        "tr",
+        "he",
+        "ru"
+      ],
+      "translation_count": 11,
+      "variants": [
+        {
+          "lang": "it",
+          "title": "Afghanistan: i popoli, la storia, chi governa e perché",
+          "description": "Scheda Paese sull'Afghanistan: i popoli e il confine che divide i pashtun, le invasioni e i colpi di Stato, i vent'anni di guerra americana, il ritorno dei talebani, le regole contro donne e ragazze, lo scontro con il Pakistan, chi ci guadagna e che cosa dice il diritto internazionale. Voce aggiornabile.",
+          "category": "GLOSSARIO",
+          "image": "https://iwillnotlookaway.org/s/it/glo-afghanistan.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/it/glo-afghanistan.html",
+          "date_published": "2026-12-25",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-25",
+          "tags": [
+            "Afghanistan",
+            "Crisi dimenticate",
+            "Diritto internazionale",
+            "Pakistan"
+          ]
+        },
+        {
+          "lang": "en",
+          "title": "Afghanistan: the peoples, the history, who governs and why",
+          "description": "Country profile of Afghanistan: the peoples and the border that divides the Pashtuns, the invasions and the coups, the twenty years of American war, the return of the Taliban, the rules against women and girls, the clash with Pakistan, who profits and what international law says. Updatable entry.",
+          "category": "GLOSSARY",
+          "image": "https://iwillnotlookaway.org/s/en/glo-afghanistan.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/en/glo-afghanistan.html",
+          "date_published": "2026-12-25",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-25",
+          "tags": [
+            "Afghanistan",
+            "Forgotten crises",
+            "International law",
+            "Pakistan"
+          ]
+        },
+        {
+          "lang": "fr",
+          "title": "Afghanistan : les peuples, l'histoire, qui gouverne et pourquoi",
+          "description": "Fiche pays sur l'Afghanistan : les peuples et la frontière qui divise les Pachtounes, les invasions et les coups d'État, les vingt ans de guerre américaine, le retour des talibans, les règles contre les femmes et les filles, l'affrontement avec le Pakistan, qui en profite et ce que dit le droit international. Entrée susceptible d'être mise à jour.",
+          "category": "GLOSSAIRE",
+          "image": "https://iwillnotlookaway.org/s/fr/glo-afghanistan.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/fr/glo-afghanistan.html",
+          "date_published": "2026-12-25",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-25",
+          "tags": [
+            "Afghanistan",
+            "Crises oubliées",
+            "Droit international",
+            "Pakistan"
+          ]
+        },
+        {
+          "lang": "de",
+          "title": "Afghanistan: die Völker, die Geschichte, wer regiert und warum",
+          "description": "Länderprofil Afghanistan: die Völker und die Grenze, die die Paschtunen teilt, die Invasionen und die Staatsstreiche, die zwanzig Jahre des amerikanischen Krieges, die Rückkehr der Taliban, die Regeln gegen Frauen und Mädchen, die Auseinandersetzung mit Pakistan, wer davon profitiert und was das Völkerrecht sagt. Fortlaufend aktualisierter Eintrag.",
+          "category": "GLOSSAR",
+          "image": "https://iwillnotlookaway.org/s/de/glo-afghanistan.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/de/glo-afghanistan.html",
+          "date_published": "2026-12-25",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-25",
+          "tags": [
+            "Afghanistan",
+            "Pakistan",
+            "Vergessene Krisen",
+            "Völkerrecht"
+          ]
+        },
+        {
+          "lang": "zh",
+          "title": "阿富汗：民族、历史、谁在执政以及原因",
+          "description": "阿富汗国家概况：各民族与把普什图人一分为二的边界、历次入侵与政变、二十年的美国战争、塔利班重新掌权、针对妇女和女童的规定、与巴基斯坦的冲突、谁从中获利，以及国际法怎么说。本条目持续更新。",
+          "category": "词汇解释",
+          "image": "https://iwillnotlookaway.org/s/zh/glo-afghanistan.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/zh/glo-afghanistan.html",
+          "date_published": "2026-12-25",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-25",
+          "tags": [
+            "国际法",
+            "巴基斯坦",
+            "被遗忘的危机",
+            "阿富汗"
+          ]
+        },
+        {
+          "lang": "ar",
+          "title": "أفغانستان: الشعوب، والتاريخ، ومن يحكم ولماذا",
+          "description": "بطاقة بلد عن أفغانستان: الشعوب والحدود التي تقسم البشتون، والغزوات والانقلابات، وعشرون عامًا من الحرب الأمريكية، وعودة طالبان، والقواعد المفروضة على النساء والفتيات، والمواجهة مع باكستان، ومن المستفيد، وما يقوله القانون الدولي. مدخل قابل للتحديث.",
+          "category": "مسرد المصطلحات",
+          "image": "https://iwillnotlookaway.org/s/ar/glo-afghanistan.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/ar/glo-afghanistan.html",
+          "date_published": "2026-12-25",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-25",
+          "tags": [
+            "أزمات منسية",
+            "أفغانستان",
+            "القانون الدولي",
+            "باكستان"
+          ]
+        },
+        {
+          "lang": "es",
+          "title": "Afganistán: los pueblos, la historia, quién gobierna y por qué",
+          "description": "Ficha de país sobre Afganistán: los pueblos y la frontera que divide a los pastunes, las invasiones y los golpes de Estado, los veinte años de guerra estadounidense, el regreso de los talibanes, las normas contra las mujeres y las niñas, el enfrentamiento con Pakistán, quién sale ganando y qué dice el derecho internacional. Entrada actualizable.",
+          "category": "GLOSARIO",
+          "image": "https://iwillnotlookaway.org/s/es/glo-afghanistan.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/es/glo-afghanistan.html",
+          "date_published": "2026-12-25",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-25",
+          "tags": [
+            "Afganistán",
+            "Crisis olvidadas",
+            "Derecho internacional",
+            "Pakistán"
+          ]
+        },
+        {
+          "lang": "pt",
+          "title": "Afeganistão: os povos, a história, quem governa e porquê",
+          "description": "Ficha de país sobre o Afeganistão: os povos e a fronteira que divide os pastunes, as invasões e os golpes de Estado, os vinte anos de guerra americana, o regresso dos talibãs, as regras contra mulheres e raparigas, o confronto com o Paquistão, quem ganha com isso e o que diz o direito internacional. Entrada atualizável.",
+          "category": "GLOSSÁRIO",
+          "image": "https://iwillnotlookaway.org/s/pt/glo-afghanistan.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/pt/glo-afghanistan.html",
+          "date_published": "2026-12-25",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-25",
+          "tags": [
+            "Afeganistão",
+            "Crises esquecidas",
+            "Direito internacional",
+            "Paquistão"
+          ]
+        },
+        {
+          "lang": "tr",
+          "title": "Afganistan: halklar, tarih, kim yönetiyor ve neden",
+          "description": "Afganistan hakkında Ülke Profili: halklar ve Peştunları bölen sınır, işgaller ve darbeler, yirmi yıllık Amerikan savaşı, Taliban'ın dönüşü, kadınlara ve kızlara yönelik kurallar, Pakistan'la çatışma, kimin kazandığı ve uluslararası hukukun ne dediği. Güncellenebilir madde.",
+          "category": "SÖZLÜK",
+          "image": "https://iwillnotlookaway.org/s/tr/glo-afghanistan.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/tr/glo-afghanistan.html",
+          "date_published": "2026-12-25",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-25",
+          "tags": [
+            "Afganistan",
+            "Pakistan",
+            "Uluslararası hukuk",
+            "Unutulan krizler"
+          ]
+        },
+        {
+          "lang": "he",
+          "title": "אפגניסטן: העמים, ההיסטוריה, מי שולט ולמה",
+          "description": "סקירת מדינה על אפגניסטן: העמים והגבול שחוצה את הפשטונים, הפלישות וההפיכות, עשרים שנות המלחמה האמריקנית, שובו של הטליבאן, הכללים נגד נשים ונערות, העימות עם פקיסטן, מי מרוויח ומה אומר המשפט הבינלאומי. ערך מתעדכן.",
+          "category": "מילון מונחים",
+          "image": "https://iwillnotlookaway.org/s/he/glo-afghanistan.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/he/glo-afghanistan.html",
+          "date_published": "2026-12-25",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-25",
+          "tags": [
+            "אפגניסטן",
+            "משברים נשכחים",
+            "משפט בינלאומי",
+            "פקיסטן"
+          ]
+        },
+        {
+          "lang": "ru",
+          "title": "Афганистан: народы, история, кто правит и почему",
+          "description": "Страновой обзор Афганистана: народы и граница, разделяющая пуштунов, вторжения и государственные перевороты, двадцать лет американской войны, возвращение талибов, правила против женщин и девочек, столкновение с Пакистаном, кому это выгодно и что говорит международное право. Обновляемая статья.",
+          "category": "ГЛОССАРИЙ",
+          "image": "https://iwillnotlookaway.org/s/ru/glo-afghanistan.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/ru/glo-afghanistan.html",
+          "date_published": "2026-12-25",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-25",
+          "tags": [
+            "Афганистан",
+            "Забытые кризисы",
+            "Международное право",
+            "Пакистан"
           ]
         }
       ]

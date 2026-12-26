@@ -15,9 +15,225 @@
     "he",
     "ru"
   ],
-  "article_count": 200,
-  "variant_count": 2190,
+  "article_count": 201,
+  "variant_count": 2201,
   "articles": [
+    {
+      "id": "5754500bd276f7ec5a9d",
+      "status": "PUBLISHED_EXTERNAL",
+      "primary_language": "it",
+      "primary_url": "https://iwillnotlookaway.org/s/it/nd-mozambico-namuno.html",
+      "title": "Mozambico, la strage di Namuno: chi controlla i soldati?",
+      "description": "L'8 dicembre l'esercito mozambicano ha ucciso decine di membri di una milizia di villaggio. L'Unione europea, che addestra reparti di quell'esercito, aveva appena prorogato la sua missione.",
+      "category": "ATTUALITÀ",
+      "image": "https://iwillnotlookaway.org/s/it/nd-mozambico-namuno.jpg",
+      "date_published": "2026-12-26",
+      "date_source": "jsonld.datePublished",
+      "date_modified": "2026-12-26",
+      "available_languages": [
+        "it",
+        "en",
+        "fr",
+        "de",
+        "zh",
+        "ar",
+        "es",
+        "pt",
+        "tr",
+        "he",
+        "ru"
+      ],
+      "translation_count": 11,
+      "variants": [
+        {
+          "lang": "it",
+          "title": "Mozambico, la strage di Namuno: chi controlla i soldati?",
+          "description": "L'8 dicembre l'esercito mozambicano ha ucciso decine di membri di una milizia di villaggio. L'Unione europea, che addestra reparti di quell'esercito, aveva appena prorogato la sua missione.",
+          "category": "ATTUALITÀ",
+          "image": "https://iwillnotlookaway.org/s/it/nd-mozambico-namuno.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/it/nd-mozambico-namuno.html",
+          "date_published": "2026-12-26",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-26",
+          "tags": [
+            "Crisi dimenticate",
+            "Diritto internazionale",
+            "Mozambico",
+            "Unione Europea"
+          ]
+        },
+        {
+          "lang": "en",
+          "title": "Mozambique, the mass killing in Namuno: who controls the soldiers?",
+          "description": "On 8 December the Mozambican army killed dozens of members of a village militia. The European Union, which trains units of that army, had just extended its mission.",
+          "category": "CURRENT AFFAIRS",
+          "image": "https://iwillnotlookaway.org/s/en/nd-mozambique-namuno.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/en/nd-mozambique-namuno.html",
+          "date_published": "2026-12-26",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-26",
+          "tags": [
+            "European Union",
+            "Forgotten crises",
+            "International law",
+            "Mozambique"
+          ]
+        },
+        {
+          "lang": "fr",
+          "title": "Mozambique, la tuerie de Namuno : qui contrôle les soldats ?",
+          "description": "Le 8 décembre, l'armée mozambicaine a tué des dizaines de membres d'une milice villageoise. L'Union européenne, qui forme des unités de cette armée, venait de prolonger sa mission.",
+          "category": "ACTUALITÉ",
+          "image": "https://iwillnotlookaway.org/s/fr/nd-mozambique-namuno.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/fr/nd-mozambique-namuno.html",
+          "date_published": "2026-12-26",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-26",
+          "tags": [
+            "Crises oubliées",
+            "Droit international",
+            "Mozambique",
+            "Union européenne"
+          ]
+        },
+        {
+          "lang": "de",
+          "title": "Mosambik, das Blutbad von Namuno: Wer kontrolliert die Soldaten?",
+          "description": "Am 8. Dezember hat die mosambikanische Armee Dutzende Mitglieder einer Dorfmiliz getötet. Die Europäische Union, die Einheiten dieser Armee ausbildet, hatte ihre Mission gerade erst verlängert.",
+          "category": "AKTUELLES",
+          "image": "https://iwillnotlookaway.org/s/de/nd-mosambik-namuno.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/de/nd-mosambik-namuno.html",
+          "date_published": "2026-12-26",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-26",
+          "tags": [
+            "Europäische Union",
+            "Mosambik",
+            "Vergessene Krisen",
+            "Völkerrecht"
+          ]
+        },
+        {
+          "lang": "zh",
+          "title": "莫桑比克纳穆诺惨案：谁来管束士兵？",
+          "description": "12月8日，莫桑比克军队打死了一支村庄民兵的数十名成员。为这支军队培训部队的欧盟，不久前刚刚延长了自己的任务。",
+          "category": "时事",
+          "image": "https://iwillnotlookaway.org/s/zh/nd-mozambique-namuno.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/zh/nd-mozambique-namuno.html",
+          "date_published": "2026-12-26",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-26",
+          "tags": [
+            "国际法",
+            "欧盟",
+            "莫桑比克",
+            "被遗忘的危机"
+          ]
+        },
+        {
+          "lang": "ar",
+          "title": "موزمبيق، مجزرة نامونو: من يراقب الجنود؟",
+          "description": "في 8 ديسمبر قتل الجيش الموزمبيقي العشرات من أفراد ميليشيا قروية. وكان الاتحاد الأوروبي، الذي يدرّب وحدات من ذلك الجيش، قد مدّد بعثته قبل ذلك بقليل.",
+          "category": "أحداث جارية",
+          "image": "https://iwillnotlookaway.org/s/ar/nd-mozambique-namuno.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/ar/nd-mozambique-namuno.html",
+          "date_published": "2026-12-26",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-26",
+          "tags": [
+            "أزمات منسية",
+            "الاتحاد الأوروبي",
+            "القانون الدولي",
+            "موزمبيق"
+          ]
+        },
+        {
+          "lang": "es",
+          "title": "Mozambique, la matanza de Namuno: ¿quién controla a los soldados?",
+          "description": "El 8 de diciembre el ejército mozambiqueño mató a decenas de miembros de una milicia de aldea. La Unión Europea, que entrena a unidades de ese ejército, acababa de prorrogar su misión.",
+          "category": "ACTUALIDAD",
+          "image": "https://iwillnotlookaway.org/s/es/nd-mozambique-namuno.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/es/nd-mozambique-namuno.html",
+          "date_published": "2026-12-26",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-26",
+          "tags": [
+            "Crisis olvidadas",
+            "Derecho internacional",
+            "Mozambique",
+            "Unión Europea"
+          ]
+        },
+        {
+          "lang": "pt",
+          "title": "Moçambique, a matança de Namuno: quem controla os soldados?",
+          "description": "A 8 de dezembro o exército moçambicano matou dezenas de membros de uma milícia de aldeia. A União Europeia, que treina unidades desse exército, tinha acabado de prorrogar a sua missão.",
+          "category": "ATUALIDADE",
+          "image": "https://iwillnotlookaway.org/s/pt/nd-mocambique-namuno.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/pt/nd-mocambique-namuno.html",
+          "date_published": "2026-12-26",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-26",
+          "tags": [
+            "Crises esquecidas",
+            "Direito internacional",
+            "Moçambique",
+            "União Europeia"
+          ]
+        },
+        {
+          "lang": "tr",
+          "title": "Mozambik, Namuno'daki kıyım: askerleri kim denetliyor?",
+          "description": "8 Aralık'ta Mozambik ordusu bir köy milisinin onlarca üyesini öldürdü. Bu ordunun birliklerini eğiten Avrupa Birliği, misyonunun süresini kısa süre önce uzatmıştı.",
+          "category": "GÜNCEL",
+          "image": "https://iwillnotlookaway.org/s/tr/nd-mozambik-namuno.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/tr/nd-mozambik-namuno.html",
+          "date_published": "2026-12-26",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-26",
+          "tags": [
+            "Avrupa Birliği",
+            "Mozambik",
+            "Uluslararası hukuk",
+            "Unutulan krizler"
+          ]
+        },
+        {
+          "lang": "he",
+          "title": "מוזמביק, הטבח בנמונו: מי מפקח על החיילים?",
+          "description": "ב-8 בדצמבר הרג צבא מוזמביק עשרות מחברי מיליציה כפרית. האיחוד האירופי, שמאמן יחידות של הצבא הזה, האריך זמן קצר קודם לכן את משלחתו.",
+          "category": "אקטואליה",
+          "image": "https://iwillnotlookaway.org/s/he/nd-mozambique-namuno.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/he/nd-mozambique-namuno.html",
+          "date_published": "2026-12-26",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-26",
+          "tags": [
+            "האיחוד האירופי",
+            "מוזמביק",
+            "משברים נשכחים",
+            "משפט בינלאומי"
+          ]
+        },
+        {
+          "lang": "ru",
+          "title": "Мозамбик, массовое убийство в Намуну: кто контролирует солдат?",
+          "description": "8 декабря армия Мозамбика убила десятки членов деревенского ополчения. Европейский союз, который обучает подразделения этой армии, незадолго до этого продлил свою миссию.",
+          "category": "АКТУАЛЬНОЕ",
+          "image": "https://iwillnotlookaway.org/s/ru/nd-mozambique-namuno.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/ru/nd-mozambique-namuno.html",
+          "date_published": "2026-12-26",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-26",
+          "tags": [
+            "Европейский союз",
+            "Забытые кризисы",
+            "Международное право",
+            "Мозамбик"
+          ]
+        }
+      ]
+    },
     {
       "id": "e630a097f73bc9717286",
       "status": "PUBLISHED_EXTERNAL",
@@ -10576,7 +10792,7 @@
       "image": "https://iwillnotlookaway.org/s/it/glo-mozambico.jpg",
       "date_published": "2026-11-01",
       "date_source": "jsonld.datePublished",
-      "date_modified": "2026-11-01",
+      "date_modified": "2026-12-26",
       "available_languages": [
         "it",
         "en",
@@ -10601,7 +10817,7 @@
           "canonical_url": "https://iwillnotlookaway.org/s/it/glo-mozambico.html",
           "date_published": "2026-11-01",
           "date_source": "jsonld.datePublished",
-          "date_modified": "2026-11-01",
+          "date_modified": "2026-12-26",
           "tags": [
             "Crisi dimenticate",
             "Mozambico",
@@ -10618,7 +10834,7 @@
           "canonical_url": "https://iwillnotlookaway.org/s/en/glo-mozambique.html",
           "date_published": "2026-11-01",
           "date_source": "jsonld.datePublished",
-          "date_modified": "2026-11-01",
+          "date_modified": "2026-12-26",
           "tags": [
             "European Union",
             "Forgotten crises",
@@ -10635,7 +10851,7 @@
           "canonical_url": "https://iwillnotlookaway.org/s/fr/glo-mozambique.html",
           "date_published": "2026-11-01",
           "date_source": "jsonld.datePublished",
-          "date_modified": "2026-11-01",
+          "date_modified": "2026-12-26",
           "tags": [
             "Crises oubliées",
             "Mozambique",
@@ -10652,7 +10868,7 @@
           "canonical_url": "https://iwillnotlookaway.org/s/de/glo-mosambik.html",
           "date_published": "2026-11-01",
           "date_source": "jsonld.datePublished",
-          "date_modified": "2026-11-01",
+          "date_modified": "2026-12-26",
           "tags": [
             "Europäische Union",
             "Mosambik",
@@ -10669,7 +10885,7 @@
           "canonical_url": "https://iwillnotlookaway.org/s/zh/glo-mozambique.html",
           "date_published": "2026-11-01",
           "date_source": "jsonld.datePublished",
-          "date_modified": "2026-11-01",
+          "date_modified": "2026-12-26",
           "tags": [
             "卢旺达",
             "欧盟",
@@ -10686,7 +10902,7 @@
           "canonical_url": "https://iwillnotlookaway.org/s/ar/glo-mozambique.html",
           "date_published": "2026-11-01",
           "date_source": "jsonld.datePublished",
-          "date_modified": "2026-11-01",
+          "date_modified": "2026-12-26",
           "tags": [
             "أزمات منسية",
             "الاتحاد الأوروبي",
@@ -10703,7 +10919,7 @@
           "canonical_url": "https://iwillnotlookaway.org/s/es/glo-mozambique.html",
           "date_published": "2026-11-01",
           "date_source": "jsonld.datePublished",
-          "date_modified": "2026-11-01",
+          "date_modified": "2026-12-26",
           "tags": [
             "Crisis olvidadas",
             "Mozambique",
@@ -10720,7 +10936,7 @@
           "canonical_url": "https://iwillnotlookaway.org/s/pt/glo-mocambique.html",
           "date_published": "2026-11-01",
           "date_source": "jsonld.datePublished",
-          "date_modified": "2026-11-01",
+          "date_modified": "2026-12-26",
           "tags": [
             "Crises esquecidas",
             "Moçambique",
@@ -10737,7 +10953,7 @@
           "canonical_url": "https://iwillnotlookaway.org/s/tr/glo-mozambik.html",
           "date_published": "2026-11-01",
           "date_source": "jsonld.datePublished",
-          "date_modified": "2026-11-01",
+          "date_modified": "2026-12-26",
           "tags": [
             "Avrupa Birliği",
             "Mozambik",
@@ -10754,7 +10970,7 @@
           "canonical_url": "https://iwillnotlookaway.org/s/he/glo-mozambique.html",
           "date_published": "2026-11-01",
           "date_source": "jsonld.datePublished",
-          "date_modified": "2026-11-01",
+          "date_modified": "2026-12-26",
           "tags": [
             "האיחוד האירופי",
             "מוזמביק",
@@ -10771,7 +10987,7 @@
           "canonical_url": "https://iwillnotlookaway.org/s/ru/glo-mozambique.html",
           "date_published": "2026-11-01",
           "date_source": "jsonld.datePublished",
-          "date_modified": "2026-11-01",
+          "date_modified": "2026-12-26",
           "tags": [
             "Европейский союз",
             "Забытые кризисы",
@@ -11440,7 +11656,7 @@
       "image": "https://iwillnotlookaway.org/s/it/nd-mozambico-cabo-delgado.jpg",
       "date_published": "2026-10-29",
       "date_source": "jsonld.datePublished",
-      "date_modified": "2026-10-29",
+      "date_modified": "2026-12-26",
       "available_languages": [
         "it",
         "en",
@@ -11465,7 +11681,7 @@
           "canonical_url": "https://iwillnotlookaway.org/s/it/nd-mozambico-cabo-delgado.html",
           "date_published": "2026-10-29",
           "date_source": "jsonld.datePublished",
-          "date_modified": "2026-10-29",
+          "date_modified": "2026-12-26",
           "tags": [
             "Crisi dimenticate",
             "Diritto internazionale",
@@ -11484,7 +11700,7 @@
           "canonical_url": "https://iwillnotlookaway.org/s/en/nd-mozambique-cabo-delgado.html",
           "date_published": "2026-10-29",
           "date_source": "jsonld.datePublished",
-          "date_modified": "2026-10-29",
+          "date_modified": "2026-12-26",
           "tags": [
             "European Union",
             "Forgotten crises",
@@ -11503,7 +11719,7 @@
           "canonical_url": "https://iwillnotlookaway.org/s/fr/nd-mozambique-cabo-delgado.html",
           "date_published": "2026-10-29",
           "date_source": "jsonld.datePublished",
-          "date_modified": "2026-10-29",
+          "date_modified": "2026-12-26",
           "tags": [
             "Crises oubliées",
             "Droit international",
@@ -11522,7 +11738,7 @@
           "canonical_url": "https://iwillnotlookaway.org/s/de/nd-mosambik-cabo-delgado.html",
           "date_published": "2026-10-29",
           "date_source": "jsonld.datePublished",
-          "date_modified": "2026-10-29",
+          "date_modified": "2026-12-26",
           "tags": [
             "Europäische Union",
             "Folter",
@@ -11541,7 +11757,7 @@
           "canonical_url": "https://iwillnotlookaway.org/s/zh/nd-mozambique-cabo-delgado.html",
           "date_published": "2026-10-29",
           "date_source": "jsonld.datePublished",
-          "date_modified": "2026-10-29",
+          "date_modified": "2026-12-26",
           "tags": [
             "卢旺达",
             "国际法",
@@ -11560,7 +11776,7 @@
           "canonical_url": "https://iwillnotlookaway.org/s/ar/nd-mozambique-cabo-delgado.html",
           "date_published": "2026-10-29",
           "date_source": "jsonld.datePublished",
-          "date_modified": "2026-10-29",
+          "date_modified": "2026-12-26",
           "tags": [
             "أزمات منسية",
             "الاتحاد الأوروبي",
@@ -11579,7 +11795,7 @@
           "canonical_url": "https://iwillnotlookaway.org/s/es/nd-mozambique-cabo-delgado.html",
           "date_published": "2026-10-29",
           "date_source": "jsonld.datePublished",
-          "date_modified": "2026-10-29",
+          "date_modified": "2026-12-26",
           "tags": [
             "Crisis olvidadas",
             "Derecho internacional",
@@ -11592,13 +11808,13 @@
         {
           "lang": "pt",
           "title": "Moçambique, Cabo Delgado: o gás recomeçou, a guerra não acabou",
-          "description": "No norte de Moçambique combate-se há nove anos contra um grupo ligado ao Estado Islâmico. O projeto de gás da TotalEnergies recomeçou, protegido por soldados acusados de abusos graves. A Europa treina-os e paga-os, e decidiu continuar at\u00e9 2028.",
+          "description": "No norte de Moçambique combate-se há nove anos contra um grupo ligado ao Estado Islâmico. O projeto de gás da TotalEnergies recomeçou, protegido por soldados acusados de abusos graves. A Europa treina-os e paga-os, e decidiu continuar at\\u00e9 2028.",
           "category": "ANÁLISE",
           "image": "https://iwillnotlookaway.org/s/pt/nd-mocambique-cabo-delgado.jpg",
           "canonical_url": "https://iwillnotlookaway.org/s/pt/nd-mocambique-cabo-delgado.html",
           "date_published": "2026-10-29",
           "date_source": "jsonld.datePublished",
-          "date_modified": "2026-10-29",
+          "date_modified": "2026-12-26",
           "tags": [
             "Crises esquecidas",
             "Direito internacional",
@@ -11611,13 +11827,13 @@
         {
           "lang": "tr",
           "title": "Mozambik, Cabo Delgado: Gaz yeniden akıyor, savaş sürüyor",
-          "description": "Mozambik'in kuzeyinde dokuz yıldır İslam Devleti'ne bağlı bir grupla savaşılıyor. TotalEnergies'in gaz projesi, ağır ihlallerle suçlanan askerlerin korumasında yeniden başladı. Avrupa bu askerleri eğitiyor ve finanse ediyor; 2028&#x27;e kadar devam etmeye karar verdi.",
+          "description": "Mozambik'in kuzeyinde dokuz yıldır İslam Devleti'ne bağlı bir grupla savaşılıyor. TotalEnergies'in gaz projesi, ağır ihlallerle suçlanan askerlerin korumasında yeniden başladı. Avrupa bu askerleri eğitiyor ve finanse ediyor; 2028'e kadar devam etmeye karar verdi.",
           "category": "ANALİZ",
           "image": "https://iwillnotlookaway.org/s/tr/nd-mozambik-cabo-delgado.jpg",
           "canonical_url": "https://iwillnotlookaway.org/s/tr/nd-mozambik-cabo-delgado.html",
           "date_published": "2026-10-29",
           "date_source": "jsonld.datePublished",
-          "date_modified": "2026-10-29",
+          "date_modified": "2026-12-26",
           "tags": [
             "Avrupa Birliği",
             "Mozambik",
@@ -11636,7 +11852,7 @@
           "canonical_url": "https://iwillnotlookaway.org/s/he/nd-mozambique-cabo-delgado.html",
           "date_published": "2026-10-29",
           "date_source": "jsonld.datePublished",
-          "date_modified": "2026-10-29",
+          "date_modified": "2026-12-26",
           "tags": [
             "האיחוד האירופי",
             "מוזמביק",
@@ -11655,7 +11871,7 @@
           "canonical_url": "https://iwillnotlookaway.org/s/ru/nd-mozambique-cabo-delgado.html",
           "date_published": "2026-10-29",
           "date_source": "jsonld.datePublished",
-          "date_modified": "2026-10-29",
+          "date_modified": "2026-12-26",
           "tags": [
             "Европейский союз",
             "Забытые кризисы",

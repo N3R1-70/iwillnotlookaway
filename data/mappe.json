@@ -8,13 +8,13 @@
  },
  "copertura": {
   "commit": "v233",
-  "data": "2026-12-25",
+  "data": "2026-12-26",
   "base": "pagine tag IT, unione dei tag del teatro, Opinioni incluse",
   "quota_israele_palestina": {
    "oggi": {
-    "data": "2026-12-25",
+    "data": "2026-12-26",
     "pezzi": 23,
-    "totale": 127,
+    "totale": 128,
     "pct": 18
    },
    "prima": {
@@ -808,7 +808,7 @@
     "he": "/s/he/tag/mozambique.html",
     "ru": "/s/ru/tag/mozambique.html"
    },
-   "copertura": 1,
+   "copertura": 2,
    "nomi": {
     "it": "Mozambico",
     "en": "Mozambique",

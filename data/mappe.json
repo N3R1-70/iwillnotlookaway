@@ -8,13 +8,13 @@
  },
  "copertura": {
   "commit": "v233",
-  "data": "2026-12-27",
+  "data": "2026-12-28",
   "base": "pagine tag IT, unione dei tag del teatro, Opinioni incluse",
   "quota_israele_palestina": {
    "oggi": {
-    "data": "2026-12-26",
+    "data": "2026-12-28",
     "pezzi": 23,
-    "totale": 128,
+    "totale": 129,
     "pct": 18
    },
    "prima": {

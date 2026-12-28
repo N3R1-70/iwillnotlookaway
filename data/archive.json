@@ -15,9 +15,214 @@
     "he",
     "ru"
   ],
-  "article_count": 203,
-  "variant_count": 2223,
+  "article_count": 205,
+  "variant_count": 2245,
   "articles": [
+    {
+      "id": "1487f7539e2fddd2fd36",
+      "status": "PUBLISHED_EXTERNAL",
+      "primary_language": "it",
+      "primary_url": "https://iwillnotlookaway.org/s/it/glo-somalia.html",
+      "title": "Somalia: i popoli, la storia, chi combatte e perché",
+      "description": "Scheda Paese sulla Somalia: i popoli e i clan, la colonia italiana e il protettorato britannico, la dittatura di Siad Barre e il crollo dello Stato, «Black Hawk Down», al-Shabaab, il Somaliland, chi interviene da fuori e che cosa dice il diritto internazionale. Voce aggiornabile.",
+      "category": "GLOSSARIO",
+      "image": "https://iwillnotlookaway.org/s/it/glo-somalia.jpg",
+      "date_published": "2026-12-28",
+      "date_source": "jsonld.datePublished",
+      "date_modified": "2026-12-28",
+      "available_languages": [
+        "it",
+        "en",
+        "fr",
+        "de",
+        "zh",
+        "ar",
+        "es",
+        "pt",
+        "tr",
+        "he",
+        "ru"
+      ],
+      "translation_count": 11,
+      "variants": [
+        {
+          "lang": "it",
+          "title": "Somalia: i popoli, la storia, chi combatte e perché",
+          "description": "Scheda Paese sulla Somalia: i popoli e i clan, la colonia italiana e il protettorato britannico, la dittatura di Siad Barre e il crollo dello Stato, «Black Hawk Down», al-Shabaab, il Somaliland, chi interviene da fuori e che cosa dice il diritto internazionale. Voce aggiornabile.",
+          "category": "GLOSSARIO",
+          "image": "https://iwillnotlookaway.org/s/it/glo-somalia.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/it/glo-somalia.html",
+          "date_published": "2026-12-28",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-28",
+          "tags": [
+            "Corno d'Africa",
+            "Diritto internazionale",
+            "Somalia"
+          ]
+        },
+        {
+          "lang": "en",
+          "title": "Somalia: the peoples, the history, who is fighting and why",
+          "description": "Country profile of Somalia: the peoples and the clans, the Italian colony and the British protectorate, Siad Barre's dictatorship and the collapse of the state, \"Black Hawk Down\", al-Shabaab, Somaliland, who intervenes from outside and what international law says. Updatable entry.",
+          "category": "GLOSSARY",
+          "image": "https://iwillnotlookaway.org/s/en/glo-somalia.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/en/glo-somalia.html",
+          "date_published": "2026-12-28",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-28",
+          "tags": [
+            "Horn of Africa",
+            "International law",
+            "Somalia"
+          ]
+        },
+        {
+          "lang": "fr",
+          "title": "Somalie : les peuples, l'histoire, qui se bat et pourquoi",
+          "description": "Fiche pays sur la Somalie : les peuples et les clans, la colonie italienne et le protectorat britannique, la dictature de Siad Barre et l'effondrement de l'État, « Black Hawk Down », al-Shabaab, le Somaliland, qui intervient de l'extérieur et ce que dit le droit international. Fiche mise à jour régulièrement.",
+          "category": "GLOSSAIRE",
+          "image": "https://iwillnotlookaway.org/s/fr/glo-somalia.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/fr/glo-somalia.html",
+          "date_published": "2026-12-28",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-28",
+          "tags": [
+            "Corne de l'Afrique",
+            "Droit international",
+            "Somalie"
+          ]
+        },
+        {
+          "lang": "de",
+          "title": "Somalia: die Völker, die Geschichte, wer kämpft und warum",
+          "description": "Länderprofil Somalia: die Völker und die Clans, die italienische Kolonie und das britische Protektorat, die Diktatur Siad Barres und der Zusammenbruch des Staates, „Black Hawk Down“, al-Shabaab, Somaliland, wer von außen eingreift und was das Völkerrecht sagt. Ein Eintrag, der aktualisiert wird.",
+          "category": "GLOSSAR",
+          "image": "https://iwillnotlookaway.org/s/de/glo-somalia.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/de/glo-somalia.html",
+          "date_published": "2026-12-28",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-28",
+          "tags": [
+            "Horn von Afrika",
+            "Somalia",
+            "Völkerrecht"
+          ]
+        },
+        {
+          "lang": "zh",
+          "title": "索马里：民族、历史、谁在打仗以及原因",
+          "description": "索马里国家概况：民族与氏族、意大利殖民地与英国保护国、西亚德·巴雷独裁与国家崩溃、《黑鹰坠落》、索马里青年党、索马里兰、谁从外部介入，以及国际法怎么说。本条目持续更新。",
+          "category": "词汇解释",
+          "image": "https://iwillnotlookaway.org/s/zh/glo-somalia.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/zh/glo-somalia.html",
+          "date_published": "2026-12-28",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-28",
+          "tags": [
+            "国际法",
+            "索马里",
+            "非洲之角"
+          ]
+        },
+        {
+          "lang": "ar",
+          "title": "الصومال: الشعوب، والتاريخ، ومن يقاتل ولماذا",
+          "description": "بطاقة بلد عن الصومال: الشعوب والعشائر، والمستعمرة الإيطالية والمحمية البريطانية، ودكتاتورية سياد بري وانهيار الدولة، و«Black Hawk Down»، وحركة الشباب، وأرض الصومال، ومن يتدخل من الخارج وماذا يقول القانون الدولي. مادة قابلة للتحديث.",
+          "category": "مسرد المصطلحات",
+          "image": "https://iwillnotlookaway.org/s/ar/glo-somalia.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/ar/glo-somalia.html",
+          "date_published": "2026-12-28",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-28",
+          "tags": [
+            "الصومال",
+            "القانون الدولي",
+            "القرن الأفريقي"
+          ]
+        },
+        {
+          "lang": "es",
+          "title": "Somalia: los pueblos, la historia, quién combate y por qué",
+          "description": "Ficha de país sobre Somalia: los pueblos y los clanes, la colonia italiana y el protectorado británico, la dictadura de Siad Barre y el derrumbe del Estado, «Black Hawk Down», al-Shabaab, Somalilandia, quién interviene desde fuera y qué dice el derecho internacional. Entrada actualizable.",
+          "category": "GLOSARIO",
+          "image": "https://iwillnotlookaway.org/s/es/glo-somalia.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/es/glo-somalia.html",
+          "date_published": "2026-12-28",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-28",
+          "tags": [
+            "Cuerno de África",
+            "Derecho internacional",
+            "Somalia"
+          ]
+        },
+        {
+          "lang": "pt",
+          "title": "Somália: os povos, a história, quem combate e porquê",
+          "description": "Ficha de país sobre a Somália: os povos e os clãs, a colónia italiana e o protetorado britânico, a ditadura de Siad Barre e o colapso do Estado, «Black Hawk Down», o al-Shabaab, a Somalilândia, quem intervém de fora e o que diz o direito internacional. Entrada atualizável.",
+          "category": "GLOSSÁRIO",
+          "image": "https://iwillnotlookaway.org/s/pt/glo-somalia.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/pt/glo-somalia.html",
+          "date_published": "2026-12-28",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-28",
+          "tags": [
+            "Corno de África",
+            "Direito internacional",
+            "Somália"
+          ]
+        },
+        {
+          "lang": "tr",
+          "title": "Somali: halklar, tarih, kim savaşıyor ve neden",
+          "description": "Somali hakkında Ülke Profili: halklar ve klanlar, İtalyan sömürgesi ve İngiliz himayesi, Siad Barre diktatörlüğü ve devletin çöküşü, \"Black Hawk Down\", eş-Şebab, Somaliland, dışarıdan kimin müdahale ettiği ve uluslararası hukukun ne dediği. Güncellenebilir madde.",
+          "category": "SÖZLÜK",
+          "image": "https://iwillnotlookaway.org/s/tr/glo-somalia.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/tr/glo-somalia.html",
+          "date_published": "2026-12-28",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-28",
+          "tags": [
+            "Afrika Boynuzu",
+            "Somali",
+            "Uluslararası hukuk"
+          ]
+        },
+        {
+          "lang": "he",
+          "title": "סומליה: העמים, ההיסטוריה, מי נלחם ולמה",
+          "description": "סקירת מדינה על סומליה: העמים והחמולות, המושבה האיטלקית והפרוטקטורט הבריטי, הדיקטטורה של סיאד ברה וקריסת המדינה, \"Black Hawk Down\", א-שבאב, סומלילנד, מי מתערב מבחוץ ומה אומר המשפט הבינלאומי. ערך המתעדכן.",
+          "category": "מילון מונחים",
+          "image": "https://iwillnotlookaway.org/s/he/glo-somalia.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/he/glo-somalia.html",
+          "date_published": "2026-12-28",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-28",
+          "tags": [
+            "משפט בינלאומי",
+            "סומליה",
+            "קרן אפריקה"
+          ]
+        },
+        {
+          "lang": "ru",
+          "title": "Сомали: народы, история, кто воюет и почему",
+          "description": "Страновой обзор Сомали: народы и кланы, итальянская колония и британский протекторат, диктатура Сиада Барре и крах государства, «Чёрный ястреб», «Аш-Шабаб», Сомалиленд, кто вмешивается извне и что говорит международное право. Обзор обновляется.",
+          "category": "ГЛОССАРИЙ",
+          "image": "https://iwillnotlookaway.org/s/ru/glo-somalia.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/ru/glo-somalia.html",
+          "date_published": "2026-12-28",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-28",
+          "tags": [
+            "Африканский Рог",
+            "Международное право",
+            "Сомали"
+          ]
+        }
+      ]
+    },
     {
       "id": "98315e541fd0db389cc2",
       "status": "PUBLISHED_EXTERNAL",
@@ -241,6 +446,244 @@
             "Международное право",
             "Международное управление",
             "США"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "264bcf9e1ae2a8167d26",
+      "status": "PUBLISHED_EXTERNAL",
+      "primary_language": "it",
+      "primary_url": "https://iwillnotlookaway.org/s/it/nd-chi-governa-la-somalia.html",
+      "title": "Chi governa la Somalia, e chi ne beneficia",
+      "description": "Il 5 novembre la Corte suprema somala ha stabilito che il mandato del presidente è scaduto a maggio. Il governo non riconosce la sentenza. Chi comanda davvero, e a chi conviene che resti tutto com'è.",
+      "category": "ANALISI",
+      "image": "https://iwillnotlookaway.org/s/it/nd-chi-governa-la-somalia.jpg",
+      "date_published": "2026-12-28",
+      "date_source": "jsonld.datePublished",
+      "date_modified": "2026-12-28",
+      "available_languages": [
+        "it",
+        "en",
+        "fr",
+        "de",
+        "zh",
+        "ar",
+        "es",
+        "pt",
+        "tr",
+        "he",
+        "ru"
+      ],
+      "translation_count": 11,
+      "variants": [
+        {
+          "lang": "it",
+          "title": "Chi governa la Somalia, e chi ne beneficia",
+          "description": "Il 5 novembre la Corte suprema somala ha stabilito che il mandato del presidente è scaduto a maggio. Il governo non riconosce la sentenza. Chi comanda davvero, e a chi conviene che resti tutto com'è.",
+          "category": "ANALISI",
+          "image": "https://iwillnotlookaway.org/s/it/nd-chi-governa-la-somalia.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/it/nd-chi-governa-la-somalia.html",
+          "date_published": "2026-12-28",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-28",
+          "tags": [
+            "Corno d'Africa",
+            "Democrazia",
+            "Diritto internazionale",
+            "ONU",
+            "Somalia",
+            "Turchia"
+          ]
+        },
+        {
+          "lang": "en",
+          "title": "Who governs Somalia, and who benefits",
+          "description": "On 5 November Somalia's Supreme Court ruled that the president's term expired in May. The government does not recognise the ruling. Who really commands, and who gains if everything stays as it is.",
+          "category": "ANALYSIS",
+          "image": "https://iwillnotlookaway.org/s/en/nd-who-governs-somalia.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/en/nd-who-governs-somalia.html",
+          "date_published": "2026-12-28",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-28",
+          "tags": [
+            "Democracy",
+            "Horn of Africa",
+            "International law",
+            "Somalia",
+            "Turkey",
+            "UN"
+          ]
+        },
+        {
+          "lang": "fr",
+          "title": "Qui gouverne la Somalie, et à qui cela profite",
+          "description": "Le 5 novembre, la Cour suprême somalienne a jugé que le mandat du président a expiré en mai. Le gouvernement ne reconnaît pas l'arrêt. Qui commande vraiment, et qui a intérêt à ce que tout reste en l'état.",
+          "category": "ANALYSE",
+          "image": "https://iwillnotlookaway.org/s/fr/nd-qui-gouverne-la-somalie.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/fr/nd-qui-gouverne-la-somalie.html",
+          "date_published": "2026-12-28",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-28",
+          "tags": [
+            "Corne de l'Afrique",
+            "Droit international",
+            "Démocratie",
+            "ONU",
+            "Somalie",
+            "Turquie"
+          ]
+        },
+        {
+          "lang": "de",
+          "title": "Wer Somalia regiert und wem das nützt",
+          "description": "Am 5. November hat Somalias Oberster Gerichtshof festgestellt, dass das Mandat des Präsidenten im Mai abgelaufen ist. Die Regierung erkennt das Urteil nicht an. Wer wirklich das Sagen hat und wem es nützt, dass alles so bleibt, wie es ist.",
+          "category": "ANALYSE",
+          "image": "https://iwillnotlookaway.org/s/de/nd-wer-regiert-somalia.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/de/nd-wer-regiert-somalia.html",
+          "date_published": "2026-12-28",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-28",
+          "tags": [
+            "Demokratie",
+            "Horn von Afrika",
+            "Somalia",
+            "Türkei",
+            "UNO",
+            "Völkerrecht"
+          ]
+        },
+        {
+          "lang": "zh",
+          "title": "谁在治理索马里，谁又从中获利",
+          "description": "11月5日，索马里最高法院裁定总统任期已于5月届满。政府不承认这一判决。究竟谁在掌权，维持现状又对谁有利。",
+          "category": "分析",
+          "image": "https://iwillnotlookaway.org/s/zh/nd-who-governs-somalia.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/zh/nd-who-governs-somalia.html",
+          "date_published": "2026-12-28",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-28",
+          "tags": [
+            "国际法",
+            "土耳其",
+            "民主",
+            "索马里",
+            "联合国",
+            "非洲之角"
+          ]
+        },
+        {
+          "lang": "ar",
+          "title": "من يحكم الصومال، ومن المستفيد",
+          "description": "في 5 نوفمبر قضت المحكمة العليا الصومالية بأن ولاية الرئيس انتهت في مايو. والحكومة لا تعترف بالحكم. من يمسك بالسلطة فعلًا، ومن يناسبه أن يبقى كل شيء على حاله.",
+          "category": "تحليل",
+          "image": "https://iwillnotlookaway.org/s/ar/nd-who-governs-somalia.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/ar/nd-who-governs-somalia.html",
+          "date_published": "2026-12-28",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-28",
+          "tags": [
+            "الأمم المتحدة",
+            "الديمقراطية",
+            "الصومال",
+            "القانون الدولي",
+            "القرن الأفريقي",
+            "تركيا"
+          ]
+        },
+        {
+          "lang": "es",
+          "title": "Quién gobierna Somalia, y a quién beneficia",
+          "description": "El 5 de noviembre el Tribunal Supremo somalí estableció que el mandato del presidente expiró en mayo. El Gobierno no reconoce la sentencia. Quién manda de verdad, y a quién le conviene que todo siga como está.",
+          "category": "ANÁLISIS",
+          "image": "https://iwillnotlookaway.org/s/es/nd-quien-gobierna-somalia.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/es/nd-quien-gobierna-somalia.html",
+          "date_published": "2026-12-28",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-28",
+          "tags": [
+            "Cuerno de África",
+            "Democracia",
+            "Derecho internacional",
+            "ONU",
+            "Somalia",
+            "Turquía"
+          ]
+        },
+        {
+          "lang": "pt",
+          "title": "Quem governa a Somália, e quem beneficia com isso",
+          "description": "A 5 de novembro, o Supremo Tribunal somali decidiu que o mandato do presidente terminou em maio. O governo não reconhece a sentença. Quem manda de facto, e a quem convém que tudo fique como está.",
+          "category": "ANÁLISE",
+          "image": "https://iwillnotlookaway.org/s/pt/nd-quem-governa-a-somalia.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/pt/nd-quem-governa-a-somalia.html",
+          "date_published": "2026-12-28",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-28",
+          "tags": [
+            "Corno de África",
+            "Democracia",
+            "Direito internacional",
+            "ONU",
+            "Somália",
+            "Turquia"
+          ]
+        },
+        {
+          "lang": "tr",
+          "title": "Somali'yi kim yönetiyor ve bundan kim yararlanıyor",
+          "description": "5 Kasım'da Somali Yüksek Mahkemesi, cumhurbaşkanının görev süresinin mayısta dolduğuna hükmetti. Hükümet kararı tanımıyor. Gerçekte kim hükmediyor ve her şeyin olduğu gibi kalması kimin işine geliyor?",
+          "category": "ANALİZ",
+          "image": "https://iwillnotlookaway.org/s/tr/nd-somaliyi-kim-yonetiyor.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/tr/nd-somaliyi-kim-yonetiyor.html",
+          "date_published": "2026-12-28",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-28",
+          "tags": [
+            "Afrika Boynuzu",
+            "BM",
+            "Demokrasi",
+            "Somali",
+            "Türkiye",
+            "Uluslararası hukuk"
+          ]
+        },
+        {
+          "lang": "he",
+          "title": "מי שולט בסומליה, ומי מרוויח מכך",
+          "description": "ב-5 בנובמבר קבע בית המשפט העליון של סומליה שכהונת הנשיא פקעה במאי. הממשלה אינה מכירה בפסק הדין. מי שולט באמת, ולמי נוח שהכול יישאר כפי שהוא.",
+          "category": "ניתוח",
+          "image": "https://iwillnotlookaway.org/s/he/nd-who-governs-somalia.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/he/nd-who-governs-somalia.html",
+          "date_published": "2026-12-28",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-28",
+          "tags": [
+            "דמוקרטיה",
+            "האו״ם",
+            "טורקיה",
+            "משפט בינלאומי",
+            "סומליה",
+            "קרן אפריקה"
+          ]
+        },
+        {
+          "lang": "ru",
+          "title": "Кто правит Сомали и кому это выгодно",
+          "description": "5 ноября Верховный суд Сомали постановил, что мандат президента истёк в мае. Правительство не признаёт это решение. Кто на самом деле распоряжается в стране и кому выгодно, чтобы всё оставалось как есть.",
+          "category": "АНАЛИЗ",
+          "image": "https://iwillnotlookaway.org/s/ru/nd-who-governs-somalia.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/ru/nd-who-governs-somalia.html",
+          "date_published": "2026-12-28",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-28",
+          "tags": [
+            "Африканский Рог",
+            "Демократия",
+            "Международное право",
+            "ООН",
+            "Сомали",
+            "Турция"
           ]
         }
       ]

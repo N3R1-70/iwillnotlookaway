@@ -135,6 +135,7 @@ a{color:var(--glow)}.chips{max-width:720px;margin:30px auto 0;padding:0 24px;dis
 
 </style>
 <link rel="stylesheet" href="/assets/nav.css" media="screen"/>
+<style>@media (max-width:600px){.zoomhint{bottom:22px}[dir=rtl] .zoomhint{bottom:22px}}</style>
 </head>
 <body>
 <nav id="main-nav"><div id="nav-logo-wrap"><a href="/zh/"><img id="nav-logo" src="/logo.png" alt="I Will Not Look Away"/></a></div><button id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" onclick="var n=document.getElementById('main-nav'),o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)"><svg class="ic-m" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg class="ic-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg><span>菜单</span></button>
@@ -151,19 +152,19 @@ a{color:var(--glow)}.chips{max-width:720px;margin:30px auto 0;padding:0 24px;dis
 <span class="mode">当前： <b id="modeLbl"></b></span></div>
 <div class="mtabs regions" id="regions"></div>
 <p class="pending" id="pending" hidden>数据准备中：本标签的数值将在来源核实后发布。目前地图显示各地区及我们的报道覆盖。</p>
-<div class="mapbox"><svg id="map" role="img" aria-label="冲突地图"></svg><span class="zoomhint">双指或滚轮缩放</span><span class="credit"><a href="https://acleddata.com" rel="noopener" target="_blank">数据：ACLED（acleddata.com）</a></span></div>
+<div class="mapbox"><svg id="map" role="img" aria-label="冲突地图"></svg><span class="zoomhint">双指或滚轮缩放</span><span class="credit"><a href="https://ucdp.uu.se" rel="noopener" target="_blank">数据：UCDP（经 Our World in Data）</a></span></div>
 <div class="legend" id="legend"></div>
 <div class="panel" id="panel" aria-live="polite"><span class="v">点击气泡查看数据和本站文章。</span></div>
 <p class="note">每个气泡的面积与数值成正比。比例仅适用于当前标签：不同标签的气泡不可相互比较。空心虚线圆表示无数据，而非零。 <span id="borders" hidden>边界仅供参考，不代表本站的判断。对于有争议地区，我们遵循联合国的立场：克里米亚标为乌克兰的一部分；克里米亚、巴勒斯坦、西撒哈拉和科索沃以虚线表示。</span></p>
-<div class="box div"><p class="lab">为什么两个来源的数字不同</p><p>ACLED 统计所有记录在案的政治暴力，包括武装帮派和镇压；UCDP 只统计超过最低门槛的有组织武装冲突中的死亡，并逐个事件归属。因此 ACLED 在厄瓜多尔、尼日利亚或缅甸记录的死亡人数多得多，而在苏丹 UCDP 归属的更多。在准入受阻的地方，如加沙或达尔富尔，两者都会低估：实际数字可能更高。</p></div>
-<details class="tbl"><summary>表格视图</summary><table id="tbl"><thead><tr><th data-k="nome">地区</th><th data-k="val" class="num">数值</th><th data-k="ucdp" class="num">UCDP</th><th data-k="cop" class="num">本站文章</th></tr></thead><tbody></tbody></table></details>
+<div class="box div"><p class="lab">这些数字统计什么</p><p>UCDP 是乌普萨拉大学的项目，统计有组织暴力造成的死亡：战争、武装团体之间的交战以及对平民的杀害，前提是行为方一年内造成的死亡超过25人的门槛。大量帮派暴力和镇压不符合这些标准：数值为0或很低，并不表示没有人死亡。在加沙或达尔富尔等无法进入的地方，实际数字可能更高。该数值为2025年的最佳估计，由本网站按各冲突地区所含国家加总。</p></div>
+<details class="tbl"><summary>表格视图</summary><table id="tbl"><thead><tr><th data-k="nome">地区</th><th data-k="val" class="num">数值</th><th data-k="cop" class="num">本站文章</th></tr></thead><tbody></tbody></table></details>
 <noscript><ul class="nolist"><li><a href="/s/zh/tag/israel.html">以色列—巴勒斯坦</a> — 44</li><li><a href="/s/zh/tag/russia-ukraine.html">俄罗斯—乌克兰</a> — 25</li><li><a href="/s/zh/tag/iran.html">伊朗</a> — 19</li><li><a href="/s/zh/tag/sudan.html">苏丹</a> — 8</li><li><a href="/s/zh/tag/lebanon.html">黎巴嫩</a> — 6</li><li><a href="/s/zh/tag/yemen.html">也门</a> — 6</li><li><a href="/s/zh/tag/afghanistan.html">阿富汗</a> — 5</li><li><a href="/s/zh/tag/syria.html">叙利亚</a> — 4</li><li><a href="/s/zh/tag/ethiopia.html">埃塞俄比亚</a> — 4</li><li><a href="/s/zh/tag/libya.html">利比亚</a> — 4</li><li><a href="/s/zh/tag/venezuela.html">委内瑞拉</a> — 4</li><li><a href="/s/zh/tag/dr-congo.html">刚果（金）</a> — 3</li><li><a href="/s/zh/tag/sahel.html">萨赫勒中部</a> — 3</li><li><a href="/s/zh/tag/nigeria.html">尼日利亚</a> — 3</li><li><a href="/s/zh/tag/haiti.html">海地</a> — 3</li><li><a href="/s/zh/tag/colombia.html">哥伦比亚</a> — 3</li><li><a href="/s/zh/tag/pakistan.html">巴基斯坦</a> — 3</li><li><a href="/s/zh/tag/myanmar.html">缅甸</a> — 3</li><li><a href="/s/zh/tag/south-sudan.html">南苏丹</a> — 2</li><li><a href="/s/zh/tag/mozambique.html">莫桑比克</a> — 2</li><li><a href="/s/zh/tag/cameroon.html">喀麦隆</a> — 2</li><li><a href="/s/zh/tag/taiwan.html">台湾</a> — 2</li><li><a href="/s/zh/tag/ecuador.html">厄瓜多尔</a> — 1</li></ul></noscript>
 <div class="src"><p class="lab">来源与方法</p><p>每个标签只使用一个方法公开的外部来源；每个数值都注明所指日期。我们的方法选择见<a href="/s/zh/method.html">方法</a>页面。</p><p id="src-scheda"></p></div>
 <p class="back"><a href="/s/zh/icc-fugitives.html">→ 国际刑事法院在逃者</a></p>
 </div></article>
 <script src="/js/d3.min.js"></script>
 <script>
-window.MAPPA = {"lang": "zh", "s": {"modeabs": "绝对值", "modecap": "每 10 万人", "regions": ["全球", "非洲和中东", "美洲", "亚洲"], "leg": "颜色 = 本站已发表的文章数：", "leg0": "0 篇", "legna": "无数据", "na": "无数据", "pieces": "本站已发表文章", "read1": "阅读文章", "readn": "阅读 {n} 篇文章", "none": "本站尚无关于该地区的文章。", "srcsoon": "来源核实中。", "cov": "气泡的颜色表示我们对每个地区写了多少。目前，我们的分析和宣言中有 {now}% 涉及以色列和巴勒斯坦；2026 年 9 月 9 日这一比例为 {then}%。关于{few}，我们只有一篇文章。", "until": "截至 {d}", "credit": "数据：ACLED（acleddata.com）", "verify": "到来源核实", "ucdp": "UCDP 数据", "ucdph1": "本年度，不完整的初步数据", "diverge": "两个来源相差一倍以上：见地图下方说明。", "pop": "人口（{y}）", "reg": "（需免费注册）"}, "sep": ["、", "和"], "scheda": {"morti": "暴力死亡", "sfollati": "流离失所者和难民", "fame": "严重饥饿（IPC 4–5）", "gravita": "人道危机严重程度", "minori": "侵害儿童行为", "sanita": "袭击医疗设施", "operatori": "遇害人道工作者", "giornalisti": "遇害记者", "aiuti": "资金缺口（美元）", "giuridica": "法律定性"}};
+window.MAPPA = {"lang": "zh", "s": {"modeabs": "绝对值", "modecap": "每 10 万人", "regions": ["全球", "非洲和中东", "美洲", "亚洲"], "leg": "颜色 = 本站已发表的文章数：", "leg0": "0 篇", "legna": "无数据", "na": "无数据", "pieces": "本站已发表文章", "read1": "阅读文章", "readn": "阅读 {n} 篇文章", "none": "本站尚无关于该地区的文章。", "srcsoon": "来源核实中。", "cov": "气泡的颜色表示我们对每个地区写了多少。目前，我们的分析和宣言中有 {now}% 涉及以色列和巴勒斯坦；2026 年 9 月 9 日这一比例为 {then}%。关于{few}，我们只有一篇文章。", "until": "截至 {d}", "credit": "数据：UCDP（经 Our World in Data）", "verify": "到来源核实", "pop": "人口（{y}）", "reg": ""}, "sep": ["、", "和"], "scheda": {"morti": "暴力死亡", "sfollati": "流离失所者和难民", "fame": "严重饥饿（IPC 4–5）", "gravita": "人道危机严重程度", "minori": "侵害儿童行为", "sanita": "袭击医疗设施", "operatori": "遇害人道工作者", "giornalisti": "遇害记者", "aiuti": "资金缺口（美元）", "giuridica": "法律定性"}};
 </script>
 <script>
 (function(){
@@ -249,16 +250,10 @@ function panel(t){
   var link = t.tag && t.tag[L]
     ? '<a class="go" href="' + t.tag[L] + '">' + esc(n === 1 ? S.read1 : S.readn.replace("{n}", n)) + " →</a>"
     : '<span class="none">' + esc(S.none) + "</span>";
-  var sc = DATA.schede[scheda], meta = "", u = r.ucdp;
-  if (r.data) meta = '<span class="d">' + esc(sc.fonte) + " · " + esc(anno === sc.periodi[sc.periodi.length - 1] ? S.until.replace("{d}", fdate(r.data)) : anno) + "</span>";
-  if (u) {
-    var uv = mode === "abs" ? u.valore : (t.popolazione && t.popolazione.valore ? u.valore / t.popolazione.valore * 1e5 : null);
-    meta += '<span class="v">' + esc(S.ucdp) + (u.periodo !== "anno" ? " (" + esc(S.ucdph1) + ")" : "") + ": <b>" + esc(fmt(uv)) + "</b></span>";
-    if (u.periodo === "anno" && diverges(r.valore, u.valore)) meta += '<span class="warn">⚠ ' + esc(S.diverge) + "</span>";
-  }
+  var sc = DATA.schede[scheda], meta = "";
+  if (r.data) meta = '<span class="d">' + esc(sc.fonte) + " · " + esc(sc.periodi.length > 1 && anno === sc.periodi[sc.periodi.length - 1] ? S.until.replace("{d}", fdate(r.data)) : anno) + "</span>";
   var vf = [];
-  if (r.url) vf.push('<a href="' + r.url + '" rel="noopener" target="_blank">ACLED</a> ' + esc(S.reg));
-  if (u && u.url) vf.push('<a href="' + u.url + '" rel="noopener" target="_blank">UCDP · Our World in Data</a>');
+  if (r.url) vf.push('<a href="' + r.url + '" rel="noopener" target="_blank">UCDP · Our World in Data</a>');
   if (mode === "cap" && t.popolazione && t.popolazione.url) vf.push('<a href="' + t.popolazione.url + '" rel="noopener" target="_blank">' + esc(S.pop.replace("{y}", t.popolazione.anno)) + "</a>");
   if (vf.length) meta += '<span class="vf">' + esc(S.verify) + ": " + vf.join(" · ") + "</span>";
   document.getElementById("panel").innerHTML =
@@ -269,9 +264,7 @@ function panel(t){
 
 function table(){
   var rows = T.map(function(t){
-    var u = rec(t).ucdp, uv = null;
-    if (u) uv = mode === "abs" ? u.valore : (t.popolazione && t.popolazione.valore ? u.valore / t.popolazione.valore * 1e5 : null);
-    return {t: t, nome: t.nomi[L], val: shown(t), ucdp: uv, cop: t.copertura};
+    return {t: t, nome: t.nomi[L], val: shown(t), cop: t.copertura};
   });
   rows.sort(function(a, b){
     var x = a[sortK], y = b[sortK];
@@ -280,7 +273,7 @@ function table(){
   });
   document.querySelector("#tbl tbody").innerHTML = rows.map(function(r){
     var name = r.t.tag && r.t.tag[L] ? '<a href="' + r.t.tag[L] + '">' + esc(r.nome) + "</a>" : esc(r.nome);
-    return "<tr><td>" + name + '</td><td class="num">' + esc(fmt(r.val)) + '</td><td class="num">' + esc(fmt(r.ucdp)) + '</td><td class="num">' + r.cop + "</td></tr>";
+    return "<tr><td>" + name + '</td><td class="num">' + esc(fmt(r.val)) + '</td><td class="num">' + r.cop + "</td></tr>";
   }).join("");
 }
 [].forEach.call(document.querySelectorAll("#tbl th"), function(th){
@@ -293,8 +286,7 @@ function refresh(){
   document.getElementById("pending").hidden = !allNull;
   var sc = DATA.schede[scheda] || {};
   document.getElementById("src-scheda").innerHTML = "<b>" + esc(M.scheda[scheda]) + "</b>: " +
-    (sc.fonte ? '<a href="' + (sc.url_dati || sc.url_fonte) + '" rel="noopener" target="_blank">' + esc(sc.fonte_estesa || sc.fonte) + "</a> " + esc(S.reg) + " · " + esc(S.until.replace("{d}", fdate(sc.aggiornato))) +
-      (sc.verifica ? ' — ' + esc(S.ucdp) + ': <a href="' + sc.verifica.url + '" rel="noopener" target="_blank">' + esc(sc.verifica.citazione) + "</a>" : "") : esc(S.srcsoon));
+    (sc.fonte ? '<a href="' + (sc.url_dati || sc.url_fonte) + '" rel="noopener" target="_blank">' + esc(sc.fonte_estesa || sc.fonte) + "</a> · " + esc(S.until.replace("{d}", fdate(sc.aggiornato))) : esc(S.srcsoon));
   drawBubbles(); table();
   if (sel) panel(T.filter(function(t){ return t.id === sel; })[0]);
 }
@@ -323,7 +315,7 @@ Promise.all([
   var yb = document.getElementById("years");
   (sc0.periodi || []).forEach(function(y, i){
     var b = document.createElement("button"); b.type = "button";
-    b.textContent = i === sc0.periodi.length - 1 && sc0.aggiornato ? y + " · " + S.until.replace("{d}", fdate(sc0.aggiornato)) : y;
+    b.textContent = sc0.periodi.length > 1 && i === sc0.periodi.length - 1 && sc0.aggiornato ? y + " · " + S.until.replace("{d}", fdate(sc0.aggiornato)) : y;
     b.setAttribute("aria-pressed", y === anno ? "true" : "false");
     b.onclick = function(){ anno = y; [].forEach.call(yb.children, function(x){ x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); refresh(); };
     yb.appendChild(b);

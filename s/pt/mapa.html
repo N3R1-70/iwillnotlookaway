@@ -136,6 +136,7 @@ a{color:var(--glow)}.chips{max-width:720px;margin:30px auto 0;padding:0 24px;dis
 
 </style>
 <link rel="stylesheet" href="/assets/nav.css" media="screen"/>
+<style>@media (max-width:600px){.zoomhint{bottom:22px}[dir=rtl] .zoomhint{bottom:22px}}</style>
 </head>
 <body>
 <nav id="main-nav"><div id="nav-logo-wrap"><a href="/pt/"><img id="nav-logo" src="/logo.png" alt="I Will Not Look Away"/></a></div><button id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" onclick="var n=document.getElementById('main-nav'),o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)"><svg class="ic-m" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg class="ic-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg><span>Menu</span></button>
@@ -152,19 +153,19 @@ a{color:var(--glow)}.chips{max-width:720px;margin:30px auto 0;padding:0 24px;dis
 <span class="mode">Agora: <b id="modeLbl"></b></span></div>
 <div class="mtabs regions" id="regions"></div>
 <p class="pending" id="pending" hidden>Dados em preparação: os valores deste separador serão publicados depois da verificação das fontes. Por agora, o mapa mostra os teatros e a nossa cobertura.</p>
-<div class="mapbox"><svg id="map" role="img" aria-label="Mapa dos conflitos"></svg><span class="zoomhint">aperte ou use a roda para ampliar</span><span class="credit"><a href="https://acleddata.com" rel="noopener" target="_blank">Dados: ACLED (acleddata.com)</a></span></div>
+<div class="mapbox"><svg id="map" role="img" aria-label="Mapa dos conflitos"></svg><span class="zoomhint">aperte ou use a roda para ampliar</span><span class="credit"><a href="https://ucdp.uu.se" rel="noopener" target="_blank">Dados: UCDP via Our World in Data</a></span></div>
 <div class="legend" id="legend"></div>
 <div class="panel" id="panel" aria-live="polite"><span class="v">Toque numa bolha para ver os dados e os artigos do site.</span></div>
 <p class="note">A área de cada bolha é proporcional ao valor. A escala vale só para o separador aberto: bolhas de separadores diferentes não se comparam. Um círculo vazio tracejado significa dado não disponível, não zero. <span id="borders" hidden>As fronteiras são indicativas e não são um juízo do site. Nas zonas disputadas seguimos a posição das Nações Unidas: a Crimeia aparece como parte da Ucrânia; Crimeia, Palestina, Sara Ocidental e Kosovo estão tracejados.</span></p>
-<div class="box div"><p class="lab">Porque é que duas fontes dão números diferentes</p><p>O ACLED conta toda a violência política registada, incluindo gangues armados e repressão; o UCDP conta apenas as mortes em conflitos armados organizados acima de um limiar mínimo e atribui-as evento a evento. Por isso o ACLED regista muito mais mortes no Equador, na Nigéria ou em Myanmar, enquanto no Sudão o UCDP atribui mais. Ambos subestimam onde o acesso é impedido, como em Gaza ou no Darfur: os números reais podem ser mais altos.</p></div>
-<details class="tbl"><summary>Vista de tabela</summary><table id="tbl"><thead><tr><th data-k="nome">Teatro</th><th data-k="val" class="num">Valor</th><th data-k="ucdp" class="num">UCDP</th><th data-k="cop" class="num">Textos no site</th></tr></thead><tbody></tbody></table></details>
+<div class="box div"><p class="lab">O que contam estes números</p><p>O UCDP, um programa da Universidade de Uppsala, conta as mortes por violência organizada: guerras, combates entre grupos armados e mortes de civis, quando o ator ultrapassa o limiar de 25 mortos num ano. Muita violência de gangues e repressão fica fora destes critérios: um 0 ou um número baixo não significa que ninguém morra. Onde o acesso está bloqueado, como em Gaza ou no Darfur, os números reais podem ser mais altos. O valor é a melhor estimativa para 2025, somada pelo site para os países de cada teatro.</p></div>
+<details class="tbl"><summary>Vista de tabela</summary><table id="tbl"><thead><tr><th data-k="nome">Teatro</th><th data-k="val" class="num">Valor</th><th data-k="cop" class="num">Textos no site</th></tr></thead><tbody></tbody></table></details>
 <noscript><ul class="nolist"><li><a href="/s/pt/tag/israel.html">Israel–Palestina</a> — 44</li><li><a href="/s/pt/tag/russia-ucrania.html">Rússia–Ucrânia</a> — 25</li><li><a href="/s/pt/tag/irao.html">Irão</a> — 19</li><li><a href="/s/pt/tag/sudao.html">Sudão</a> — 8</li><li><a href="/s/pt/tag/libano.html">Líbano</a> — 6</li><li><a href="/s/pt/tag/iemen.html">Iémen</a> — 6</li><li><a href="/s/pt/tag/afeganistao.html">Afeganistão</a> — 5</li><li><a href="/s/pt/tag/siria.html">Síria</a> — 4</li><li><a href="/s/pt/tag/etiopia.html">Etiópia</a> — 4</li><li><a href="/s/pt/tag/libia.html">Líbia</a> — 4</li><li><a href="/s/pt/tag/venezuela.html">Venezuela</a> — 4</li><li><a href="/s/pt/tag/rd-congo.html">RD Congo</a> — 3</li><li><a href="/s/pt/tag/sahel.html">Sahel central</a> — 3</li><li><a href="/s/pt/tag/nigeria.html">Nigéria</a> — 3</li><li><a href="/s/pt/tag/haiti.html">Haiti</a> — 3</li><li><a href="/s/pt/tag/colombia.html">Colômbia</a> — 3</li><li><a href="/s/pt/tag/paquistao.html">Paquistão</a> — 3</li><li><a href="/s/pt/tag/myanmar.html">Myanmar</a> — 3</li><li><a href="/s/pt/tag/sudao-do-sul.html">Sudão do Sul</a> — 2</li><li><a href="/s/pt/tag/mocambique.html">Moçambique</a> — 2</li><li><a href="/s/pt/tag/camaroes.html">Camarões</a> — 2</li><li><a href="/s/pt/tag/taiwan.html">Taiwan</a> — 2</li><li><a href="/s/pt/tag/equador.html">Equador</a> — 1</li></ul></noscript>
 <div class="src"><p class="lab">Fontes e método</p><p>Cada separador usa uma única fonte externa com metodologia pública; cada valor indica a data a que se refere. As nossas escolhas são explicadas no <a href="/s/pt/metodo.html">Método</a>.</p><p id="src-scheda"></p></div>
 <p class="back"><a href="/s/pt/foragidos-tpi.html">→ Foragidos do TPI</a></p>
 </div></article>
 <script src="/js/d3.min.js"></script>
 <script>
-window.MAPPA = {"lang": "pt", "s": {"modeabs": "valores absolutos", "modecap": "por 100 000 habitantes", "regions": ["Mundo", "África e Médio Oriente", "Américas", "Ásia"], "leg": "Cor = textos publicados no site:", "leg0": "0 textos", "legna": "dado não disponível", "na": "não disponível", "pieces": "Textos publicados no site", "read1": "Ler o artigo", "readn": "Ler os {n} artigos", "none": "Ainda não há artigos sobre este teatro.", "srcsoon": "Fonte em verificação.", "cov": "A cor das bolhas mostra quanto escrevemos sobre cada teatro. Hoje, {now}% das nossas análises e manifestos dizem respeito a Israel e à Palestina; a 9 de setembro de 2026 eram {then}%. Sobre {few} temos um único texto.", "until": "até {d}", "credit": "Dados: ACLED (acleddata.com)", "verify": "Verificar na fonte", "ucdp": "Segundo o UCDP", "ucdph1": "ano em curso, parcial e provisório", "diverge": "As duas fontes diferem em mais do dobro: ver a nota abaixo do mapa.", "pop": "População {y}", "reg": "(registo gratuito)"}, "sep": [", ", " e "], "scheda": {"morti": "Mortes violentas", "sfollati": "Deslocados e refugiados", "fame": "Fome aguda (IPC 4–5)", "gravita": "Gravidade humanitária", "minori": "Violações contra crianças", "sanita": "Ataques à saúde", "operatori": "Trabalhadores humanitários mortos", "giornalisti": "Jornalistas mortos", "aiuti": "Ajuda em falta (USD)", "giuridica": "Qualificação jurídica"}};
+window.MAPPA = {"lang": "pt", "s": {"modeabs": "valores absolutos", "modecap": "por 100 000 habitantes", "regions": ["Mundo", "África e Médio Oriente", "Américas", "Ásia"], "leg": "Cor = textos publicados no site:", "leg0": "0 textos", "legna": "dado não disponível", "na": "não disponível", "pieces": "Textos publicados no site", "read1": "Ler o artigo", "readn": "Ler os {n} artigos", "none": "Ainda não há artigos sobre este teatro.", "srcsoon": "Fonte em verificação.", "cov": "A cor das bolhas mostra quanto escrevemos sobre cada teatro. Hoje, {now}% das nossas análises e manifestos dizem respeito a Israel e à Palestina; a 9 de setembro de 2026 eram {then}%. Sobre {few} temos um único texto.", "until": "até {d}", "credit": "Dados: UCDP via Our World in Data", "verify": "Verificar na fonte", "pop": "População {y}", "reg": ""}, "sep": [", ", " e "], "scheda": {"morti": "Mortes violentas", "sfollati": "Deslocados e refugiados", "fame": "Fome aguda (IPC 4–5)", "gravita": "Gravidade humanitária", "minori": "Violações contra crianças", "sanita": "Ataques à saúde", "operatori": "Trabalhadores humanitários mortos", "giornalisti": "Jornalistas mortos", "aiuti": "Ajuda em falta (USD)", "giuridica": "Qualificação jurídica"}};
 </script>
 <script>
 (function(){
@@ -250,16 +251,10 @@ function panel(t){
   var link = t.tag && t.tag[L]
     ? '<a class="go" href="' + t.tag[L] + '">' + esc(n === 1 ? S.read1 : S.readn.replace("{n}", n)) + " →</a>"
     : '<span class="none">' + esc(S.none) + "</span>";
-  var sc = DATA.schede[scheda], meta = "", u = r.ucdp;
-  if (r.data) meta = '<span class="d">' + esc(sc.fonte) + " · " + esc(anno === sc.periodi[sc.periodi.length - 1] ? S.until.replace("{d}", fdate(r.data)) : anno) + "</span>";
-  if (u) {
-    var uv = mode === "abs" ? u.valore : (t.popolazione && t.popolazione.valore ? u.valore / t.popolazione.valore * 1e5 : null);
-    meta += '<span class="v">' + esc(S.ucdp) + (u.periodo !== "anno" ? " (" + esc(S.ucdph1) + ")" : "") + ": <b>" + esc(fmt(uv)) + "</b></span>";
-    if (u.periodo === "anno" && diverges(r.valore, u.valore)) meta += '<span class="warn">⚠ ' + esc(S.diverge) + "</span>";
-  }
+  var sc = DATA.schede[scheda], meta = "";
+  if (r.data) meta = '<span class="d">' + esc(sc.fonte) + " · " + esc(sc.periodi.length > 1 && anno === sc.periodi[sc.periodi.length - 1] ? S.until.replace("{d}", fdate(r.data)) : anno) + "</span>";
   var vf = [];
-  if (r.url) vf.push('<a href="' + r.url + '" rel="noopener" target="_blank">ACLED</a> ' + esc(S.reg));
-  if (u && u.url) vf.push('<a href="' + u.url + '" rel="noopener" target="_blank">UCDP · Our World in Data</a>');
+  if (r.url) vf.push('<a href="' + r.url + '" rel="noopener" target="_blank">UCDP · Our World in Data</a>');
   if (mode === "cap" && t.popolazione && t.popolazione.url) vf.push('<a href="' + t.popolazione.url + '" rel="noopener" target="_blank">' + esc(S.pop.replace("{y}", t.popolazione.anno)) + "</a>");
   if (vf.length) meta += '<span class="vf">' + esc(S.verify) + ": " + vf.join(" · ") + "</span>";
   document.getElementById("panel").innerHTML =
@@ -270,9 +265,7 @@ function panel(t){
 
 function table(){
   var rows = T.map(function(t){
-    var u = rec(t).ucdp, uv = null;
-    if (u) uv = mode === "abs" ? u.valore : (t.popolazione && t.popolazione.valore ? u.valore / t.popolazione.valore * 1e5 : null);
-    return {t: t, nome: t.nomi[L], val: shown(t), ucdp: uv, cop: t.copertura};
+    return {t: t, nome: t.nomi[L], val: shown(t), cop: t.copertura};
   });
   rows.sort(function(a, b){
     var x = a[sortK], y = b[sortK];
@@ -281,7 +274,7 @@ function table(){
   });
   document.querySelector("#tbl tbody").innerHTML = rows.map(function(r){
     var name = r.t.tag && r.t.tag[L] ? '<a href="' + r.t.tag[L] + '">' + esc(r.nome) + "</a>" : esc(r.nome);
-    return "<tr><td>" + name + '</td><td class="num">' + esc(fmt(r.val)) + '</td><td class="num">' + esc(fmt(r.ucdp)) + '</td><td class="num">' + r.cop + "</td></tr>";
+    return "<tr><td>" + name + '</td><td class="num">' + esc(fmt(r.val)) + '</td><td class="num">' + r.cop + "</td></tr>";
   }).join("");
 }
 [].forEach.call(document.querySelectorAll("#tbl th"), function(th){
@@ -294,8 +287,7 @@ function refresh(){
   document.getElementById("pending").hidden = !allNull;
   var sc = DATA.schede[scheda] || {};
   document.getElementById("src-scheda").innerHTML = "<b>" + esc(M.scheda[scheda]) + "</b>: " +
-    (sc.fonte ? '<a href="' + (sc.url_dati || sc.url_fonte) + '" rel="noopener" target="_blank">' + esc(sc.fonte_estesa || sc.fonte) + "</a> " + esc(S.reg) + " · " + esc(S.until.replace("{d}", fdate(sc.aggiornato))) +
-      (sc.verifica ? ' — ' + esc(S.ucdp) + ': <a href="' + sc.verifica.url + '" rel="noopener" target="_blank">' + esc(sc.verifica.citazione) + "</a>" : "") : esc(S.srcsoon));
+    (sc.fonte ? '<a href="' + (sc.url_dati || sc.url_fonte) + '" rel="noopener" target="_blank">' + esc(sc.fonte_estesa || sc.fonte) + "</a> · " + esc(S.until.replace("{d}", fdate(sc.aggiornato))) : esc(S.srcsoon));
   drawBubbles(); table();
   if (sel) panel(T.filter(function(t){ return t.id === sel; })[0]);
 }
@@ -324,7 +316,7 @@ Promise.all([
   var yb = document.getElementById("years");
   (sc0.periodi || []).forEach(function(y, i){
     var b = document.createElement("button"); b.type = "button";
-    b.textContent = i === sc0.periodi.length - 1 && sc0.aggiornato ? y + " · " + S.until.replace("{d}", fdate(sc0.aggiornato)) : y;
+    b.textContent = sc0.periodi.length > 1 && i === sc0.periodi.length - 1 && sc0.aggiornato ? y + " · " + S.until.replace("{d}", fdate(sc0.aggiornato)) : y;
     b.setAttribute("aria-pressed", y === anno ? "true" : "false");
     b.onclick = function(){ anno = y; [].forEach.call(yb.children, function(x){ x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); refresh(); };
     yb.appendChild(b);

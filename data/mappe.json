@@ -1,6 +1,6 @@
 {
- "versione": "2026-10-04",
- "protocollo": "MAPPE-70 v0.2",
+ "versione": "2026-12-30",
+ "protocollo": "MAPPE-70 v0.3",
  "cartografia": {
   "base": "Natural Earth 1:110m (world-atlas 2.0.2), adattata",
   "onu": true,
@@ -28,22 +28,17 @@
  },
  "schede": {
   "morti": {
-   "fonte": "ACLED",
-   "fonte_estesa": "Armed Conflict Location & Event Data (ACLED)",
-   "url_fonte": "https://acleddata.com",
-   "url_dati": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-   "file": "number_of_reported_fatalities_by_country-year_as-of-23Oct2026.xlsx",
+   "fonte": "UCDP via Our World in Data",
+   "fonte_estesa": "Uppsala Conflict Data Program (UCDP), Our World in Data",
+   "url_fonte": "https://ucdp.uu.se",
+   "url_dati": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
+   "licenza": "CC BY 4.0",
    "periodi": [
-    "2025",
-    "2026"
+    "2025"
    ],
    "periodo_default": "2025",
-   "aggiornato": "2026-10-23",
-   "verifica": {
-    "fonte": "UCDP via Our World in Data",
-    "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
-    "citazione": "Uppsala Conflict Data Program (2026); geoBoundaries (2023) – processed by Our World in Data"
-   },
+   "aggiornato": "2025-12-31",
+   "elaborazione": "Somma per teatro dei valori per Paese (stima migliore).",
    "unita": "persone",
    "per_abitante": true
   }
@@ -100,26 +95,10 @@
    "valori": {
     "morti": {
      "2025": {
-      "valore": 16971,
+      "valore": 14541,
       "data": "2025-12-31",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 14541,
-       "periodo": "anno",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~ISR~PSE"
-      }
-     },
-     "2026": {
-      "valore": 1634,
-      "data": "2026-10-23",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 767,
-       "periodo": "parziale (provvisorio)",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2026&country=~ISR~PSE"
-      }
+      "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~ISR~PSE",
+      "consultato": "2026-12-30"
      }
     }
    },
@@ -173,26 +152,10 @@
    "valori": {
     "morti": {
      "2025": {
-      "valore": 414,
+      "valore": 347,
       "data": "2025-12-31",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 347,
-       "periodo": "anno",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~LBN"
-      }
-     },
-     "2026": {
-      "valore": 3050,
-      "data": "2026-10-23",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 4365,
-       "periodo": "parziale (provvisorio)",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2026&country=~LBN"
-      }
+      "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~LBN",
+      "consultato": "2026-12-30"
      }
     }
    },
@@ -246,26 +209,10 @@
    "valori": {
     "morti": {
      "2025": {
-      "valore": 8837,
+      "valore": 3444,
       "data": "2025-12-31",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 3444,
-       "periodo": "anno",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~SYR"
-      }
-     },
-     "2026": {
-      "valore": 1703,
-      "data": "2026-10-23",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 83,
-       "periodo": "parziale (provvisorio)",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2026&country=~SYR"
-      }
+      "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~SYR",
+      "consultato": "2026-12-30"
      }
     }
    },
@@ -319,26 +266,10 @@
    "valori": {
     "morti": {
      "2025": {
-      "valore": 2940,
+      "valore": 1717,
       "data": "2025-12-31",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 1717,
-       "periodo": "anno",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~YEM"
-      }
-     },
-     "2026": {
-      "valore": 8804,
-      "data": "2026-10-23",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 177,
-       "periodo": "parziale (provvisorio)",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2026&country=~YEM"
-      }
+      "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~YEM",
+      "consultato": "2026-12-30"
      }
     }
    },
@@ -392,26 +323,10 @@
    "valori": {
     "morti": {
      "2025": {
-      "valore": 1275,
+      "valore": 1243,
       "data": "2025-12-31",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 1243,
-       "periodo": "anno",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~IRN"
-      }
-     },
-     "2026": {
-      "valore": 29632,
-      "data": "2026-10-23",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 3559,
-       "periodo": "parziale (provvisorio)",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2026&country=~IRN"
-      }
+      "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~IRN",
+      "consultato": "2026-12-30"
      }
     }
    },
@@ -466,26 +381,10 @@
    "valori": {
     "morti": {
      "2025": {
-      "valore": 80253,
+      "valore": 94765,
       "data": "2025-12-31",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 94765,
-       "periodo": "anno",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~UKR~RUS"
-      }
-     },
-     "2026": {
-      "valore": 46880,
-      "data": "2026-10-23",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 47261,
-       "periodo": "parziale (provvisorio)",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2026&country=~UKR~RUS"
-      }
+      "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~UKR~RUS",
+      "consultato": "2026-12-30"
      }
     }
    },
@@ -539,26 +438,10 @@
    "valori": {
     "morti": {
      "2025": {
-      "valore": 18793,
+      "valore": 75164,
       "data": "2025-12-31",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 75164,
-       "periodo": "anno",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~SDN"
-      }
-     },
-     "2026": {
-      "valore": 8687,
-      "data": "2026-10-23",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 3086,
-       "periodo": "parziale (provvisorio)",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2026&country=~SDN"
-      }
+      "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~SDN",
+      "consultato": "2026-12-30"
      }
     }
    },
@@ -612,26 +495,10 @@
    "valori": {
     "morti": {
      "2025": {
-      "valore": 3201,
+      "valore": 607,
       "data": "2025-12-31",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 607,
-       "periodo": "anno",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~SSD"
-      }
-     },
-     "2026": {
-      "valore": 3128,
-      "data": "2026-10-23",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 123,
-       "periodo": "parziale (provvisorio)",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2026&country=~SSD"
-      }
+      "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~SSD",
+      "consultato": "2026-12-30"
      }
     }
    },
@@ -685,26 +552,10 @@
    "valori": {
     "morti": {
      "2025": {
-      "valore": 6332,
+      "valore": 5419,
       "data": "2025-12-31",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 5419,
-       "periodo": "anno",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~ETH"
-      }
-     },
-     "2026": {
-      "valore": 6031,
-      "data": "2026-10-23",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 2054,
-       "periodo": "parziale (provvisorio)",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2026&country=~ETH"
-      }
+      "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~ETH",
+      "consultato": "2026-12-30"
      }
     }
    },
@@ -758,26 +609,10 @@
    "valori": {
     "morti": {
      "2025": {
-      "valore": 7365,
+      "valore": 8860,
       "data": "2025-12-31",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 8860,
-       "periodo": "anno",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~COD"
-      }
-     },
-     "2026": {
-      "valore": 3590,
-      "data": "2026-10-23",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 1767,
-       "periodo": "parziale (provvisorio)",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2026&country=~COD"
-      }
+      "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~COD",
+      "consultato": "2026-12-30"
      }
     }
    },
@@ -831,16 +666,10 @@
    "valori": {
     "morti": {
      "2025": {
-      "valore": 699,
+      "valore": 610,
       "data": "2025-12-31",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01"
-     },
-     "2026": {
-      "valore": 449,
-      "data": "2026-10-23",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01"
+      "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~MOZ",
+      "consultato": "2026-12-30"
      }
     }
    },
@@ -897,26 +726,10 @@
    "valori": {
     "morti": {
      "2025": {
-      "valore": 11195,
+      "valore": 7738,
       "data": "2025-12-31",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 7738,
-       "periodo": "anno",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~MLI~BFA~NER"
-      }
-     },
-     "2026": {
-      "valore": 10040,
-      "data": "2026-10-23",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 3045,
-       "periodo": "parziale (provvisorio)",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2026&country=~MLI~BFA~NER"
-      }
+      "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~MLI~BFA~NER",
+      "consultato": "2026-12-30"
      }
     }
    },
@@ -970,26 +783,10 @@
    "valori": {
     "morti": {
      "2025": {
-      "valore": 15816,
+      "valore": 4021,
       "data": "2025-12-31",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 4021,
-       "periodo": "anno",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~NGA"
-      }
-     },
-     "2026": {
-      "valore": 13015,
-      "data": "2026-10-23",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 2291,
-       "periodo": "parziale (provvisorio)",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2026&country=~NGA"
-      }
+      "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~NGA",
+      "consultato": "2026-12-30"
      }
     }
    },
@@ -1043,26 +840,10 @@
    "valori": {
     "morti": {
      "2025": {
-      "valore": 1966,
+      "valore": 367,
       "data": "2025-12-31",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 367,
-       "periodo": "anno",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~CMR"
-      }
-     },
-     "2026": {
-      "valore": 1591,
-      "data": "2026-10-23",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 191,
-       "periodo": "parziale (provvisorio)",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2026&country=~CMR"
-      }
+      "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~CMR",
+      "consultato": "2026-12-30"
      }
     }
    },
@@ -1116,26 +897,10 @@
    "valori": {
     "morti": {
      "2025": {
-      "valore": 282,
+      "valore": 0,
       "data": "2025-12-31",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 0,
-       "periodo": "anno",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~LBY"
-      }
-     },
-     "2026": {
-      "valore": 196,
-      "data": "2026-10-23",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 0,
-       "periodo": "parziale (provvisorio)",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2026&country=~LBY"
-      }
+      "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~LBY",
+      "consultato": "2026-12-30"
      }
     }
    },
@@ -1189,26 +954,10 @@
    "valori": {
     "morti": {
      "2025": {
-      "valore": 4828,
+      "valore": 2428,
       "data": "2025-12-31",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 2428,
-       "periodo": "anno",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~HTI"
-      }
-     },
-     "2026": {
-      "valore": 2564,
-      "data": "2026-10-23",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 164,
-       "periodo": "parziale (provvisorio)",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2026&country=~HTI"
-      }
+      "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~HTI",
+      "consultato": "2026-12-30"
      }
     }
    },
@@ -1262,26 +1011,10 @@
    "valori": {
     "morti": {
      "2025": {
-      "valore": 2293,
+      "valore": 942,
       "data": "2025-12-31",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 942,
-       "periodo": "anno",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~COL"
-      }
-     },
-     "2026": {
-      "valore": 1698,
-      "data": "2026-10-23",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 495,
-       "periodo": "parziale (provvisorio)",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2026&country=~COL"
-      }
+      "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~COL",
+      "consultato": "2026-12-30"
      }
     }
    },
@@ -1335,26 +1068,10 @@
    "valori": {
     "morti": {
      "2025": {
-      "valore": 400,
+      "valore": 4,
       "data": "2025-12-31",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 4,
-       "periodo": "anno",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~VEN"
-      }
-     },
-     "2026": {
-      "valore": 373,
-      "data": "2026-10-23",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 0,
-       "periodo": "parziale (provvisorio)",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2026&country=~VEN"
-      }
+      "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~VEN",
+      "consultato": "2026-12-30"
      }
     }
    },
@@ -1408,26 +1125,10 @@
    "valori": {
     "morti": {
      "2025": {
-      "valore": 997,
+      "valore": 330,
       "data": "2025-12-31",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 330,
-       "periodo": "anno",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~AFG"
-      }
-     },
-     "2026": {
-      "valore": 1287,
-      "data": "2026-10-23",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 674,
-       "periodo": "parziale (provvisorio)",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2026&country=~AFG"
-      }
+      "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~AFG",
+      "consultato": "2026-12-30"
      }
     }
    },
@@ -1481,26 +1182,10 @@
    "valori": {
     "morti": {
      "2025": {
-      "valore": 5357,
+      "valore": 3308,
       "data": "2025-12-31",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 3308,
-       "periodo": "anno",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~PAK"
-      }
-     },
-     "2026": {
-      "valore": 6196,
-      "data": "2026-10-23",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 1774,
-       "periodo": "parziale (provvisorio)",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2026&country=~PAK"
-      }
+      "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~PAK",
+      "consultato": "2026-12-30"
      }
     }
    },
@@ -1555,26 +1240,10 @@
    "valori": {
     "morti": {
      "2025": {
-      "valore": 15917,
+      "valore": 2309,
       "data": "2025-12-31",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 2309,
-       "periodo": "anno",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~MMR"
-      }
-     },
-     "2026": {
-      "valore": 9278,
-      "data": "2026-10-23",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 960,
-       "periodo": "parziale (provvisorio)",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2026&country=~MMR"
-      }
+      "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~MMR",
+      "consultato": "2026-12-30"
      }
     }
    },
@@ -1630,24 +1299,8 @@
      "2025": {
       "valore": 0,
       "data": "2025-12-31",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 0,
-       "periodo": "anno",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~TWN"
-      }
-     },
-     "2026": {
-      "valore": 0,
-      "data": "2026-10-23",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 0,
-       "periodo": "parziale (provvisorio)",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2026&country=~TWN"
-      }
+      "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~TWN",
+      "consultato": "2026-12-30"
      }
     }
    },
@@ -1701,26 +1354,10 @@
    "valori": {
     "morti": {
      "2025": {
-      "valore": 4071,
+      "valore": 353,
       "data": "2025-12-31",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 353,
-       "periodo": "anno",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~ECU"
-      }
-     },
-     "2026": {
-      "valore": 3174,
-      "data": "2026-10-23",
-      "url": "https://acleddata.com/conflict-data/download-data-files/aggregated-data",
-      "consultato": "2026-11-01",
-      "ucdp": {
-       "valore": 49,
-       "periodo": "parziale (provvisorio)",
-       "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2026&country=~ECU"
-      }
+      "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country?tab=table&time=2025&country=~ECU",
+      "consultato": "2026-12-30"
      }
     }
    },

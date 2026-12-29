@@ -136,6 +136,7 @@ a{color:var(--glow)}.chips{max-width:720px;margin:30px auto 0;padding:0 24px;dis
 
 </style>
 <link rel="stylesheet" href="/assets/nav.css" media="screen"/>
+<style>@media (max-width:600px){.zoomhint{bottom:22px}[dir=rtl] .zoomhint{bottom:22px}}</style>
 </head>
 <body>
 <nav id="main-nav"><div id="nav-logo-wrap"><a href="/tr/"><img id="nav-logo" src="/logo.png" alt="I Will Not Look Away"/></a></div><button id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" onclick="var n=document.getElementById('main-nav'),o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)"><svg class="ic-m" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg class="ic-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg><span>Menü</span></button>
@@ -152,19 +153,19 @@ a{color:var(--glow)}.chips{max-width:720px;margin:30px auto 0;padding:0 24px;dis
 <span class="mode">Gösterilen: <b id="modeLbl"></b></span></div>
 <div class="mtabs regions" id="regions"></div>
 <p class="pending" id="pending" hidden>Veriler hazırlanıyor: bu sekmenin değerleri kaynaklar doğrulandıktan sonra yayımlanacak. Şimdilik harita bölgeleri ve kapsamımızı gösteriyor.</p>
-<div class="mapbox"><svg id="map" role="img" aria-label="Çatışma haritası"></svg><span class="zoomhint">yakınlaştırmak için sıkıştırın veya kaydırın</span><span class="credit"><a href="https://acleddata.com" rel="noopener" target="_blank">Veri: ACLED (acleddata.com)</a></span></div>
+<div class="mapbox"><svg id="map" role="img" aria-label="Çatışma haritası"></svg><span class="zoomhint">yakınlaştırmak için sıkıştırın veya kaydırın</span><span class="credit"><a href="https://ucdp.uu.se" rel="noopener" target="_blank">Veri: UCDP, Our World in Data üzerinden</a></span></div>
 <div class="legend" id="legend"></div>
 <div class="panel" id="panel" aria-live="polite"><span class="v">Verileri ve sitedeki yazıları görmek için bir kabarcığa dokunun.</span></div>
 <p class="note">Her kabarcığın alanı değerle orantılıdır. Ölçek yalnızca açık sekme için geçerlidir: farklı sekmelerdeki kabarcıklar karşılaştırılamaz. Boş, kesik çizgili bir daire sıfır değil, veri olmadığı anlamına gelir. <span id="borders" hidden>Sınırlar yaklaşıktır ve sitenin bir yargısı değildir. Tartışmalı bölgelerde Birleşmiş Milletler&#x27;in tutumunu izliyoruz: Kırım Ukrayna&#x27;nın parçası olarak gösterilir; Kırım, Filistin, Batı Sahra ve Kosova kesik çizgiyle gösterilir.</span></p>
-<div class="box div"><p class="lab">İki kaynak neden farklı rakamlar veriyor</p><p>ACLED, silahlı çeteler ve baskı dahil kaydedilen tüm siyasi şiddeti sayar; UCDP ise yalnızca asgari bir eşiği aşan örgütlü silahlı çatışmalardaki ölümleri sayar ve bunları olay olay ilişkilendirir. Bu nedenle ACLED Ekvador, Nijerya veya Myanmar&#x27;da çok daha fazla ölüm kaydederken, Sudan&#x27;da UCDP daha fazlasını ilişkilendirir. Erişimin engellendiği yerlerde, örneğin Gazze veya Darfur&#x27;da, ikisi de eksik sayar: gerçek rakamlar daha yüksek olabilir.</p></div>
-<details class="tbl"><summary>Tablo görünümü</summary><table id="tbl"><thead><tr><th data-k="nome">Bölge</th><th data-k="val" class="num">Değer</th><th data-k="ucdp" class="num">UCDP</th><th data-k="cop" class="num">Sitedeki yazılar</th></tr></thead><tbody></tbody></table></details>
+<div class="box div"><p class="lab">Bu rakamlar neyi sayıyor</p><p>Uppsala Üniversitesi&#x27;nin programı UCDP, örgütlü şiddetten kaynaklanan ölümleri sayar: savaşlar, silahlı gruplar arasındaki çatışmalar ve sivillerin öldürülmesi; bunun için aktörün yılda 25 ölüm eşiğini aşması gerekir. Çete şiddeti ve baskının büyük bölümü bu ölçütlerin dışında kalır: 0 ya da düşük bir sayı kimsenin ölmediği anlamına gelmez. Gazze veya Darfur gibi erişimin engellendiği yerlerde gerçek sayılar daha yüksek olabilir. Değer, 2025 için en iyi tahmindir ve her bölgedeki ülkeler için bu sitece toplanmıştır.</p></div>
+<details class="tbl"><summary>Tablo görünümü</summary><table id="tbl"><thead><tr><th data-k="nome">Bölge</th><th data-k="val" class="num">Değer</th><th data-k="cop" class="num">Sitedeki yazılar</th></tr></thead><tbody></tbody></table></details>
 <noscript><ul class="nolist"><li><a href="/s/tr/tag/israil.html">İsrail–Filistin</a> — 44</li><li><a href="/s/tr/tag/rusya-ukrayna.html">Rusya–Ukrayna</a> — 25</li><li><a href="/s/tr/tag/iran.html">İran</a> — 19</li><li><a href="/s/tr/tag/sudan.html">Sudan</a> — 8</li><li><a href="/s/tr/tag/lubnan.html">Lübnan</a> — 6</li><li><a href="/s/tr/tag/yemen.html">Yemen</a> — 6</li><li><a href="/s/tr/tag/afganistan.html">Afganistan</a> — 5</li><li><a href="/s/tr/tag/suriye.html">Suriye</a> — 4</li><li><a href="/s/tr/tag/etiyopya.html">Etiyopya</a> — 4</li><li><a href="/s/tr/tag/libya.html">Libya</a> — 4</li><li><a href="/s/tr/tag/venezuela.html">Venezuela</a> — 4</li><li><a href="/s/tr/tag/dr-kongo.html">KDC</a> — 3</li><li><a href="/s/tr/tag/sahel.html">Orta Sahel</a> — 3</li><li><a href="/s/tr/tag/nijerya.html">Nijerya</a> — 3</li><li><a href="/s/tr/tag/haiti.html">Haiti</a> — 3</li><li><a href="/s/tr/tag/kolombiya.html">Kolombiya</a> — 3</li><li><a href="/s/tr/tag/pakistan.html">Pakistan</a> — 3</li><li><a href="/s/tr/tag/myanmar.html">Myanmar</a> — 3</li><li><a href="/s/tr/tag/guney-sudan.html">Güney Sudan</a> — 2</li><li><a href="/s/tr/tag/mozambik.html">Mozambik</a> — 2</li><li><a href="/s/tr/tag/kamerun.html">Kamerun</a> — 2</li><li><a href="/s/tr/tag/tayvan.html">Tayvan</a> — 2</li><li><a href="/s/tr/tag/ekvador.html">Ekvador</a> — 1</li></ul></noscript>
 <div class="src"><p class="lab">Kaynaklar ve yöntem</p><p>Her sekme, yöntemi kamuya açık tek bir dış kaynak kullanır; her değer ilgili olduğu tarihi belirtir. Tercihlerimiz <a href="/s/tr/yontem.html">Yöntem</a> sayfasında açıklanır.</p><p id="src-scheda"></p></div>
 <p class="back"><a href="/s/tr/ucm-firarileri.html">→ UCM firarileri</a></p>
 </div></article>
 <script src="/js/d3.min.js"></script>
 <script>
-window.MAPPA = {"lang": "tr", "s": {"modeabs": "mutlak değerler", "modecap": "100.000 kişi başına", "regions": ["Dünya", "Afrika ve Orta Doğu", "Amerika", "Asya"], "leg": "Renk = sitede yayımlanan yazılar:", "leg0": "0 yazı", "legna": "veri yok", "na": "veri yok", "pieces": "Sitede yayımlanan yazılar", "read1": "Yazıyı okuyun", "readn": "{n} yazıyı okuyun", "none": "Bu bölge hakkında henüz yazı yok.", "srcsoon": "Kaynak doğrulanıyor.", "cov": "Kabarcıkların rengi, her bölge hakkında ne kadar yazdığımızı gösterir. Bugün analiz ve manifestolarımızın %{now}'i İsrail ve Filistin ile ilgili; 9 Eylül 2026'da bu oran %{then} idi. {few} hakkında yalnızca bir yazımız var.", "until": "{d} tarihine kadar", "credit": "Veri: ACLED (acleddata.com)", "verify": "Kaynakta doğrulayın", "ucdp": "UCDP'ye göre", "ucdph1": "içinde bulunulan yıl, kısmi ve geçici", "diverge": "İki kaynak arasında iki kattan fazla fark var: haritanın altındaki nota bakın.", "pop": "Nüfus {y}", "reg": "(ücretsiz kayıt)"}, "sep": [", ", " ve "], "scheda": {"morti": "Şiddet kaynaklı ölümler", "sfollati": "Yerinden edilenler ve mülteciler", "fame": "Akut açlık (IPC 4–5)", "gravita": "İnsani durumun ağırlığı", "minori": "Çocuklara yönelik ihlaller", "sanita": "Sağlık hizmetlerine saldırılar", "operatori": "Öldürülen yardım çalışanları", "giornalisti": "Öldürülen gazeteciler", "aiuti": "Karşılanmayan yardım (USD)", "giuridica": "Hukuki nitelendirme"}};
+window.MAPPA = {"lang": "tr", "s": {"modeabs": "mutlak değerler", "modecap": "100.000 kişi başına", "regions": ["Dünya", "Afrika ve Orta Doğu", "Amerika", "Asya"], "leg": "Renk = sitede yayımlanan yazılar:", "leg0": "0 yazı", "legna": "veri yok", "na": "veri yok", "pieces": "Sitede yayımlanan yazılar", "read1": "Yazıyı okuyun", "readn": "{n} yazıyı okuyun", "none": "Bu bölge hakkında henüz yazı yok.", "srcsoon": "Kaynak doğrulanıyor.", "cov": "Kabarcıkların rengi, her bölge hakkında ne kadar yazdığımızı gösterir. Bugün analiz ve manifestolarımızın %{now}'i İsrail ve Filistin ile ilgili; 9 Eylül 2026'da bu oran %{then} idi. {few} hakkında yalnızca bir yazımız var.", "until": "{d} tarihine kadar", "credit": "Veri: UCDP, Our World in Data üzerinden", "verify": "Kaynakta doğrulayın", "pop": "Nüfus {y}", "reg": ""}, "sep": [", ", " ve "], "scheda": {"morti": "Şiddet kaynaklı ölümler", "sfollati": "Yerinden edilenler ve mülteciler", "fame": "Akut açlık (IPC 4–5)", "gravita": "İnsani durumun ağırlığı", "minori": "Çocuklara yönelik ihlaller", "sanita": "Sağlık hizmetlerine saldırılar", "operatori": "Öldürülen yardım çalışanları", "giornalisti": "Öldürülen gazeteciler", "aiuti": "Karşılanmayan yardım (USD)", "giuridica": "Hukuki nitelendirme"}};
 </script>
 <script>
 (function(){
@@ -250,16 +251,10 @@ function panel(t){
   var link = t.tag && t.tag[L]
     ? '<a class="go" href="' + t.tag[L] + '">' + esc(n === 1 ? S.read1 : S.readn.replace("{n}", n)) + " →</a>"
     : '<span class="none">' + esc(S.none) + "</span>";
-  var sc = DATA.schede[scheda], meta = "", u = r.ucdp;
-  if (r.data) meta = '<span class="d">' + esc(sc.fonte) + " · " + esc(anno === sc.periodi[sc.periodi.length - 1] ? S.until.replace("{d}", fdate(r.data)) : anno) + "</span>";
-  if (u) {
-    var uv = mode === "abs" ? u.valore : (t.popolazione && t.popolazione.valore ? u.valore / t.popolazione.valore * 1e5 : null);
-    meta += '<span class="v">' + esc(S.ucdp) + (u.periodo !== "anno" ? " (" + esc(S.ucdph1) + ")" : "") + ": <b>" + esc(fmt(uv)) + "</b></span>";
-    if (u.periodo === "anno" && diverges(r.valore, u.valore)) meta += '<span class="warn">⚠ ' + esc(S.diverge) + "</span>";
-  }
+  var sc = DATA.schede[scheda], meta = "";
+  if (r.data) meta = '<span class="d">' + esc(sc.fonte) + " · " + esc(sc.periodi.length > 1 && anno === sc.periodi[sc.periodi.length - 1] ? S.until.replace("{d}", fdate(r.data)) : anno) + "</span>";
   var vf = [];
-  if (r.url) vf.push('<a href="' + r.url + '" rel="noopener" target="_blank">ACLED</a> ' + esc(S.reg));
-  if (u && u.url) vf.push('<a href="' + u.url + '" rel="noopener" target="_blank">UCDP · Our World in Data</a>');
+  if (r.url) vf.push('<a href="' + r.url + '" rel="noopener" target="_blank">UCDP · Our World in Data</a>');
   if (mode === "cap" && t.popolazione && t.popolazione.url) vf.push('<a href="' + t.popolazione.url + '" rel="noopener" target="_blank">' + esc(S.pop.replace("{y}", t.popolazione.anno)) + "</a>");
   if (vf.length) meta += '<span class="vf">' + esc(S.verify) + ": " + vf.join(" · ") + "</span>";
   document.getElementById("panel").innerHTML =
@@ -270,9 +265,7 @@ function panel(t){
 
 function table(){
   var rows = T.map(function(t){
-    var u = rec(t).ucdp, uv = null;
-    if (u) uv = mode === "abs" ? u.valore : (t.popolazione && t.popolazione.valore ? u.valore / t.popolazione.valore * 1e5 : null);
-    return {t: t, nome: t.nomi[L], val: shown(t), ucdp: uv, cop: t.copertura};
+    return {t: t, nome: t.nomi[L], val: shown(t), cop: t.copertura};
   });
   rows.sort(function(a, b){
     var x = a[sortK], y = b[sortK];
@@ -281,7 +274,7 @@ function table(){
   });
   document.querySelector("#tbl tbody").innerHTML = rows.map(function(r){
     var name = r.t.tag && r.t.tag[L] ? '<a href="' + r.t.tag[L] + '">' + esc(r.nome) + "</a>" : esc(r.nome);
-    return "<tr><td>" + name + '</td><td class="num">' + esc(fmt(r.val)) + '</td><td class="num">' + esc(fmt(r.ucdp)) + '</td><td class="num">' + r.cop + "</td></tr>";
+    return "<tr><td>" + name + '</td><td class="num">' + esc(fmt(r.val)) + '</td><td class="num">' + r.cop + "</td></tr>";
   }).join("");
 }
 [].forEach.call(document.querySelectorAll("#tbl th"), function(th){
@@ -294,8 +287,7 @@ function refresh(){
   document.getElementById("pending").hidden = !allNull;
   var sc = DATA.schede[scheda] || {};
   document.getElementById("src-scheda").innerHTML = "<b>" + esc(M.scheda[scheda]) + "</b>: " +
-    (sc.fonte ? '<a href="' + (sc.url_dati || sc.url_fonte) + '" rel="noopener" target="_blank">' + esc(sc.fonte_estesa || sc.fonte) + "</a> " + esc(S.reg) + " · " + esc(S.until.replace("{d}", fdate(sc.aggiornato))) +
-      (sc.verifica ? ' — ' + esc(S.ucdp) + ': <a href="' + sc.verifica.url + '" rel="noopener" target="_blank">' + esc(sc.verifica.citazione) + "</a>" : "") : esc(S.srcsoon));
+    (sc.fonte ? '<a href="' + (sc.url_dati || sc.url_fonte) + '" rel="noopener" target="_blank">' + esc(sc.fonte_estesa || sc.fonte) + "</a> · " + esc(S.until.replace("{d}", fdate(sc.aggiornato))) : esc(S.srcsoon));
   drawBubbles(); table();
   if (sel) panel(T.filter(function(t){ return t.id === sel; })[0]);
 }
@@ -324,7 +316,7 @@ Promise.all([
   var yb = document.getElementById("years");
   (sc0.periodi || []).forEach(function(y, i){
     var b = document.createElement("button"); b.type = "button";
-    b.textContent = i === sc0.periodi.length - 1 && sc0.aggiornato ? y + " · " + S.until.replace("{d}", fdate(sc0.aggiornato)) : y;
+    b.textContent = sc0.periodi.length > 1 && i === sc0.periodi.length - 1 && sc0.aggiornato ? y + " · " + S.until.replace("{d}", fdate(sc0.aggiornato)) : y;
     b.setAttribute("aria-pressed", y === anno ? "true" : "false");
     b.onclick = function(){ anno = y; [].forEach.call(yb.children, function(x){ x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); refresh(); };
     yb.appendChild(b);

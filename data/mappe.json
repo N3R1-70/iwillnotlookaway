@@ -8,13 +8,13 @@
  },
  "copertura": {
   "commit": "v233",
-  "data": "2026-12-28",
+  "data": "2026-12-29",
   "base": "pagine tag IT, unione dei tag del teatro, Opinioni incluse",
   "quota_israele_palestina": {
    "oggi": {
-    "data": "2026-12-28",
+    "data": "2026-12-29",
     "pezzi": 23,
-    "totale": 130,
+    "totale": 131,
     "pct": 18
    },
    "prima": {
@@ -443,7 +443,7 @@
     "he": "/s/he/tag/russia-ukraine.html",
     "ru": "/s/ru/tag/russia-ukraine.html"
    },
-   "copertura": 24,
+   "copertura": 25,
    "nomi": {
     "it": "Russia–Ucraina",
     "en": "Russia–Ukraine",

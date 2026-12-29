@@ -15,9 +15,463 @@
     "he",
     "ru"
   ],
-  "article_count": 205,
-  "variant_count": 2245,
+  "article_count": 207,
+  "variant_count": 2267,
   "articles": [
+    {
+      "id": "7c1bacd4d737247f6911",
+      "status": "PUBLISHED_EXTERNAL",
+      "primary_language": "it",
+      "primary_url": "https://iwillnotlookaway.org/s/it/op-la-parola-che-manca.html",
+      "title": "La parola che manca",
+      "description": "Nel 2022 l'Europa chiamò subito aggressione l'attacco russo e varò le sanzioni. Davanti alle bombe americane sull'Avana invoca moderazione. La regola violata ha lo stesso nome.",
+      "category": "OPINIONE",
+      "image": "https://iwillnotlookaway.org/s/it/op-la-parola-che-manca.jpg",
+      "date_published": "2026-12-29",
+      "date_source": "jsonld.datePublished",
+      "date_modified": "2026-12-29",
+      "available_languages": [
+        "it",
+        "en",
+        "fr",
+        "de",
+        "zh",
+        "ar",
+        "es",
+        "pt",
+        "tr",
+        "he",
+        "ru"
+      ],
+      "translation_count": 11,
+      "variants": [
+        {
+          "lang": "it",
+          "title": "La parola che manca",
+          "description": "Nel 2022 l'Europa chiamò subito aggressione l'attacco russo e varò le sanzioni. Davanti alle bombe americane sull'Avana invoca moderazione. La regola violata ha lo stesso nome.",
+          "category": "OPINIONE",
+          "image": "https://iwillnotlookaway.org/s/it/op-la-parola-che-manca.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/it/op-la-parola-che-manca.html",
+          "date_published": "2026-12-29",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-29",
+          "tags": [
+            "Cuba",
+            "Diritto internazionale",
+            "Russia–Ucraina",
+            "Stati Uniti",
+            "Unione Europea"
+          ]
+        },
+        {
+          "lang": "en",
+          "title": "The missing word",
+          "description": "In 2022 Europe immediately called the Russian attack aggression and adopted sanctions. Faced with American bombs on Havana, it calls for restraint. The rule that was violated has the same name.",
+          "category": "OPINION",
+          "image": "https://iwillnotlookaway.org/s/en/op-the-missing-word.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/en/op-the-missing-word.html",
+          "date_published": "2026-12-29",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-29",
+          "tags": [
+            "Cuba",
+            "European Union",
+            "International law",
+            "Russia–Ukraine",
+            "United States"
+          ]
+        },
+        {
+          "lang": "fr",
+          "title": "Le mot qui manque",
+          "description": "En 2022, l'Europe a tout de suite appelé agression l'attaque russe et adopté des sanctions. Devant les bombes américaines sur La Havane, elle invoque la retenue. La règle violée porte le même nom.",
+          "category": "OPINION",
+          "image": "https://iwillnotlookaway.org/s/fr/op-le-mot-qui-manque.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/fr/op-le-mot-qui-manque.html",
+          "date_published": "2026-12-29",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-29",
+          "tags": [
+            "Cuba",
+            "Droit international",
+            "Russie–Ukraine",
+            "Union européenne",
+            "États-Unis"
+          ]
+        },
+        {
+          "lang": "de",
+          "title": "Das fehlende Wort",
+          "description": "2022 nannte Europa den russischen Angriff sofort Aggression und verhängte Sanktionen. Angesichts der amerikanischen Bomben auf Havanna mahnt es zur Zurückhaltung. Die verletzte Regel trägt denselben Namen.",
+          "category": "MEINUNG",
+          "image": "https://iwillnotlookaway.org/s/de/op-das-fehlende-wort.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/de/op-das-fehlende-wort.html",
+          "date_published": "2026-12-29",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-29",
+          "tags": [
+            "Europäische Union",
+            "Kuba",
+            "Russland–Ukraine",
+            "USA",
+            "Völkerrecht"
+          ]
+        },
+        {
+          "lang": "zh",
+          "title": "缺失的那个词",
+          "description": "2022年，欧洲立刻把俄罗斯的进攻称为侵略，并出台制裁。面对落在哈瓦那的美国炸弹，它呼吁克制。被违反的规则，名字是同一个。",
+          "category": "观点",
+          "image": "https://iwillnotlookaway.org/s/zh/op-the-missing-word.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/zh/op-the-missing-word.html",
+          "date_published": "2026-12-29",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-29",
+          "tags": [
+            "俄罗斯-乌克兰",
+            "古巴",
+            "国际法",
+            "欧盟",
+            "美国"
+          ]
+        },
+        {
+          "lang": "ar",
+          "title": "الكلمة الغائبة",
+          "description": "في عام 2022 سمّت أوروبا الهجوم الروسي عدوانًا على الفور وأقرّت العقوبات. وأمام القنابل الأمريكية على هافانا تدعو إلى ضبط النفس. والقاعدة المنتهَكة تحمل الاسم نفسه.",
+          "category": "رأي",
+          "image": "https://iwillnotlookaway.org/s/ar/op-the-missing-word.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/ar/op-the-missing-word.html",
+          "date_published": "2026-12-29",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-29",
+          "tags": [
+            "الاتحاد الأوروبي",
+            "القانون الدولي",
+            "الولايات المتحدة",
+            "روسيا–أوكرانيا",
+            "كوبا"
+          ]
+        },
+        {
+          "lang": "es",
+          "title": "La palabra que falta",
+          "description": "En 2022 Europa llamó enseguida agresión al ataque ruso y aprobó sanciones. Ante las bombas estadounidenses sobre La Habana invoca moderación. La regla violada tiene el mismo nombre.",
+          "category": "OPINIÓN",
+          "image": "https://iwillnotlookaway.org/s/es/op-la-palabra-que-falta.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/es/op-la-palabra-que-falta.html",
+          "date_published": "2026-12-29",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-29",
+          "tags": [
+            "Cuba",
+            "Derecho internacional",
+            "Estados Unidos",
+            "Rusia–Ucrania",
+            "Unión Europea"
+          ]
+        },
+        {
+          "lang": "pt",
+          "title": "A palavra que falta",
+          "description": "Em 2022 a Europa chamou logo agressão ao ataque russo e aprovou as sanções. Perante as bombas americanas sobre Havana, invoca contenção. A regra violada tem o mesmo nome.",
+          "category": "OPINIÃO",
+          "image": "https://iwillnotlookaway.org/s/pt/op-a-palavra-que-falta.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/pt/op-a-palavra-que-falta.html",
+          "date_published": "2026-12-29",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-29",
+          "tags": [
+            "Cuba",
+            "Direito internacional",
+            "Estados Unidos",
+            "Rússia–Ucrânia",
+            "União Europeia"
+          ]
+        },
+        {
+          "lang": "tr",
+          "title": "Eksik kelime",
+          "description": "2022'de Avrupa, Rus saldırısına hemen saldırganlık dedi ve yaptırımları kabul etti. Havana'ya atılan Amerikan bombaları karşısında itidal çağrısı yapıyor. İhlal edilen kuralın adı aynı.",
+          "category": "GÖRÜŞ",
+          "image": "https://iwillnotlookaway.org/s/tr/op-eksik-kelime.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/tr/op-eksik-kelime.html",
+          "date_published": "2026-12-29",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-29",
+          "tags": [
+            "ABD",
+            "Avrupa Birliği",
+            "Küba",
+            "Rusya–Ukrayna",
+            "Uluslararası hukuk"
+          ]
+        },
+        {
+          "lang": "he",
+          "title": "המילה החסרה",
+          "description": "ב-2022 קראה אירופה מיד למתקפה הרוסית תוקפנות והטילה סנקציות. מול הפצצות האמריקאיות על הוואנה היא קוראת לריסון. לכלל שהופר יש אותו שם.",
+          "category": "דעה",
+          "image": "https://iwillnotlookaway.org/s/he/op-the-missing-word.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/he/op-the-missing-word.html",
+          "date_published": "2026-12-29",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-29",
+          "tags": [
+            "ארצות הברית",
+            "האיחוד האירופי",
+            "משפט בינלאומי",
+            "קובה",
+            "רוסיה–אוקראינה"
+          ]
+        },
+        {
+          "lang": "ru",
+          "title": "Слово, которого не хватает",
+          "description": "В 2022 году Европа сразу назвала российское нападение агрессией и ввела санкции. Перед лицом американских бомб, упавших на Гавану, она призывает к сдержанности. У нарушенной нормы то же имя.",
+          "category": "МНЕНИЕ",
+          "image": "https://iwillnotlookaway.org/s/ru/op-the-missing-word.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/ru/op-the-missing-word.html",
+          "date_published": "2026-12-29",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-29",
+          "tags": [
+            "Европейский союз",
+            "Куба",
+            "Международное право",
+            "Россия–Украина",
+            "США"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "312cef775ad625b95d5b",
+      "status": "PUBLISHED_EXTERNAL",
+      "primary_language": "it",
+      "primary_url": "https://iwillnotlookaway.org/s/it/nd-cuba-attacco.html",
+      "title": "Cuba, le bombe sull'Avana: quando un drone non basta a fare una guerra",
+      "description": "Il 28 dicembre gli Stati Uniti hanno bombardato un sito militare nel porto dell'Avana. Washington parla di difesa. Il diritto internazionale chiede di dimostrarlo.",
+      "category": "ATTUALITÀ",
+      "image": "https://iwillnotlookaway.org/s/it/nd-cuba-attacco.jpg",
+      "date_published": "2026-12-29",
+      "date_source": "jsonld.datePublished",
+      "date_modified": "2026-12-29",
+      "available_languages": [
+        "it",
+        "en",
+        "fr",
+        "de",
+        "zh",
+        "ar",
+        "es",
+        "pt",
+        "tr",
+        "he",
+        "ru"
+      ],
+      "translation_count": 11,
+      "variants": [
+        {
+          "lang": "it",
+          "title": "Cuba, le bombe sull'Avana: quando un drone non basta a fare una guerra",
+          "description": "Il 28 dicembre gli Stati Uniti hanno bombardato un sito militare nel porto dell'Avana. Washington parla di difesa. Il diritto internazionale chiede di dimostrarlo.",
+          "category": "ATTUALITÀ",
+          "image": "https://iwillnotlookaway.org/s/it/nd-cuba-attacco.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/it/nd-cuba-attacco.html",
+          "date_published": "2026-12-29",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-29",
+          "tags": [
+            "Cuba",
+            "Diritto internazionale",
+            "ONU",
+            "Stati Uniti",
+            "Unione Europea"
+          ]
+        },
+        {
+          "lang": "en",
+          "title": "Cuba, the bombs on Havana: when a drone is not enough to make a war",
+          "description": "On 28 December the United States bombed a military site in the port of Havana. Washington speaks of defence. International law asks it to prove it.",
+          "category": "CURRENT AFFAIRS",
+          "image": "https://iwillnotlookaway.org/s/en/nd-cuba-bombs-on-havana.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/en/nd-cuba-bombs-on-havana.html",
+          "date_published": "2026-12-29",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-29",
+          "tags": [
+            "Cuba",
+            "European Union",
+            "International law",
+            "UN",
+            "United States"
+          ]
+        },
+        {
+          "lang": "fr",
+          "title": "Cuba, les bombes sur La Havane : quand un drone ne suffit pas à faire une guerre",
+          "description": "Le 28 décembre, les États-Unis ont bombardé un site militaire dans le port de La Havane. Washington parle de défense. Le droit international demande de le démontrer.",
+          "category": "ACTUALITÉ",
+          "image": "https://iwillnotlookaway.org/s/fr/nd-cuba-bombes-sur-la-havane.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/fr/nd-cuba-bombes-sur-la-havane.html",
+          "date_published": "2026-12-29",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-29",
+          "tags": [
+            "Cuba",
+            "Droit international",
+            "ONU",
+            "Union européenne",
+            "États-Unis"
+          ]
+        },
+        {
+          "lang": "de",
+          "title": "Kuba, die Bomben auf Havanna: Wenn eine Drohne noch keinen Krieg macht",
+          "description": "Am 28. Dezember haben die Vereinigten Staaten eine Militäranlage im Hafen von Havanna bombardiert. Washington spricht von Verteidigung. Das Völkerrecht verlangt, das zu beweisen.",
+          "category": "AKTUELLES",
+          "image": "https://iwillnotlookaway.org/s/de/nd-kuba-bomben-auf-havanna.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/de/nd-kuba-bomben-auf-havanna.html",
+          "date_published": "2026-12-29",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-29",
+          "tags": [
+            "Europäische Union",
+            "Kuba",
+            "UNO",
+            "USA",
+            "Völkerrecht"
+          ]
+        },
+        {
+          "lang": "zh",
+          "title": "古巴，落在哈瓦那的炸弹：当一架无人机不足以构成一场战争",
+          "description": "12月28日，美国轰炸了哈瓦那港的一处军事设施。华盛顿称这是自卫。国际法要求它拿出证明。",
+          "category": "时事",
+          "image": "https://iwillnotlookaway.org/s/zh/nd-cuba-bombs-on-havana.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/zh/nd-cuba-bombs-on-havana.html",
+          "date_published": "2026-12-29",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-29",
+          "tags": [
+            "古巴",
+            "国际法",
+            "欧盟",
+            "美国",
+            "联合国"
+          ]
+        },
+        {
+          "lang": "ar",
+          "title": "كوبا، القنابل على هافانا: حين لا تكفي طائرة مسيّرة لصنع حرب",
+          "description": "في 28 ديسمبر قصفت الولايات المتحدة موقعًا عسكريًا في ميناء هافانا. واشنطن تتحدث عن الدفاع. والقانون الدولي يطالب بإثبات ذلك.",
+          "category": "أحداث جارية",
+          "image": "https://iwillnotlookaway.org/s/ar/nd-cuba-bombs-on-havana.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/ar/nd-cuba-bombs-on-havana.html",
+          "date_published": "2026-12-29",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-29",
+          "tags": [
+            "الأمم المتحدة",
+            "الاتحاد الأوروبي",
+            "القانون الدولي",
+            "الولايات المتحدة",
+            "كوبا"
+          ]
+        },
+        {
+          "lang": "es",
+          "title": "Cuba, las bombas sobre La Habana: cuando un dron no basta para hacer una guerra",
+          "description": "El 28 de diciembre Estados Unidos bombardeó un emplazamiento militar en el puerto de La Habana. Washington habla de defensa. El derecho internacional exige demostrarlo.",
+          "category": "ACTUALIDAD",
+          "image": "https://iwillnotlookaway.org/s/es/nd-cuba-bombas-sobre-la-habana.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/es/nd-cuba-bombas-sobre-la-habana.html",
+          "date_published": "2026-12-29",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-29",
+          "tags": [
+            "Cuba",
+            "Derecho internacional",
+            "Estados Unidos",
+            "ONU",
+            "Unión Europea"
+          ]
+        },
+        {
+          "lang": "pt",
+          "title": "Cuba, as bombas sobre Havana: quando um drone não basta para fazer uma guerra",
+          "description": "Em 28 de dezembro os Estados Unidos bombardearam uma instalação militar no porto de Havana. Washington fala de defesa. O direito internacional exige que o demonstre.",
+          "category": "ATUALIDADE",
+          "image": "https://iwillnotlookaway.org/s/pt/nd-cuba-ataque.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/pt/nd-cuba-ataque.html",
+          "date_published": "2026-12-29",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-29",
+          "tags": [
+            "Cuba",
+            "Direito internacional",
+            "Estados Unidos",
+            "ONU",
+            "União Europeia"
+          ]
+        },
+        {
+          "lang": "tr",
+          "title": "Küba, Havana'ya atılan bombalar: bir drone savaş açmaya yetmediğinde",
+          "description": "28 Aralık'ta Amerika Birleşik Devletleri Havana limanındaki bir askerî alanı bombaladı. Washington savunmadan söz ediyor. Uluslararası hukuk bunun kanıtlanmasını istiyor.",
+          "category": "GÜNCEL",
+          "image": "https://iwillnotlookaway.org/s/tr/nd-kuba-saldirisi.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/tr/nd-kuba-saldirisi.html",
+          "date_published": "2026-12-29",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-29",
+          "tags": [
+            "ABD",
+            "Avrupa Birliği",
+            "BM",
+            "Küba",
+            "Uluslararası hukuk"
+          ]
+        },
+        {
+          "lang": "he",
+          "title": "קובה, הפצצות על הוואנה: כשרחפן אינו מספיק כדי לעשות מלחמה",
+          "description": "ב-28 בדצמבר הפציצה ארצות הברית אתר צבאי בנמל הוואנה. וושינגטון מדברת על הגנה. המשפט הבינלאומי דורש להוכיח זאת.",
+          "category": "אקטואליה",
+          "image": "https://iwillnotlookaway.org/s/he/nd-cuba-bombs-on-havana.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/he/nd-cuba-bombs-on-havana.html",
+          "date_published": "2026-12-29",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-29",
+          "tags": [
+            "ארצות הברית",
+            "האו״ם",
+            "האיחוד האירופי",
+            "משפט בינלאומי",
+            "קובה"
+          ]
+        },
+        {
+          "lang": "ru",
+          "title": "Куба, бомбы на Гавану: когда одного дрона мало для войны",
+          "description": "28 декабря Соединённые Штаты разбомбили военный объект в порту Гаваны. Вашингтон говорит об обороне. Международное право требует это доказать.",
+          "category": "АКТУАЛЬНОЕ",
+          "image": "https://iwillnotlookaway.org/s/ru/nd-cuba-bombs-on-havana.jpg",
+          "canonical_url": "https://iwillnotlookaway.org/s/ru/nd-cuba-bombs-on-havana.html",
+          "date_published": "2026-12-29",
+          "date_source": "jsonld.datePublished",
+          "date_modified": "2026-12-29",
+          "tags": [
+            "Европейский союз",
+            "Куба",
+            "Международное право",
+            "ООН",
+            "США"
+          ]
+        }
+      ]
+    },
     {
       "id": "1487f7539e2fddd2fd36",
       "status": "PUBLISHED_EXTERNAL",

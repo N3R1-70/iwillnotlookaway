@@ -8,13 +8,13 @@
  },
  "copertura": {
   "commit": "v233",
-  "data": "2026-12-29",
+  "data": "2026-12-30",
   "base": "pagine tag IT, unione dei tag del teatro, Opinioni incluse",
   "quota_israele_palestina": {
    "oggi": {
-    "data": "2026-12-29",
-    "pezzi": 23,
-    "totale": 131,
+    "data": "2026-12-30",
+    "pezzi": 24,
+    "totale": 132,
     "pct": 18
    },
    "prima": {
@@ -72,7 +72,7 @@
     "he": "/s/he/tag/israel.html",
     "ru": "/s/ru/tag/israel.html"
    },
-   "copertura": 44,
+   "copertura": 45,
    "nomi": {
     "it": "Israele–Palestina",
     "en": "Israel–Palestine",
@@ -129,7 +129,7 @@
     "he": "/s/he/tag/lebanon.html",
     "ru": "/s/ru/tag/lebanon.html"
    },
-   "copertura": 6,
+   "copertura": 7,
    "nomi": {
     "it": "Libano",
     "en": "Lebanon",

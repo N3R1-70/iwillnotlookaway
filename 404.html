@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="robots" content="noindex"/>
+<title>404 — I Will Not Look Away</title>
+<style>body{margin:0;background:#0a0909;color:#e8e2d8;font-family:Georgia,'Times New Roman',serif;line-height:1.6;display:flex;min-height:100vh;align-items:center;justify-content:center;text-align:center}main{padding:32px 24px;max-width:34em}h1{font-size:1.7em;margin:0 0 .6em}a{color:#e8e2d8;display:inline-block;border:1px solid #8a1c1c;padding:10px 22px;text-decoration:none;margin-top:1em}small{display:block;opacity:.6;margin-bottom:1em;letter-spacing:.12em}</style>
+</head><body><main><small>I WILL NOT LOOK AWAY · 404</small><h1 id="t">Page not found</h1><p id="p">The link may be incomplete or out of date.</p><a id="a" href="/">Go to the home page</a></main>
+<script>
+(function(){
+var T={it:['Pagina non trovata','Il link può essere incompleto o non più valido.','Vai alla home'],
+en:['Page not found','The link may be incomplete or out of date.','Go to the home page'],
+fr:['Page introuvable','Le lien est peut-être incomplet ou périmé.','Aller à l’accueil'],
+de:['Seite nicht gefunden','Der Link ist möglicherweise unvollständig oder veraltet.','Zur Startseite'],
+es:['Página no encontrada','Puede que el enlace esté incompleto o ya no sea válido.','Ir al inicio'],
+pt:['Página não encontrada','O link pode estar incompleto ou desatualizado.','Ir para a página inicial'],
+tr:['Sayfa bulunamadı','Bağlantı eksik veya güncelliğini yitirmiş olabilir.','Ana sayfaya git'],
+zh:['页面不存在','链接可能不完整或已失效。','返回首页'],
+ar:['الصفحة غير موجودة','قد يكون الرابط ناقصاً أو لم يعد صالحاً.','الذهاب إلى الصفحة الرئيسية'],
+he:['הדף לא נמצא','ייתכן שהקישור חלקי או שאינו תקף עוד.','לדף הבית'],
+ru:['Страница не найдена','Возможно, ссылка неполная или устарела.','На главную']};
+var path=location.pathname, m=path.match(/^\/(?:s\/)?([a-z]{2})(?:\/|$)/), l=m&&T[m[1]]?m[1]:'en';
+var home=l==='it'?'/':'/'+l+'/';
+function $(i){return document.getElementById(i)}
+document.documentElement.lang=l; if(l==='ar'||l==='he')document.documentElement.dir='rtl';
+$('t').textContent=T[l][0]; $('p').textContent=T[l][1]; $('a').textContent=T[l][2]; $('a').href=home;
+/* Old addresses cut off in shared posts. */
+if(path==='/s/'){location.replace('/');return}
+if(path==='/s/en/glo-corea-'){location.replace('/s/en/glo-corea-del-nord.html');return}
+/* A truncated article link: redirect only if exactly one published page starts with it. */
+if(!/^\/s\/[a-z]{2}\/(nd|op|glo)-[a-z0-9-]{3,}$/.test(path))return;
+fetch('/sitemap.xml').then(function(r){return r.text()}).then(function(x){
+  var pre='https://iwillnotlookaway.org'+path, hit={};
+  (x.match(/<loc>[^<]+<\/loc>/g)||[]).forEach(function(s){var u=s.slice(5,-6); if(u.indexOf(pre)===0&&/\.html$/.test(u))hit[u]=1});
+  var k=Object.keys(hit); if(k.length===1)location.replace(k[0].replace('https://iwillnotlookaway.org',''));
+}).catch(function(){});
+})();
+</script></body></html>

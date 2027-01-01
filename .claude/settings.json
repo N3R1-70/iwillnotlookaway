@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./data/search/**)",
+      "Read(./data/archive.json)",
+      "Read(./data/*.geojson)",
+      "Read(./**/feed.xml)",
+      "Read(./sitemap.xml)",
+      "Read(./js/d3.min.js)",
+      "Read(./**/*.pdf)"
+    ]
+  }
+}
